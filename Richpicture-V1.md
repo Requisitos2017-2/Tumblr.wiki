@@ -17,4 +17,5 @@
 ## Arthur Diniz
 ![arthur](https://user-images.githubusercontent.com/18387694/29628877-408ca14a-880d-11e7-94f6-9531edddc524.jpg)
 
-
+## Ícaro Oliveira
+![icaro](https://user-images.githubusercontent.com/18728200/29629281-ac2b04b8-880e-11e7-9096-74555bd7b07c.jpg)

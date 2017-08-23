@@ -14,4 +14,7 @@
 ## Guilherme Augusto
 ![augusto](https://user-images.githubusercontent.com/18387694/29593921-a27c7108-8783-11e7-8129-499b3d594a87.jpg)
 
+## Arthur Diniz
+![arthur](https://user-images.githubusercontent.com/18387694/29628877-408ca14a-880d-11e7-94f6-9531edddc524.jpg)
+
 

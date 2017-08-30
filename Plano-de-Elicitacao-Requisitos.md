@@ -22,7 +22,6 @@
 
 <p align="Justify"> &emsp;&emsp; Após a realização da entrevista, iremos fazer o questionário para o público em geral. Disponibilizaremos via rede sociais para atingir o máximo de pessoas possíveis e assim, poderemos obter resultados mais precisos.</p>
 
-<p align="Justify"> &emsp;&emsp; A partir da aplicação das técnicas de elicitação citadas, caso haja a necessidade, será aplicada a Prototipação, com o site [Quant-UX](https://www.quant-ux.com/),para expor ideias e ferramentas novas.</p>
 ## 2. Técnicas de Elicitação Utilizadas
 
 ### 2.1 Brainstorm

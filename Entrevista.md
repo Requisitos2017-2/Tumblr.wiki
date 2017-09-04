@@ -32,3 +32,5 @@
 
 
 ## 4. Conclusão
+<p align="Justify"> &emsp;&emsp; Após a coleta e organizaçao das respostas, percebeu-se um fato curioso que consolidou o sucesso do Tumblr: a possibilidade de estar no limiar da anonimidade. A rede social permite, de forma muito mais fácil que outras, que o usuário foque no que ele gosta e não em quem ele é (como por exemplo o Facebook) e encontre pessoas com os gostos iguais ao seu. Além de poder ter uma conta temática, sem a preocupação de tornar-se repetitivo ou atrair menos visitantes. As threads de discussão foram outro ponto alto levantado pelos usuários. Em contrapartida, a parte estrutural foi criticada: o site apresenta alto consumo de banda, otimização baixa forçando o navegador a consumir mais memória e player de vídeo com carregamento bastante lento.
+Levando em consideração os dados obtidos e pontos levantados, será elaborado um questionário com foco em não-usuários da rede social e o que eles esperam dela caso fossem utilizá-la. 

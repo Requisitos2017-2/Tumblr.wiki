@@ -1,5 +1,5 @@
 
-# Pre-rastreabilidade
+# Pré-rastreabilidade
 
 ## Planejamento
 
@@ -16,9 +16,16 @@
 - [Argumentação V3 :soon:]()
 - [Argumentação V4 :soon:]()
 
-### Plano de Elicitação de Requisitos 📃
+# Elicitação de Requisitos
 
-- [Plano de Elicitação V1 :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Plano-de-Elicitacao-Requisitos)
-- [Plano de Elicitação V2 :soon:]()
-- [Plano de Elicitação V3 :soon:]()
-- [Plano de Elicitação V4 :soon:]()
+## Planejamento
+
+- [Plano de Elicitação de Requisitos :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Plano-de-Elicitacao-Requisitos)
+
+## Técnicas de Elicitação utilizadas
+
+- [Brainstorming :white_check_mark:]()
+- [Entrevista :white_check_mark:]()
+- [Questionário :ballot_box_with_check:]()
+
+## Técnicas de Priorização utilizadas

@@ -24,7 +24,6 @@
 
 ## Técnicas de Elicitação utilizadas
 
-- [Brainstorming :white_check_mark:]()
 - [Entrevista :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista)
 - [Questionário :ballot_box_with_check:]()
 

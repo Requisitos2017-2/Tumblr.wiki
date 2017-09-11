@@ -25,6 +25,6 @@
 ## Técnicas de Elicitação utilizadas
 
 - [Entrevista :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista)
-- [Questionário :ballot_box_with_check:]()
+- [Questionário :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio)
 
 ## Técnicas de Priorização utilizadas

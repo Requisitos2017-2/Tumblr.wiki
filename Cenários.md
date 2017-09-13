@@ -4,7 +4,7 @@
 - [2. Conversar através de mensagens](#2-conversar-através-de-mensagens)
 - [3. Realizar Buscas de Conteúdos e Blogs](#3-realizar-buscas-de-conteúdos-e-blogs)
 - [4. Curtir Posts](#4-curtir-posts)
-- [5. Painel](#5-painel)
+- [5. Feed de Conteúdo](#5-feed-de-conteúdo)
 - [6. Perfil](#6-perfil)
 - [7. Postar](#7-postar)
 - [8. Reblogar](#8-reblogar)
@@ -73,11 +73,13 @@
 
 ## 3. Realizar Buscas de Conteúdos e Blogs
 
-**Objetivo:** Buscar algum conteúdo/blog que seja de interesse do usuário.
+**Objetivo:** 
+- Buscar algum conteúdo/blog que seja de interesse do usuário.
   
 **Contexto:** 
 - Local: Site Tumblr.
 - Pré-Condição: Acessar o site do Tumblr.
+
 **Atores:**
 - Qualquer tipo de usuário.
 - Visitantes qualquer.
@@ -96,20 +98,23 @@
   
 ## 4. Curtir Posts
 
-**Objetivo:** Curtir um post de um outro usuário.
+**Objetivo:** 
+- Curtir um post de um outro usuário.
   
 **Contexto:**
 - Local: Site Tumblr.
 - Pré-condição: Tem que estar logado no site.
   
-**Atores:** Todos os tipos de usuários logados.
+**Atores:** 
+- Todos os tipos de usuários logados.
   
 **Recursos:**
 - Computador
 - Celular
 - Internet
  
-**Exceção:** Caso não esteja logado no site, o usuário será redirecionado para a página de cadastro/login.
+**Exceção:** 
+- Caso não esteja logado no site, o usuário será redirecionado para a página de cadastro/login.
   
 **Episódios:**
 - O usuário procura um post.
@@ -120,4 +125,59 @@
  
 
 <p align="Justify"> &emsp;&emsp; </p>
+
+## 5. Feed de Conteúdo
+
+**Objetivo:**
+- Mostrar as postagens dos blogs e/ou usuários que você segue.
+
+**Contexto:**
+- Local - Página principal do Tumblr.
+- Pré-Condição: O usuário deve [fazer login](#1-fazer-login) no site.
+
+**Atores:**
+- Qualquer tipo de usuário que já estiver logado.
+
+**Recursos:**
+- Celular, tablet ou computador.
+- Internet.
+- [Fazer Login](#1-fazer-login).
+
+**Exceção:** 
+- Não há exceção.
+
+**Episódios:**
+- O usuário acessa seu feed de notícias na aba Painel (Dashboard).
+- O usuário navega pelo seu feed vendo as postagens de outros blogs e/ou usuários.
+- O usuário interage com os conteúdos exibidos.
+
+
+**Objetivo:**
+
+**Contexto:**
+
+**Atores:**
+
+**Recursos:**
+
+**Exceção:** 
+
+**Episódios:**
+
+
+
+
+
+**Objetivo:**
+
+**Contexto:**
+
+**Atores:**
+
+**Recursos:**
+
+**Exceção:** 
+
+**Episódios:**
+
 

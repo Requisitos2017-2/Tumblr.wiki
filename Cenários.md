@@ -96,9 +96,9 @@
 - Não tem como enviar [mensagens]() com [conteúdo]() vazio.
 
 **Episódios** 
-- O [usuário] [clica]() em [Chat]() na barra de navegação.
+- O [usuário] [clica]() em [Chat](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#1-chat) na barra de navegação.
 - O [usuário] [clica]() em nova mensagem.
-- O [usuário]() escolhe um outro [usuário]() na qual deseja interagir por meio do [chat]().
+- O [usuário]() escolhe um outro [usuário]() na qual deseja interagir por meio do [chat](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#1-chat).
 - O [usuário]() digita a mensagem.
 - O [segundo usuário]() recebe a [mensagem]().
 - O [segundo usuário]() responde a [mensagem]().

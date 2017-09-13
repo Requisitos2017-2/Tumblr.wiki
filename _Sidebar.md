@@ -26,3 +26,10 @@
 - [Questionário :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio)
 
 ## Técnicas de Priorização utilizadas
+
+# Modelagem
+
+- [Cenários](https://github.com/Requisitos2017-2/Tumblr/wiki/Cenários)
+
+- [Léxicos](https://github.com/Requisitos2017-2/Tumblr/wiki/Léxicos)
+

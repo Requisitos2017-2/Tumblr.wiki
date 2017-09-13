@@ -81,169 +81,175 @@
 **Sinônimo(s):** 
 - Compartilhar, Repost.  
 
-## Logar
-**Noção:** 
-O processo de entrar ou conectar no site.
-**Classificação:** Verbo.
-**Impacto(s):** 
-O usuário consegue logar no site.
+## Logar  
+
+**Noção:** O processo de entrar ou conectar no site.  
+**Classificação:** Verbo.  
+**Impacto(s):**   
+- O usuário consegue logar no site.  
+
 **Sinônimo(s):** 
-Entrar
-Acessar
+- Entrar
+- Acessar
 
 ## Login
-**Noção:** 
-Procedimento para entrada de um usuário focado no âmbito de um site.
-**Classificação:** Estado.
-**Impacto(s):** 
-O usuário realiza o login e tem acesso ao uso de posts, likes e reblogs; acesso a seguir outros blogs e alterar privacidade, entre outras opções.
-**Sinônimo(s):** 
 
-
+**Noção:** Procedimento para entrada de um usuário focado no âmbito de um site.  
+**Classificação:** Estado.    
+**Impacto(s):**     
+- O usuário realiza o login e tem acesso ao uso de posts, likes e reblogs; acesso a seguir outros blogs e alterar privacidade, entre outras opções.  
+**Sinônimo(s):**     
 
 ## Usuário
-**Noção:** 
-Indivíduo que faz uso do site.
-**Classificação:** Sujeito.
+
+**Noção:** Indivíduo que faz uso do site.  
+**Classificação:** Sujeito.  
 **Impacto(s):** 
-O usuário cria um blog.
-O usuário segue outros usuários.
-O usuário faz um post.
-**Sinônimo(s):** 
-Usuários
-User
-Blogueiro
-Fotógrafo
-Blogueiros
-Fotógrafos
-Users
+- O usuário cria um blog.
+- O usuário segue outros usuários.
+- O usuário faz um post.
+**Sinônimo(s):**   
+- Usuários
+- User
+- Blogueiro
+- Fotógrafo
+- Blogueiros
+- Fotógrafos
+- Users
 
 ## Internet
-**Noção:** Rede de computadores interligados que permite aos usuários trocarem informações entre si e se conectarem ao Tumblr.
-**Classificação:** Objeto.
-**Impacto(s):** Conecta o usuário ao Tumblr.
-**Sinônimo(s):** 
+
+**Noção:** Rede de computadores interligados que permite aos usuários trocarem informações entre si e se conectarem ao Tumblr.  
+**Classificação:** Objeto.  
+**Impacto(s):** Conecta o usuário ao Tumblr.  
+
+**Sinônimo(s):** - 
 
 ## Senha
+
 **Noção:** Chave de segurança que, associada ao e-mail registrado, cria as informações para o login dos usuários no Tumblr.
 **Classificação:** Objeto.
 **Impacto(s):** 
 O e-mail tem uma senha associada.
 A senha define a segurança de uma conta de usuário.
+
 **Sinônimo(s):** 
-Senhas
-Password
+- Senhas
+- Password
 
 ## E-mail
-**Noção:** Endereço eletrônico com a função de realizar a confirmação do cadastro no site ou permitir a edição de informações pessoais do usuário que tem o e-mail associado.
-**Classificação:** Objeto.
+
+**Noção:** Endereço eletrônico com a função de realizar a confirmação do cadastro no site ou permitir a edição de informações pessoais do usuário que tem o e-mail associado.  
+**Classificação:** Objeto.  
 **Impacto(s):**
-O e-mail tem uma senha associada.
-Confirmação de registro por e-mail.
-Permissão de edição de informações pessoais do usuário.
+- O e-mail tem uma senha associada.
+- Confirmação de registro por e-mail.
+- Permissão de edição de informações pessoais do usuário.
+
 **Sinônimo(s):** 
-Endereço eletrônico
-E-mails
+- Endereço eletrônico
+- E-mails
 
 ## Nome de usuário
-**Noção:** Nome identificador definido pelo usuário, onde não deve existir repetições.
-**Classificação:** Objeto.
+
+**Noção:** Nome identificador definido pelo usuário, onde não deve existir repetições.  
+**Classificação:** Objeto.  
 **Impacto(s):** 
-O nome de usuário se torna parte da url base do blog do usuário.
+- O nome de usuário se torna parte da url base do blog do usuário.
+
 **Sinônimo(s):** 
-Username
+- Username
 
 ## Cadastrado
-**Noção:** Resultado de registro dentro do Tumblr.
-**Classificação:** Estado.
+
+**Noção:** Resultado de registro dentro do Tumblr.  
+**Classificação:** Estado.  
 **Impacto(s):** 
-Usuário é cadastrado no site.
-Cadastro é homologado no banco de dados.
+- Usuário é cadastrado no site.
+- Cadastro é homologado no banco de dados.
+
 **Sinônimo(s):** 
-Registro
-Registros
-Cadastro
-Cadastros
-Registrado
+- Registro
+- Registros
+- Cadastro
+- Cadastros
+- Registrado
 
 ## Blog
+
 **Noção:** Página pessoal, pertencente a um ou mais usuários, onde os usuários compartilham experiências, informações e conteúdos.
 **Classificação:** Objeto.
 **Impacto(s):** 
-Blog pode possuir vários posts.
-Blog pode ter seu design alterado.
+- Blog pode possuir vários posts.
+- Blog pode ter seu design alterado.
+
 **Sinônimo(s):** 
-Espaço do usuário
+- Espaço do usuário
 
 
 ## Campo
-**Noção:** Área onde se insere alguma informação requisitada anteriormente, tendo uma finalidade específica.
+
+**Noção:** Área onde se insere alguma informação requisitada anteriormente, tendo uma finalidade específica.  
 **Classificação:** Objeto.
 **Impacto(s):** 
-O usuário insere o e-mail do campo de e-mail.
-O usuário insere a senha no campo da senha.
-O usuário faz publicação inserindo no campo de postagem.
+- O usuário insere o e-mail do campo de e-mail.
+- O usuário insere a senha no campo da senha.
+- O usuário faz publicação inserindo no campo de postagem.
+
 **Sinônimo(s):** 
-Campos.
-Área de busca.
-Área de postagem.
+- Campos.
+- Área de busca.
+- Área de postagem.
 
 ## Perfil
-**Noção:** Seção do sistema onde exibe as informações cadastrais e configurações do usuário.
-**Classificação:** Objeto 
+
+**Noção:** Seção do sistema onde exibe as informações cadastrais e configurações do usuário.  
+**Classificação:** Objeto   
 **Impacto(s):** 
-Armazena informações cadastrais do usuário
-Permite que determinadas informações sejam modificadas
+- Armazena informações cadastrais do usuário
+- Permite que determinadas informações sejam modificadas
+
 **Sinônimo(s):** 
-Profile
+- Profile
 
 ## Botão
-**Noção:** Funcionalidade do sistema que permite ao usuário selecionar opções e/ou performar ações.
-**Classificação:** Objeto
-**Impacto(s):** Ao ser clicado, alguma opção é selecionada e/ou alguma ação é performada no sistema.
-**Sinônimo(s): - ** 
 
+**Noção:** Funcionalidade do sistema que permite ao usuário selecionar opções e/ou performar ações.  
+**Classificação:** Objeto.  
+**Impacto(s):** 
+- Ao ser clicado, alguma opção é selecionada e/ou alguma ação é performada no sistema.  
 
-
-
+**Sinônimo(s):** - 
 
 ## Clicar
-**Noção:
-Ação performática que consiste em apertar um botão sobre um lugar específico na tela, esperando alguma reação diretamente proporcional ao lugar onde o clique foi feito
-** 
-**Classificação: Verbo - dar um clique **
-**Impacto(s):
-Uma mudança qualquer no estado do sistema
-Um som ou barulho semelhante a um estalo
-Uma atividade resultante, pode ser prevista ou imprevisível
-** 
-**Sinônimo(s):
-Pressionar
-Premir
-Apertar
-** 
+
+**Noção:** Ação performática que consiste em apertar um botão sobre um lugar específico na tela, esperando alguma reação diretamente proporcional ao lugar onde o clique foi feito.  
+**Classificação:** Verbo.  
+**Impacto(s):** Uma mudança qualquer no estado do sistema.
+
+**Sinônimo(s):** 
+- Pressionar
 
 ## Tumblr
-**Noção:Plataforma de blog que permite aos usuários publicarem conteúdos multimídia, fotos, vídeos, animações. Permite também a customização e personalização do sistema próprio** 
-**Classificação:Sistema** Objeto 
-**Impacto(s): Basicamente obter liberdade de expressão e liberdade midiática** 
-**Sinônimo(s): 
-Microblog.
-Blog.
-Rede social.
-** 
+**Noção:** Plataforma de blog que permite aos usuários publicarem conteúdos multimídia, fotos, vídeos, animações.   
+**Classificação:** Sistema.   
+**Impacto(s):** Liberdade de expressão, personalização de blogs. 
+
+**Sinônimo(s):** 
+- Microblog.
+- Blog.
+- Rede social.
 
 ## Captcha
-**Noção: Funcionalidade que garante que o usuário seja um ser humano em consciência, com habilidades cognitivas superiores a de um robô. Teste de Turing público completamente automatizado para diferenciação entre computadores e humanos
-** 
-**Classificação:**Objeto 
-**Impacto(s):
-Diferenciação entre computadores e humanos.
-Permissão para dar continuidade na execução da tarefa. 
-Permissão para acesso ou confirmação de prosseguimento.
-** 
-**Sinônimo(s): 
-Teste de acessibilidade.
-Teste não sou um robô.
-Teste visual.
-** 
+**Noção:** Funcionalidade que garante que o usuário seja um ser humano em consciência, com habilidades cognitivas superiores a de um robô. Teste de Turing público completamente automatizado para diferenciação entre computadores e humanos.      
+
+**Classificação:** Objeto.   
+**Impacto(s):**   
+- Diferenciação entre computadores e humanos.  
+- Permissão para dar continuidade na execução da tarefa.   
+- Permissão para acesso ou confirmação de prosseguimento.  
+
+**Sinônimo(s):**   
+- Teste de acessibilidade.
+- Teste não sou um robô.
+- Teste visual.

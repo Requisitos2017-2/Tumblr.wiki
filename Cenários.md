@@ -71,13 +71,53 @@
 - O segundo usuário responde a mensagem.
 
 
-## 3. Fazer uma Busca
+## 3. Realizar Buscas de Conteúdos e Blogs
 
-**Objetivo**   
-**Contexto**   
-**Atores**  
-**Recursos**  
-**Exceção**  
-**Episódios**  
+**Objetivo:** Buscar algum conteúdo/blog que seja de interesse do usuário.
+  
+**Contexto:** 
+- Local: Site Tumblr.
+- Pré-Condição: Acessar o site do Tumblr.
+**Atores:**
+- Qualquer tipo de usuário.
+- Visitantes qualquer.
+  
+**Recursos**
+- Internet
+- Computador
+- Celular
+  
+**Exceção:** Não há exceção.
+  
+**Episódios:**
+- O usuário ou visitante acessa o Tumblr.
+- O usuário/visitante digita o que é de seu interesse no campo de busca.
+- O usuário/visitante acessa algum tópico da sua pesquisa. 
+  
+## 4. Curtir Posts
+
+**Objetivo:** Curtir um post de um outro usuário.
+  
+**Contexto:**
+- Local: Site Tumblr.
+- Pré-condição: Tem que estar logado no site.
+  
+**Atores:** Todos os tipos de usuários logados.
+  
+**Recursos:**
+- Computador
+- Celular
+- Internet
+ 
+**Exceção:** Caso não esteja logado no site, o usuário será redirecionado para a página de cadastro/login.
+  
+**Episódios:**
+- O usuário procura um post.
+- O usuário navega pelo seu feed de publicações.
+- O usuário se interessa por um post.
+- O usuário clica em curtir um post.
+- O post está curtido pelo usuário.
+ 
 
 <p align="Justify"> &emsp;&emsp; </p>
+

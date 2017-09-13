@@ -45,26 +45,26 @@
 
 ## 2. Conversar através de mensagens
 
-**Objetivo**  
+**Objetivo:**  
 - Interação por meio de mensagens privadas entre dois usuários.
 
-**Contexto**  
+**Contexto:**  
 - Local - Site Tumblr.
 - Pré-Condição - Estar logado e saber o nome do blog para qual vai enviar a mensagem.
 
-**Atores**  
+**Atores:**  
 - Qualquer tipo de usuário que esteja cadastrado e logado.
 
-**Recursos**  
+**Recursos:**  
 - Internet.
 - Computador, tablet ou celular.
 - [Fazer Login](#1-fazer-login).
 
-**Exceção**  
+**Exceção:**  
 - Caso a conexão com a internet esteja ruim, não terá como enviar a mensagem.
 - Não tem como enviar mensagens com conteúdo vazio.
 
-**Episódios** 
+**Episódios:** 
 - O usuário clica em Chat na barra de navegação.
 - O usuário clica em nova mensagem.
 - O usuário escolhe um outro usuário na qual deseja interagir por meio do chat.
@@ -86,7 +86,7 @@
 - Qualquer tipo de usuário.
 - Visitantes qualquer.
   
-**Recursos**
+**Recursos:**
 - Internet
 - Computador
 - Celular
@@ -154,17 +154,34 @@
 - O usuário interage com os conteúdos exibidos.
 
 
-**Objetivo:**
 
+## 6. Realizar uma Publicação
+**Objetivo:**
+- Publicar algum tipo publicação aceita pelo Tumblr.
 **Contexto:**
+- Local: Site Tumblr.
+- Pré-condição: Tem que estar logado.
+
 
 **Atores:**
+- Todos os tipos de usuários logados.
 
 **Recursos:**
+- Computador
+- Celular
+- Internet
+- Tipos de publicação: Texto, foto, citação, link, diálogo, áudio ou vídeo.
 
 **Exceção:** 
+- Torna-se impossível a postagem com conteúdo vazio.
+- Postagens só podem ser feitas 250 vezes por dia.
 
 **Episódios:**
+- O usuário tem vontade de postar algum tipo de midia.
+- O usuário escolhe qual tipo de postagem deseja publicar.
+- O usuário escreve/descreve sua postagem.
+- O usuário clica em Publicar.
+
 
 
 

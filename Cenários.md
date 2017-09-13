@@ -16,7 +16,8 @@
 
 ## 1. Fazer Login  
 
-**Objetivo:** Logar usuário no site.
+**Objetivo:** 
+- Logar usuário no site.
   
 **Contexto:**
 - Local -  Site Tumblr  
@@ -34,7 +35,8 @@
 - Login
 - Senha
 
-**Exceção:** Caso não tenha cadastro no site, será redirecionado para a tela de registro.  
+**Exceção:** 
+- Caso não tenha cadastro no site, será redirecionado para a tela de registro.  
 
 **Episódios:**  
 - Os usuário entra no site e clica em login.  

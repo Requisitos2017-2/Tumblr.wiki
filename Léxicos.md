@@ -1,4 +1,38 @@
-## Chat
+# Índice de 
+
+- [1.Chat](#1-chat)
+- [2.Entrar](#2-entrar)
+- [3.Follow](#3-follow)
+- [4.Gif](#4-gif)
+- [5.Post](#5-post)
+- [7.Like](#7-like)
+- [8.Profile](#8-profile)
+- [9.Reblog](#9-reblog)
+- [10.Logar](#10-logar)
+- [11.Login](#11-Login)
+- [12.Usuário](#11-usuario)
+- [13.Internet](#13-internet)
+- [14.Senha](#14-senha)
+- [15.E-mail](#15-e-mail)
+- [16.Nome de usuario](#16-nome-de-usuario)
+- [17.Cadastrado](#17-cadastrado)
+- [18.Blog](#18-blog)
+- [19.Campo](#19-campo)
+- [20.Perfil](#20-Perfil)
+- [21.Botao](#21-Botao)
+- [22.Clicar](#22-clicar)
+- [23. Tumblr](#23-tumblr)
+- [24.Captcha](#24-captcha)
+
+
+
+
+
+
+
+
+
+## 1. Chat
 
 **Noção:** Ferramenta que suporta a interação, privativa, entre dois usuários.    
 **Classificação:** Objeto.  
@@ -9,7 +43,7 @@
 - Sem sinônimos.  
 
 
-## Entrar
+## 2. Entrar
 
 **Noção:** Ação de entrar e logar no site.  
 **Classificação:** Verbo.  
@@ -20,7 +54,7 @@
 - Sem sinônimos.  
 
 
-## Follow
+## 3. Follow
 
 **Noção:** Ação de seguir outros blogs/usuários.  
 **Classificação:** Verbo.  
@@ -31,7 +65,7 @@
 **Sinônimo(s):** 
 - Sem sinônimos.  
 
-## Gif
+## 4. Gif
 
 **Noção:** Imagem animada, estilo vídeo, sem áudio.  
 **Classificação:** Objeto.  
@@ -41,7 +75,7 @@
 **Sinônimo(s):** 
 - Sem sinônimos.  
 
-## Post
+## 5. Post
 
 **Noção:** Divulgação de determinado conteúdo publicado no blog.  
 **Classificação:** Objeto.  
@@ -51,7 +85,7 @@
 **Sinônimo(s):** 
 - Sem sinônimos.  
 
-## Like
+## 7. Like
 
 **Noção:** Ação de mostrar a outros usuários o interesse sobre sua publicação.  
 **Classificação:** Verbo.  
@@ -61,7 +95,7 @@
 **Sinônimo(s):** 
 - Curtir, gostar.  
 
-## Profile
+## 8. Profile
 
 **Noção:** Acessar as ferramentas de usuários, disponíveis para edição e atualização de suas informações.  
 **Classificação:** Estado.  
@@ -71,7 +105,7 @@
 **Sinônimo(s):** 
 - Perfil.  
 
-## Reblog
+## 9. Reblog
 
 **Noção:** Ação de gerar uma referência  e compartilhamento a postagens de outros usuários.  
 **Classificação:** Verbo.  
@@ -81,7 +115,7 @@
 **Sinônimo(s):** 
 - Compartilhar, Repost.  
 
-## Logar  
+## 10. Logar  
 
 **Noção:** O processo de entrar ou conectar no site.  
 **Classificação:** Verbo.  
@@ -92,7 +126,7 @@
 - Entrar
 - Acessar
 
-## Login
+## 11. Login
 
 **Noção:** Procedimento para entrada de um usuário focado no âmbito de um site.  
 **Classificação:** Estado.  
@@ -101,7 +135,7 @@
   
 **Sinônimo(s):**     
 
-## Usuário
+## 12. Usuário
 
 **Noção:** Indivíduo que faz uso do site.  
 **Classificação:** Sujeito.  
@@ -118,7 +152,7 @@
 - Fotógrafos
 - Users
 
-## Internet
+## 13. Internet
 
 **Noção:** Rede de computadores interligados que permite aos usuários trocarem informações entre si e se conectarem ao Tumblr.  
 **Classificação:** Objeto.  
@@ -126,7 +160,7 @@
 
 **Sinônimo(s):** - 
 
-## Senha
+## 14. Senha
 
 **Noção:** Chave de segurança que, associada ao e-mail registrado, cria as informações para o login dos usuários no Tumblr.  
 **Classificação:** Objeto.  
@@ -138,7 +172,7 @@
 - Senhas
 - Password
 
-## E-mail
+## 15. E-mail
 
 **Noção:** Endereço eletrônico com a função de realizar a confirmação do cadastro no site ou permitir a edição de informações pessoais do usuário que tem o e-mail associado.  
 **Classificação:** Objeto.  
@@ -151,7 +185,7 @@
 - Endereço eletrônico
 - E-mails
 
-## Nome de usuário
+## 16.Nome de usuário
 
 **Noção:** Nome identificador definido pelo usuário, onde não deve existir repetições.  
 **Classificação:** Objeto.  
@@ -161,7 +195,7 @@
 **Sinônimo(s):** 
 - Username
 
-## Cadastrado
+## 17.Cadastrado
 
 **Noção:** Resultado de registro dentro do Tumblr.  
 **Classificação:** Estado.  
@@ -176,7 +210,7 @@
 - Cadastros
 - Registrado
 
-## Blog
+## 18.Blog
 
 **Noção:** Página pessoal, pertencente a um ou mais usuários, onde os usuários compartilham experiências, informações e conteúdos.  
 **Classificação:** Objeto.  
@@ -187,7 +221,7 @@
 **Sinônimo(s):** 
 - Espaço do usuário
 
-## Campo
+## 19. Campo
 
 **Noção:** Área onde se insere alguma informação requisitada anteriormente, tendo uma finalidade específica.    
 **Classificação:** Objeto.  
@@ -201,7 +235,7 @@
 - Área de busca.
 - Área de postagem.
 
-## Perfil
+## 20.Perfil
 
 **Noção:** Seção do sistema onde exibe as informações cadastrais e configurações do usuário.  
 **Classificação:** Objeto   

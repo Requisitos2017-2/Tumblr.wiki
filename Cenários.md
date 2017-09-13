@@ -6,7 +6,7 @@
 - [4. Curtir Posts](#4-curtir-posts)
 - [5. Feed de Conteúdo](#5-feed-de-conteúdo)
 - [6. Perfil](#6-perfil)
-- [7. Postar](#7-postar)
+- [7. Realizar uma Publicação](#7-realizar-uma-publicação)
 - [8. Reblogar](#8-reblogar)
 - [9. Registrar](#9-registrar)
 - [10. Sugestão](#10-sugestao)
@@ -155,7 +155,7 @@
 
 
 
-## 6. Realizar uma Publicação
+## 7. Realizar uma Publicação
 **Objetivo:**
 - Publicar algum tipo publicação aceita pelo Tumblr.
 **Contexto:**

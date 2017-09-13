@@ -32,7 +32,7 @@
 - Senha.
 
 **Exceção**
-- Caso já tenha efetuado o registro posteriormente no site basta [Fazer Login](#1-fazer-login).
+- Caso já tenha efetuado o registro posteriormente no site basta [Fazer Login](#2-fazer-login).
 - Na hora de finalizar o registro caso já exista um outro usuário usando o mesmo e-mail ou nome de usuário será requisitado a troca do mesmo.
 
 **Episódios**

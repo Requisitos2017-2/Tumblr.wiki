@@ -1,9 +1,9 @@
-# Índice
+# # Índice
 
 - [1. Fazer Login](#1-fazer-login)
-- [2. Bater um papo](#2-bater-um-papo)
-- [3. Fazer uma Busca](#3-fazer-uma-busca)
-- [4. Dar Like](#4-dar-like)
+- [2. Conversar através de mensagens](#2-conversar-através-de-mensagens)
+- [3. Realizar Buscas de Conteúdos e Blogs](#3-realizar-buscas-de-conteúdos-e-blogs)
+- [4. Curtir Posts](#4-curtir-posts)
 - [5. Painel](#5-painel)
 - [6. Perfil](#6-perfil)
 - [7. Postar](#7-postar)

@@ -127,11 +127,11 @@
 
 ## Senha
 
-**Noção:** Chave de segurança que, associada ao e-mail registrado, cria as informações para o login dos usuários no Tumblr.
-**Classificação:** Objeto.
+**Noção:** Chave de segurança que, associada ao e-mail registrado, cria as informações para o login dos usuários no Tumblr.  
+**Classificação:** Objeto.  
 **Impacto(s):** 
-O e-mail tem uma senha associada.
-A senha define a segurança de uma conta de usuário.
+- O e-mail tem uma senha associada.
+- A senha define a segurança de uma conta de usuário.
 
 **Sinônimo(s):** 
 - Senhas
@@ -177,8 +177,8 @@ A senha define a segurança de uma conta de usuário.
 
 ## Blog
 
-**Noção:** Página pessoal, pertencente a um ou mais usuários, onde os usuários compartilham experiências, informações e conteúdos.
-**Classificação:** Objeto.
+**Noção:** Página pessoal, pertencente a um ou mais usuários, onde os usuários compartilham experiências, informações e conteúdos.  
+**Classificação:** Objeto.  
 **Impacto(s):** 
 - Blog pode possuir vários posts.
 - Blog pode ter seu design alterado.
@@ -186,11 +186,10 @@ A senha define a segurança de uma conta de usuário.
 **Sinônimo(s):** 
 - Espaço do usuário
 
-
 ## Campo
 
-**Noção:** Área onde se insere alguma informação requisitada anteriormente, tendo uma finalidade específica.  
-**Classificação:** Objeto.
+**Noção:** Área onde se insere alguma informação requisitada anteriormente, tendo uma finalidade específica.    
+**Classificação:** Objeto.  
 **Impacto(s):** 
 - O usuário insere o e-mail do campo de e-mail.
 - O usuário insere a senha no campo da senha.
@@ -241,8 +240,7 @@ A senha define a segurança de uma conta de usuário.
 - Rede social.
 
 ## Captcha
-**Noção:** Funcionalidade que garante que o usuário seja um ser humano em consciência, com habilidades cognitivas superiores a de um robô. Teste de Turing público completamente automatizado para diferenciação entre computadores e humanos.      
-
+**Noção:** Funcionalidade que garante que o usuário seja um ser humano em consciência, com habilidades cognitivas superiores a de um robô. Teste de Turing público completamente automatizado para diferenciação entre computadores e humanos.  
 **Classificação:** Objeto.   
 **Impacto(s):**   
 - Diferenciação entre computadores e humanos.  

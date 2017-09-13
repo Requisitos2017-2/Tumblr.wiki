@@ -1,70 +1,101 @@
 # Índice
 
-- [1. Fazer Login](#1-fazer-login)
-- [2. Conversar através de mensagens](#2-conversar-através-de-mensagens)
-- [3. Realizar Buscas de Conteúdos e Blogs](#3-realizar-buscas-de-conteúdos-e-blogs)
-- [4. Curtir Posts](#4-curtir-posts)
-- [5. Feed de Conteúdo](#5-feed-de-conteúdo)
-- [6. Perfil](#6-perfil)
-- [7. Realizar uma Publicação](#7-realizar-uma-publicação)
-- [8. Reblogar](#8-reblogar)
-- [9. Registrar](#9-registrar)
-- [10. Sugestão](#10-sugestao)
-- [11. Seguir](#11-seguir)
+- [1. Realizar Cadastro](#1-realizar-cadastro)
+- [2. Fazer Login](#1-fazer-login)
+- [3. Conversar através de mensagens](#2-conversar-através-de-mensagens)
+- [4. Realizar Buscas de Conteúdos e Blogs](#3-realizar-buscas-de-conteúdos-e-blogs)
+- [5. Curtir Posts](#4-curtir-posts)
+- [6. Feed de Conteúdo](#5-feed-de-conteúdo)
+- [7. Acessar o Perfil](#6-acessar-o-perfil)
+- [8. Realizar uma Publicação](#7-realizar-uma-publicação)
+- [9. Compartilhamento de Conteúdo](#8-compartilhamento-de-conteúdo)
+- [10. Explorar Conteúdo](#10-explorar-conteúdo)
+- [11. Seguir um Usuário ou Blog](#11-seguir-um-usuário-ou-blog)
 
 
+## 1. Realizar Cadastro
 
-## 1. Fazer Login  
+**Objetivo**
+- Cadastrar o usuário no site.
 
-**Objetivo:** 
-- Logar usuário no site.
+**Contexto**
+- Local -  Site Tumblr
+- Pré-Condição - Ter interesse em acessar e participar da comunidade do Tumblr.
+
+**Atores**
+- Qualquer tipo de visitante que deseja participar e interagir com a comunidade Tumblr.
+
+**Recursos**
+- Internet.
+- Computador.
+- Login.
+- Senha.
+
+**Exceção**
+- Caso já tenha efetuado o registro posteriormente no site basta [realizar o login](#1-fazer-login).
+- Na hora de finalizar o registro caso já exista um outro usuário usando o mesmo e-mail ou nome de usuário será requisitado a troca do mesmo.
+
+**Episódios**
+- O visitante acessa o site do Tumblr.
+- O visitante clica no botão de começar.
+- Serão expostos 3 campos para preenchimento para realizar o cadastro.
+- O usuário preenche todos os campos fornecidos.
+- O usuário clica em “Criar Conta”.
+- O usuário preenche mais um campo, que lhe foi solicitado, com a sua idade.
+- O usuário aceita os termos de uso.
+- O usuário confirma que não é um robô com o reCAPTCHA.
+- O usuário clica em “pronto”.
+
+## 2. Fazer Login  
+
+**Objetivo** 
+- Permitir que o usuário acesse o site e suas demais funcionalidades.
   
-**Contexto:**
-- Local -  Site Tumblr  
-- Pré-Condição 
-- Ter interesse em usar o site e/ou efetuar post, reblog, pesquisa, etc.  
+**Contexto**
+- Local:  Site Tumblr  
+- Pré-Condição: [Realizar Cadastro](#1-realizar-cadastro)  
 
-**Atores:**
+**Atores**
 - Usuários
 - Blogueiros
 - Fotógrafos
 
-**Recursos:**
+**Recursos**
 - Internet
 - Computador
 - Login
 - Senha
 
-**Exceção:** 
+**Exceção** 
 - Caso não tenha cadastro no site, será redirecionado para a tela de registro.  
 
-**Episódios:**  
+**Episódios**  
 - Os usuário entra no site e clica em login.  
 - Irá aparecer 2 campos para serem inseridos o login ou e-mail e a senha.  
 - Após o preenchimento dos campos será clicado no botão login onde será redirecionado para seu perfil.
 
-## 2. Conversar através de mensagens
+## 3. Conversar através de mensagens
 
-**Objetivo:**  
+**Objetivo**  
 - Interação por meio de mensagens privadas entre dois usuários.
 
-**Contexto:**  
-- Local - Site Tumblr.
-- Pré-Condição - Estar logado e saber o nome do blog para qual vai enviar a mensagem.
+**Contexto**  
+- Local: Site Tumblr.
+- Pré-Condição: Estar logado e saber o nome do blog para qual vai enviar a mensagem.
 
-**Atores:**  
+**Atores**  
 - Qualquer tipo de usuário que esteja cadastrado e logado.
 
-**Recursos:**  
+**Recursos**  
 - Internet.
 - Computador, tablet ou celular.
-- [Fazer Login](#1-fazer-login).
+- [Fazer Login](#2-fazer-login).
 
-**Exceção:**  
+**Exceção**  
 - Caso a conexão com a internet esteja ruim, não terá como enviar a mensagem.
 - Não tem como enviar mensagens com conteúdo vazio.
 
-**Episódios:** 
+**Episódios** 
 - O usuário clica em Chat na barra de navegação.
 - O usuário clica em nova mensagem.
 - O usuário escolhe um outro usuário na qual deseja interagir por meio do chat.
@@ -72,131 +103,205 @@
 - O segundo usuário recebe a mensagem.
 - O segundo usuário responde a mensagem.
 
+## 4. Realizar Buscas de Conteúdos e Blogs
 
-## 3. Realizar Buscas de Conteúdos e Blogs
-
-**Objetivo:** 
+**Objetivo** 
 - Buscar algum conteúdo/blog que seja de interesse do usuário.
   
-**Contexto:** 
+**Contexto** 
 - Local: Site Tumblr.
 - Pré-Condição: Acessar o site do Tumblr.
 
-**Atores:**
+**Atores**
 - Qualquer tipo de usuário.
 - Visitantes qualquer.
   
-**Recursos:**
+**Recursos**
 - Internet
 - Computador
 - Celular
   
-**Exceção:** Não há exceção.
+**Exceção**
+- Não há exceção.
   
-**Episódios:**
+**Episódios**
 - O usuário ou visitante acessa o Tumblr.
 - O usuário/visitante digita o que é de seu interesse no campo de busca.
 - O usuário/visitante acessa algum tópico da sua pesquisa. 
   
-## 4. Curtir Posts
+## 5. Curtir Posts
 
-**Objetivo:** 
+**Objetivo** 
 - Curtir um post de um outro usuário.
   
-**Contexto:**
+**Contexto**
 - Local: Site Tumblr.
 - Pré-condição: Tem que estar logado no site.
   
-**Atores:** 
+**Atores** 
 - Todos os tipos de usuários logados.
   
-**Recursos:**
+**Recursos**
 - Computador
 - Celular
 - Internet
  
-**Exceção:** 
-- Caso não esteja logado no site, o usuário será redirecionado para a página de cadastro/login.
+**Exceção** 
+- Caso não esteja logado no site, o usuário será redirecionado para uma página para [Realizar Cadastro](#1-realizar-cadastro) ou para [Fazer Login](#2-fazer-login).
   
-**Episódios:**
+**Episódios**
 - O usuário procura um post.
 - O usuário navega pelo seu feed de publicações.
 - O usuário se interessa por um post.
 - O usuário clica em curtir um post.
 - O post está curtido pelo usuário.
  
+## 6. Feed de Conteúdo
 
-<p align="Justify"> &emsp;&emsp; </p>
-
-## 5. Feed de Conteúdo
-
-**Objetivo:**
+**Objetivo**
 - Mostrar as postagens dos blogs e/ou usuários que você segue.
 
-**Contexto:**
-- Local - Página principal do Tumblr.
-- Pré-Condição: O usuário deve [fazer login](#1-fazer-login) no site.
+**Contexto**
+- Local: Página principal do Tumblr.
+- Pré-Condição: O usuário deve [Fazer Login](#2-fazer-login) no site.
 
-**Atores:**
+**Atores**
 - Qualquer tipo de usuário que já estiver logado.
 
-**Recursos:**
+**Recursos**
 - Celular, tablet ou computador.
 - Internet.
-- [Fazer Login](#1-fazer-login).
+- [Fazer Login](#2-fazer-login).
 
-**Exceção:** 
+**Exceção** 
 - Não há exceção.
 
-**Episódios:**
+**Episódios**
 - O usuário acessa seu feed de notícias na aba Painel (Dashboard).
 - O usuário navega pelo seu feed vendo as postagens de outros blogs e/ou usuários.
 - O usuário interage com os conteúdos exibidos.
 
+## 7. Acessar o Perfil
 
+**Objetivo**
+- Visualizar as configurações e os dados do próprio usuário. 
+- Acessar as propriedades do próprio blog.
 
-## 7. Realizar uma Publicação
-**Objetivo:**
+**Contexto**
+- Local:  Site Tumblr no painel de usuário.
+- Pré-Condição:  [Fazer Login](#2-fazer-login) no site e interesse em visualizar o perfil e seus dados.
+
+**Atores**
+- Qualquer tipo de usuário que esteja logado.
+
+**Recursos**
+- Internet.
+- Computador, celular ou tablet.
+- Habilidade para editar o blog.
+
+**Exceção**
+- Não há exceção.
+
+**Episódios**
+- Os usuários clicam no barra de navegação na parte superior, na opção perfil.
+- O perfil do usuário é aberto onde pode se alterar as configurações da conta e do blog.
+
+## 8. Realizar uma Publicação
+**Objetivo**
 - Publicar algum tipo publicação aceita pelo Tumblr.
-**Contexto:**
+
+**Contexto**
 - Local: Site Tumblr.
-- Pré-condição: Tem que estar logado.
+- Pré-Condição: Tem que estar logado.
 
-
-**Atores:**
+**Atores**
 - Todos os tipos de usuários logados.
 
-**Recursos:**
+**Recursos**
 - Computador
 - Celular
 - Internet
 - Tipos de publicação: Texto, foto, citação, link, diálogo, áudio ou vídeo.
 
-**Exceção:** 
+**Exceção** 
 - Torna-se impossível a postagem com conteúdo vazio.
 - Postagens só podem ser feitas 250 vezes por dia.
 
-**Episódios:**
+**Episódios**
 - O usuário tem vontade de postar algum tipo de midia.
 - O usuário escolhe qual tipo de postagem deseja publicar.
 - O usuário escreve/descreve sua postagem.
 - O usuário clica em Publicar.
 
+## 9. Compartilhamento de Conteúdo
 
+**Objetivo**
+- Reblogar um post  publicado por outro blog e/ou usuário.
 
+**Contexto**
+- Local: Site Tumblr
+- Pré-Condição: Tem que ser um usuário cadastrado e estar logado no site.
 
+**Atores**
+- Qualquer tipo de usuário que esteja logado.
 
+**Recursos**
+- Internet
+- Computador, celular ou tablet.
+- Interesse pelo post.
 
-**Objetivo:**
+**Exceção**
+- Caso não esteja logado no site, ou se não é um usuário cadastrado, quando tentar compartilhar alguma publicação será redirecionado para a página de cadastrado/login.
 
-**Contexto:**
+**Episódios**
+- O usuário encontra algum post de seu interesse, seja acessando o [feed de conteúdo](#6-feed-de-conteúdo) ou [realizando buscas de conteúdos e blogs](#4-realizando-buscas-de-conteúdos-e-blogs).
+- O usuário clica na opção de compartilhar, situada abaixo do post.
+- A publicação vai para o perfil do usuário.
 
-**Atores:**
+## 10. Explorar Conteúdo
 
-**Recursos:**
+**Objetivo**
+- O Tumblr sugere postagens e blogs para o usuário, imaginando que seja parecido com o gosto do mesmo.
 
-**Exceção:** 
+**Contexto**
+- Local: Site Tumblr.
+- Pré-condição: Estar logado no site.
 
-**Episódios:**
+**Atores**
+- Todos os tipos de usuários logados.
 
+**Recursos**
+- Internet.
+- Computador, Celular ou tablet.
 
+**Exceção**
+- Não há exceção.
+
+**Episódios**
+- O usuário clica na aba de "Explore" que está situada na barra de navegação do Tumblr.
+- O usuário escolhe alguma das opções que deseja explorar.
+- O Tumblr mostra ao usuário postagens e blogs que se pareça com o usuário.
+
+## 11. Seguir um Usuário ou Blog
+**Objetivo**
+- Acompanhar os conteúdos postados pelo usuário ou blog.
+
+**Contexto**
+- Local: Site Tumblr.
+- Pré-Condição: Estar logado no site.
+
+**Atores**
+- Qualquer tipo de usuário que esteja logado.
+
+**Recursos**
+- Internet.
+- Computador, celular ou tablet.
+- Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#3-realizar-buscas-de-conteúdos-e-blogs).
+
+**Exceção** 
+- Caso seja um visitante (usuário não cadastrado), e tentar segui um blog, o Tumblr redireciona diretamente para a página inicial, para o usuário poder [Realizar Cadastro](#1-realizar-cadastro) ou [Fazer Login](#2-fazer-login).
+
+**Episódios**
+- O usuário busca ou encontra algum blog de seu interesse.
+- O usuário clica no botão de seguir, exposto na parte superior do blog.
+- Agora o usuário poderá acompanhar todo os conteúdos postados pelo blog em seu [Feed de Conteúdo](#6-feed-de-conteúdo).

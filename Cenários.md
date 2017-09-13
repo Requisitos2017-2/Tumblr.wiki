@@ -1,14 +1,14 @@
 # Índice
 
 - [1. Realizar Cadastro](#1-realizar-cadastro)
-- [2. Fazer Login](#1-fazer-login)
-- [3. Conversar através de mensagens](#2-conversar-através-de-mensagens)
-- [4. Realizar Buscas de Conteúdos e Blogs](#3-realizar-buscas-de-conteúdos-e-blogs)
-- [5. Curtir Posts](#4-curtir-posts)
-- [6. Feed de Conteúdo](#5-feed-de-conteúdo)
-- [7. Acessar o Perfil](#6-acessar-o-perfil)
-- [8. Realizar uma Publicação](#7-realizar-uma-publicação)
-- [9. Compartilhamento de Conteúdo](#8-compartilhamento-de-conteúdo)
+- [2. Fazer Login](#2-fazer-login)
+- [3. Conversar através de mensagens](#3-conversar-através-de-mensagens)
+- [4. Realizar Buscas de Conteúdos e Blogs](#4-realizar-buscas-de-conteúdos-e-blogs)
+- [5. Curtir Posts](#5-curtir-posts)
+- [6. Feed de Conteúdo](#6-feed-de-conteúdo)
+- [7. Acessar o Perfil](#7-acessar-o-perfil)
+- [8. Realizar uma Publicação](#8-realizar-uma-publicação)
+- [9. Compartilhamento de Conteúdo](#9-compartilhamento-de-conteúdo)
 - [10. Explorar Conteúdo](#10-explorar-conteúdo)
 - [11. Seguir um Usuário ou Blog](#11-seguir-um-usuário-ou-blog)
 

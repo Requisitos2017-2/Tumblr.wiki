@@ -1,4 +1,4 @@
-# # Índice
+# Índice
 
 - [1. Fazer Login](#1-fazer-login)
 - [2. Conversar através de mensagens](#2-conversar-através-de-mensagens)

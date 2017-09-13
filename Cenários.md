@@ -14,48 +14,50 @@
 
 
 
-# 1. Fazer Login
+## 1. Fazer Login  
 
-## Objetivo
-Logar usuário no site.
+**Objetivo:** Logar usuário no site.
+  
+**Contexto:**
+- Local -  Site Tumblr  
+- Pré-Condição 
+- Ter interesse em usar o site e/ou efetuar post, reblog, pesquisa, etc.  
 
-## Contexto
-Local -  Site Tumblr
-Pré-Condição - Ter interesse em usar o site e/ou efetuar post, reblog, pesquisa, etc.
+**Atores:**
+- Usuários
+- Blogueiros
+- Fotógrafos
 
-## Atores
-Usuários
-Blogueiros
-Fotógrafos
+**Recursos:**
+- Internet
+- Computador
+- Login
+- Senha
 
-## Recursos
-Internet
-Computador
-Login
-Senha
+**Exceção:** Caso não tenha cadastro no site, será redirecionado para a tela de registro.  
 
-## Exceção
-Caso não tenha cadastro no site, será redirecionado para a tela de registro
+**Episódios:**  
+- Os usuário entra no site e clica em login.  
+- Irá aparecer 2 campos para serem inseridos o login ou e-mail e a senha.  
+- Após o preenchimento dos campos será clicado no botão login onde será redirecionado para seu perfil.
 
-## Episódios
-Os usuário entra no site e clica em login.
-Irá aparecer 2 campos para serem inseridos o login ou e-mail e a senha.
-Após o preenchimento dos campos será clicado no botão login onde será redirecionado para seu perfil.
+## 2. Bater um papo
 
-# 2. Bater um papo
-## Objetivo
-## Contexto
-## Atores
-## Recursos
-## Exceção
-## Episódios
+**Objetivo**  
+**Contexto**  
+**Atores**  
+**Recursos**  
+**Exceção**  
+**Episódios**  
 
-# 3. Fazer uma Busca
-## Objetivo
-## Contexto
-## Atores
-## Recursos
-## Exceção
-## Episódios
+
+## 3. Fazer uma Busca
+
+**Objetivo**   
+**Contexto**   
+**Atores**  
+**Recursos**  
+**Exceção**  
+**Episódios**  
 
 <p align="Justify"> &emsp;&emsp; </p>

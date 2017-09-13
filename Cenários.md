@@ -52,19 +52,19 @@
 - Permitir que o usuário acesse o site e suas demais funcionalidades.
   
 **Contexto**
-- Local:  Site Tumblr  
-- Pré-Condição: [Realizar Cadastro](#1-realizar-cadastro)  
+- Local:  Site Tumblr  .
+- Pré-Condição: [Realizar Cadastro](#1-realizar-cadastro). 
 
 **Atores**
-- Usuários
-- Blogueiros
-- Fotógrafos
+- Usuários.
+- Blogueiros.
+- Fotógrafos.
 
 **Recursos**
-- Internet
-- Computador
-- Login
-- Senha
+- Internet.
+- Computador.
+- Login.
+- Senha.
 
 **Exceção** 
 - Caso não tenha cadastro no site, será redirecionado para a tela de registro.  

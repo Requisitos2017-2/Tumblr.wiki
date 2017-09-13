@@ -95,9 +95,10 @@
 ## Login
 
 **Noção:** Procedimento para entrada de um usuário focado no âmbito de um site.  
-**Classificação:** Estado.    
+**Classificação:** Estado.  
 **Impacto(s):**     
-- O usuário realiza o login e tem acesso ao uso de posts, likes e reblogs; acesso a seguir outros blogs e alterar privacidade, entre outras opções.  
+- O usuário realiza o login e tem acesso ao uso de posts, likes e reblogs; acesso a seguir outros blogs e alterar privacidade, entre outras opções.
+  
 **Sinônimo(s):**     
 
 ## Usuário

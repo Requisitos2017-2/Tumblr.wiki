@@ -18,9 +18,12 @@
 
 **Noção:** Ação de seguir outros blogs/usuários.  
 **Classificação:** Verbo.  
-**Impacto(s):** A interação entre os usuários.  
-A visualização de todas as postagens do usuário seguido.  
-**Sinônimo(s):** Sem sinônimos.  
+**Impacto(s):**
+- interação entre os usuários.   
+- A visualização de todas as postagens do usuário seguido.
+  
+**Sinônimo(s):** 
+- Sem sinônimos.  
 
 ## Gif
 

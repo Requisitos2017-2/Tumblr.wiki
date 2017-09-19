@@ -38,3 +38,16 @@
 - [Diagramas de Caso de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Diagramas-de-Caso-de-Uso)
 
 - [Especificação de Casos de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
+
+
+# Cenários a Fazer 
+
+- [Ask me]() (Bruna)
+- [Acessar Outros Blog]() "logado"
+- [VisitarBlogs]() "como visitante"
+- [Compartilhar conteudo]()
+- [Esquecer a Senha]() (Arthur Diniz)
+- [Configurações de conta]() (Arthur Diniz)
+- [Visualizar Posts curtidos]() (Bruna)
+- [Visualizar Seguidores e Seguidos]()
+- [Ajuda]()

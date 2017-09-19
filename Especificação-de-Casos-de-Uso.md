@@ -16,6 +16,21 @@
 
 ## UC01 - Realizar Cadastro
 
+### Descrição
+
+### Atores
+
+### Pré-Condições
+
+### Fluxo Básico
+
+### Fluxo Alternativo
+
+### Fluxo de Exceção
+
+### Pós-Condição
+
+
 ## UC02 - Fazer Login
 
 ## UC03 - Conversar Através de Mensagens

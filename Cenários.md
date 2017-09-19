@@ -5,10 +5,10 @@
 - [3. Conversar através de mensagens](#3-conversar-através-de-mensagens)
 - [4. Realizar Buscas de Conteúdos e Blogs](#4-realizar-buscas-de-conteúdos-e-blogs)
 - [5. Curtir Posts](#5-curtir-posts)
-- [6. Feed de Conteúdo](#6-feed-de-conteúdo)
+- [6. Navegar pelo Feed de Conteúdo](#6-navegar-feed-de-conteúdo)
 - [7. Acessar o Perfil](#7-acessar-o-perfil)
 - [8. Realizar uma Publicação](#8-realizar-uma-publicação)
-- [9. Compartilhamento de Conteúdo](#9-compartilhamento-de-conteúdo)
+- [9. Reblogar Conteúdo](#9-reblogar-conteúdo)
 - [10. Explorar Conteúdo](#10-explorar-conteúdo)
 - [11. Seguir um Usuário ou Blog](#11-seguir-um-usuário-ou-blog)
 
@@ -32,13 +32,13 @@
 - [senha](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#14-senha).
 
 **Exceção**
-- Caso já tenha efetuado o [registro]() posteriormente no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) basta [Fazer Login](#2-fazer-login).
-- Na hora de finalizar o [registro]() caso já exista um outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) usando o mesmo [e-mail](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#15-e-mail) ou [nome de usuário]() será requisitado a troca do mesmo.
+- Caso já tenha efetuado o [registro](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado) posteriormente no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) basta [Fazer Login](#2-fazer-login).
+- Na hora de finalizar o [registro](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado) caso já exista um outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) usando o mesmo [e-mail](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#15-e-mail) ou [nome de usuário]() será requisitado a troca do mesmo.
 
 **Episódios**
 - O [visitante]() acessa o [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) do [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
 - O [visitante]() [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de começar.
-- Serão expostos 3 campos para preenchimento para realizar o [cadastro]().
+- Serão expostos 3 campos para preenchimento para realizar o [cadastro](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche todos os [campos](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#19-campo) fornecidos.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em “Criar Conta”.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche mais um [campo](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#19-campo), que lhe foi solicitado, com a sua idade.
@@ -67,7 +67,7 @@
 - [senha](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#14-senha).
 
 **Exceção**
-- Caso não tenha [cadastro]() no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), será redirecionado para a tela de [registro]().  
+- Caso não tenha [cadastro](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), será redirecionado para a tela de [registro](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado).  
 
 **Episódios**  
 - Os [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) entra no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) e [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em [login](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#11-login).  
@@ -100,8 +100,8 @@
 - O [usuário] [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em nova mensagem.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escolhe um outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) na qual deseja interagir por meio do [chat](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#1-chat).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) digita a mensagem.
-- O [segundo usuário]() recebe a [mensagem]().
-- O [segundo usuário]() responde a [mensagem]().
+- O [segundo usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) recebe a [mensagem]().
+- O [segundo usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) responde a [mensagem]().
 
 ## 4. Realizar Buscas de Conteúdos e Blogs
 
@@ -156,7 +156,7 @@
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em curtir um [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).
 - O [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) está [curtido]() pelo [usuário](6-feed-de-conteúdo).
 
-## 6. Feed de Conteúdo
+## 6. Navegar pelo feed de Conteúdo
 
 **Objetivo**
 - Mostrar as [postagens]() dos [blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) e/ou [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que você segue.
@@ -203,8 +203,8 @@
 - Não há exceção.
 
 **Episódios**
-- Os [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clicam](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no barra de navegação na parte superior, na opção [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile).
-- O [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile) do [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) é aberto onde pode se alterar as configurações da [conta]() e do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
+- Os [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clicam](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na barra de navegação na parte superior, na opção [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile).
+- O [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile) do [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) é aberto onde pode se alterar as configurações da [conta]() e do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog), visualizar os posts curtidos, usuários seguidos e ajuda.  
 
 ## 8. Realizar uma Publicação
 **Objetivo**
@@ -233,7 +233,7 @@
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escreve/descreve sua [postagem](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em [Publicar]().
 
-## 9. Compartilhamento de Conteúdo
+## 9. Reblogar Conteúdo
 
 **Objetivo**
 - [Reblogar](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#9-reblog) um [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) [publicado]() por outro [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) e/ou [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
@@ -254,8 +254,8 @@
 - Caso não esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), ou se não é um [usuário cadastrado](), quando tentar [compartilhar]() alguma [publicação]() será redirecionado para a [página]() de [cadastrado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado)/[login](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#11-login).
 
 **Episódios**
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) encontra algum [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) de seu interesse, seja acessando o [feed de conteúdo](#6-feed-de-conteúdo) ou [realizando buscas de conteúdos e blogs](#4-realizando-buscas-de-conteúdos-e-blogs).
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na opção de [compartilhar](), situada abaixo do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) encontra algum [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) de seu interesse, seja acessando o [feed de conteúdo](#6-navegar-pelo-feed-de-conteúdo) ou [realizando buscas de conteúdos e blogs](#4-realizando-buscas-de-conteúdos-e-blogs).
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na opção de [compartilhar](), situada abaixo do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).  
 - A [publicação]() vai para o [perfil do usuário]().
 
 ## 10. Explorar Conteúdo
@@ -302,6 +302,7 @@
 - Caso seja um visitante (usuário não cadastrado), e tentar segui um [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) redireciona diretamente para a página inicial, para o usuário poder [Realizar Cadastro](#1-realizar-cadastro) ou [Fazer Login](#2-fazer-login).
 
 **Episódios**
+
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [busca]() ou [encontra]() algum [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) de seu interesse.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de seguir, exposto na parte superior do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
-- Agora o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poderá acompanhar todo os [conteúdos]() [postados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) pelo [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) em seu [Feed de Conteúdo](#6-feed-de-conteúdo).
+- Agora o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poderá acompanhar todo os [conteúdos]() [postados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) pelo [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) em seu [Feed de Conteúdo](#6-navegar-pelo-feed-de-conteúdo).

@@ -156,7 +156,7 @@
 - O [usuário]() [clica]() em curtir um [post]().
 - O [post]() está [curtido]() pelo [usuário](6-navegar-pelo-feed-de-conteúdo).
  
-## 6. Navegar Feed de Conteúdo
+## 6. Navegar pelo Feed de Conteúdo
 
 **Objetivo**
 - Mostrar as [postagens]() dos [blogs]() e/ou [usuários]() que você segue.

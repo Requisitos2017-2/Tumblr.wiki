@@ -12,24 +12,41 @@
 - [UC10 - Explorar Conteúdo](#uc10---explorar-conteúdo)
 - [UC11 - Seguir um Usuário ou Blog](#uc11---seguir-um-usuário-ou-blog)
 
+*** 
+
 # Especificações dos Casos de Uso
 
 ## UC01 - Realizar Cadastro
+#### Descrição
+Criar uma conta de acesso à plataforma.
 
-### Descrição
+#### Atores
+Qualquer usuário predisposto a fazer parte da comunidade do Tumblr
 
-### Atores
+#### Pré-Condições
+O usuário deve possuir um endereço de email válido e acesso à internet
 
-### Pré-Condições
+#### Fluxo Básico
+* O visitante acessa o [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) do Tumblr.
+* O visitante [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em realizar cadastro
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche os dados nos respectivos campos de texto
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) lê e aceita os termos de uso.
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em criar conta.
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) confirma que não é um robô com o [reCAPTCHA](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#24-captcha)
 
-### Fluxo Básico
+#### Fluxo Alternativo
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) informa um [E-mail](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#15-e-mail) inválido
+  * O sistema retorna uma mensagem de erro
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não aceita os termos de uso
+  * O sistema envia uma mensagem sobre a obrigatoridade de aceitar a caixa de confirmação
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não preenche algum campo
+  * O sistema impede o cadastro enquanto o campo não for preenchido
 
-### Fluxo Alternativo
+#### Fluxo de Exceção
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não pessou pelo teste de diferenciação entre robôs e humanos do [reCAPTCHA](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#24-captcha)
 
-### Fluxo de Exceção
-
-### Pós-Condição
-
+#### Pós-Condição
+O usuário criou ou não um cadastro próprio para acessar o site com suas informações pessoais.
 
 ## UC02 - Fazer Login
 

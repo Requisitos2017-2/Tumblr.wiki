@@ -9,19 +9,19 @@
 - [8.Profile](#8-profile)
 - [9.Reblog](#9-reblog)
 - [10.Logar](#10-logar)
-- [11.Login](#11-Login)
-- [12.Usuário](#12-usuario)
+- [11.Login](#11-login)
+- [12.Usuário](#12-usuário)
 - [13.Internet](#13-internet)
 - [14.Senha](#14-senha)
 - [15.E-mail](#15-e-mail)
-- [16.Nome de usuario](#16-nome-de-usuario)
+- [16.Nome de usuário](#16-nome-de-usuário)
 - [17.Cadastrado](#17-cadastrado)
 - [18.Blog](#18-blog)
 - [19.Campo](#19-campo)
 - [20.Perfil](#20-Perfil)
-- [21.Botao](#21-Botao)
+- [21.Botão](#21-botão)
 - [22.Clicar](#22-clicar)
-- [23. Tumblr](#23-tumblr)
+- [23.Tumblr](#23-tumblr)
 - [24.Captcha](#24-captcha)
 
 
@@ -185,7 +185,7 @@
 - Endereço eletrônico
 - E-mails
 
-## 16.Nome de usuário
+## 16. Nome de usuário
 
 **Noção:** Nome identificador definido pelo usuário, onde não deve existir repetições.  
 **Classificação:** Objeto.  
@@ -195,7 +195,7 @@
 **Sinônimo(s):** 
 - Username
 
-## 17.Cadastrado
+## 17. Cadastrado
 
 **Noção:** Resultado de registro dentro do Tumblr.  
 **Classificação:** Estado.  
@@ -210,7 +210,7 @@
 - Cadastros
 - Registrado
 
-## 18.Blog
+## 18. Blog
 
 **Noção:** Página pessoal, pertencente a um ou mais usuários, onde os usuários compartilham experiências, informações e conteúdos.  
 **Classificação:** Objeto.  
@@ -235,7 +235,7 @@
 - Área de busca.
 - Área de postagem.
 
-## 20.Perfil
+## 20. Perfil
 
 **Noção:** Seção do sistema onde exibe as informações cadastrais e configurações do usuário.  
 **Classificação:** Objeto   
@@ -246,7 +246,7 @@
 **Sinônimo(s):** 
 - Profile
 
-## Botão
+## 21. Botão
 
 **Noção:** Funcionalidade do sistema que permite ao usuário selecionar opções e/ou performar ações.  
 **Classificação:** Objeto.  
@@ -255,7 +255,7 @@
 
 **Sinônimo(s):** - 
 
-## Clicar
+## 22. Clicar
 
 **Noção:** Ação performática que consiste em apertar um botão sobre um lugar específico na tela, esperando alguma reação diretamente proporcional ao lugar onde o clique foi feito.  
 **Classificação:** Verbo.  
@@ -264,7 +264,7 @@
 **Sinônimo(s):** 
 - Pressionar
 
-## Tumblr
+## 23. Tumblr
 **Noção:** Plataforma de blog que permite aos usuários publicarem conteúdos multimídia, fotos, vídeos, animações.   
 **Classificação:** Sistema.   
 **Impacto(s):** Liberdade de expressão, personalização de blogs. 
@@ -274,7 +274,7 @@
 - Blog.
 - Rede social.
 
-## Captcha
+## 24. Captcha
 **Noção:** Funcionalidade que garante que o usuário seja um ser humano em consciência, com habilidades cognitivas superiores a de um robô. Teste de Turing público completamente automatizado para diferenciação entre computadores e humanos.  
 **Classificação:** Objeto.   
 **Impacto(s):**   

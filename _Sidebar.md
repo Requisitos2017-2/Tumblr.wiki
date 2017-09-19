@@ -35,3 +35,4 @@
 
 - [Léxicos](https://github.com/Requisitos2017-2/Tumblr/wiki/Léxicos)
 
+- [Especificação de Casos de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)

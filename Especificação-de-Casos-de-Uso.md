@@ -48,6 +48,7 @@ O usuário deve possuir um endereço de email válido e acesso à internet
 #### Pós-Condição
 O usuário criou ou não um cadastro próprio para acessar o site com suas informações pessoais.
 
+---
 ## UC02 - Fazer Login
 
 ## UC03 - Conversar Através de Mensagens

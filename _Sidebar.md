@@ -27,6 +27,8 @@
 
 ## Técnicas de Priorização utilizadas
 
+- [MoSCoW](https://github.com/Requisitos2017-2/Tumblr/wiki/MoSCoW)
+
 # Modelagem
 
 - [Cenários](https://github.com/Requisitos2017-2/Tumblr/wiki/Cenários)

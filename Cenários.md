@@ -8,7 +8,7 @@
 - [6. Navegar pelo Feed de Conteúdo](#6-navegar-feed-de-conteúdo)
 - [7. Acessar o Perfil](#7-acessar-o-perfil)
 - [8. Realizar uma Publicação](#8-realizar-uma-publicação)
-- [9. Compartilhar de Conteúdo](#9-compartilhar-de-conteúdo)
+- [9. Reblogar Conteúdo](#9-reblogar-conteúdo)
 - [10. Explorar Conteúdo](#10-explorar-conteúdo)
 - [11. Seguir um Usuário ou Blog](#11-seguir-um-usuário-ou-blog)
 
@@ -233,7 +233,7 @@
 - O [usuário]() escreve/descreve sua [postagem]().
 - O [usuário]() [clica]() em [Publicar]().
 
-## 9. Compartilhar de Conteúdo
+## 9. Reblogar Conteúdo
 
 **Objetivo**
 - [Reblogar]() um [post]() [publicado]() por outro [blog]() e/ou [usuário]().
@@ -251,11 +251,11 @@
 - Interesse pelo [post]().
 
 **Exceção**
-- Caso não esteja [logado]() no [site](), ou se não é um [usuário cadastrado](), quando tentar [compartilhar]() alguma [publicação]() será redirecionado para a [página]() de [cadastrado]()/[login]().
+- Caso não esteja [logado]() no [site](), ou se não é um [usuário cadastrado](), quando tentar [reblogar]() alguma [publicação]() será redirecionado para a [página]() de [cadastrado]()/[login]().
 
 **Episódios**
 - O [usuário]() encontra algum [post]() de seu interesse, seja acessando o [feed de conteúdo](#6-navegar-pelo-feed-de-conteúdo) ou [realizando buscas de conteúdos e blogs](#4-realizando-buscas-de-conteúdos-e-blogs).
-- O [usuário]() [clica]() na opção de [compartilhar](), situada abaixo do [post]().
+- O [usuário]() [clica]() na opção de [reblogar](), situada abaixo do [post]().
 - A [publicação]() vai para o [perfil do usuário]().
 
 ## 10. Explorar Conteúdo

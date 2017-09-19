@@ -5,10 +5,10 @@
 - [3. Conversar através de mensagens](#3-conversar-através-de-mensagens)
 - [4. Realizar Buscas de Conteúdos e Blogs](#4-realizar-buscas-de-conteúdos-e-blogs)
 - [5. Curtir Posts](#5-curtir-posts)
-- [6. Feed de Conteúdo](#6-feed-de-conteúdo)
+- [6. Navegar pelo Feed de Conteúdo](#6-navegar-feed-de-conteúdo)
 - [7. Acessar o Perfil](#7-acessar-o-perfil)
 - [8. Realizar uma Publicação](#8-realizar-uma-publicação)
-- [9. Compartilhamento de Conteúdo](#9-compartilhamento-de-conteúdo)
+- [9. Compartilhar de Conteúdo](#9-compartilhar-de-conteúdo)
 - [10. Explorar Conteúdo](#10-explorar-conteúdo)
 - [11. Seguir um Usuário ou Blog](#11-seguir-um-usuário-ou-blog)
 
@@ -154,9 +154,9 @@
 - O [usuário]() [navega]() pelo seu [feed de conteúdo]().
 - O [usuário]() se interessa por um [post]().
 - O [usuário]() [clica]() em curtir um [post]().
-- O [post]() está [curtido]() pelo [usuário](6-feed-de-conteúdo).
+- O [post]() está [curtido]() pelo [usuário](6-navegar-pelo-feed-de-conteúdo).
  
-## 6. Feed de Conteúdo
+## 6. Navegar Feed de Conteúdo
 
 **Objetivo**
 - Mostrar as [postagens]() dos [blogs]() e/ou [usuários]() que você segue.
@@ -233,7 +233,7 @@
 - O [usuário]() escreve/descreve sua [postagem]().
 - O [usuário]() [clica]() em [Publicar]().
 
-## 9. Compartilhamento de Conteúdo
+## 9. Compartilhar de Conteúdo
 
 **Objetivo**
 - [Reblogar]() um [post]() [publicado]() por outro [blog]() e/ou [usuário]().
@@ -254,7 +254,7 @@
 - Caso não esteja [logado]() no [site](), ou se não é um [usuário cadastrado](), quando tentar [compartilhar]() alguma [publicação]() será redirecionado para a [página]() de [cadastrado]()/[login]().
 
 **Episódios**
-- O [usuário]() encontra algum [post]() de seu interesse, seja acessando o [feed de conteúdo](#6-feed-de-conteúdo) ou [realizando buscas de conteúdos e blogs](#4-realizando-buscas-de-conteúdos-e-blogs).
+- O [usuário]() encontra algum [post]() de seu interesse, seja acessando o [feed de conteúdo](#6-navegar-pelo-feed-de-conteúdo) ou [realizando buscas de conteúdos e blogs](#4-realizando-buscas-de-conteúdos-e-blogs).
 - O [usuário]() [clica]() na opção de [compartilhar](), situada abaixo do [post]().
 - A [publicação]() vai para o [perfil do usuário]().
 
@@ -304,4 +304,4 @@
 **Episódios**
 - O [usuário]() [busca]() ou [encontra]() algum [blog]() de seu interesse.
 - O [usuário]() [clica]() no [botão]() de seguir, exposto na parte superior do [blog]().
-- Agora o [usuário]() poderá acompanhar todo os [conteúdos]() [postados]() pelo [blog]() em seu [Feed de Conteúdo](#6-feed-de-conteúdo).
+- Agora o [usuário]() poderá acompanhar todo os [conteúdos]() [postados]() pelo [blog]() em seu [Feed de Conteúdo](#6-navegar-pelo-feed-de-conteúdo).

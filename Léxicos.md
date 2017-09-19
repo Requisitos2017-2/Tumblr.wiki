@@ -10,7 +10,7 @@
 - [9.Reblog](#9-reblog)
 - [10.Logar](#10-logar)
 - [11.Login](#11-Login)
-- [12.Usuário](#11-usuario)
+- [12.Usuário](#12-usuario)
 - [13.Internet](#13-internet)
 - [14.Senha](#14-senha)
 - [15.E-mail](#15-e-mail)

@@ -1,11 +1,37 @@
-# Índices
+# Índice
 
-# 1. Diagramas de Casos de Uso
+- [UC01 - Realizar Cadastro](#uc01---realizar-cadastro)
+- [UC02 - Fazer Login](#uc02---fazer-login)
+- [UC03 - Conversar Através de Mensagens](#uc03---conversar-através-de-mensagens)
+- [UC04 - Realizar Buscas de Conteúdos e Blogs](#uc04---realizar-buscas-de-conteúdos-e-blogs)
+- [UC05 - Curtir Posts](#uc05---curtir-posts)
+- [UC06 - Navegar pelo Feed de Conteúdo](#uc06---navegar-pelo-feed-de-conteúdo)
+- [UC07 - Acessar o Perfil](#uc07---acessar-o-perfil)
+- [UC08 - Realizar uma Publicação](#uc08---realizar-uma-publicação)
+- [UC09 - Reblogar Conteúdo](#uc09---reblogar-conteúdo)
+- [UC10 - Explorar Conteúdo](#uc10---explorar-conteúdo)
+- [UC11 - Seguir um Usuário ou Blog](#uc11---seguir-um-usuário-ou-blog)
 
-## 1.1 Diagrama Geral de Caso de Uso
+# Especificações dos Casos de Uso
 
-![diagrama de caso de uso geral](https://user-images.githubusercontent.com/26297247/30574435-41e89fda-9cd0-11e7-8fa2-bb9da82589f8.png)
+## UC01 - Realizar Cadastro
 
-## 1.2 Realizar Publicação (Diagrama de Caso de Uso)
+## UC02 - Fazer Login
 
-![realizar publicacao](https://user-images.githubusercontent.com/26297247/30574476-86a6598c-9cd0-11e7-8a95-4b9b8bda2c31.png)
+## UC03 - Conversar Através de Mensagens
+
+## UC04 - Realizar Buscas de Conteúdos e Blogs
+
+## UC05 - Curtir Posts
+
+## UC06 - Navegar pelo Feed de Conteúdo
+
+## UC07 - Acessar o Perfil
+
+## UC08 - Realizar uma Publicação
+
+## UC09 - Compartilhar de Conteúdo
+
+## UC10 - Explorar Conteúdo
+
+## UC11 - Seguir um Usuário ou Blog

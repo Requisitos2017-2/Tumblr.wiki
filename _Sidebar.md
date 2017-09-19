@@ -43,8 +43,8 @@
 # Cenários a Fazer 
 
 - [Ask me]() (Bruna)
-- [Acessar Outros Blog]() "logado"
-- [VisitarBlogs]() "como visitante"
+- [Acessar Outros Blog]() "logado" (Guilherme A.)
+- [VisitarBlogs]() "como visitante" (Guilherme A.)
 - [Compartilhar conteudo]()
 - [Esquecer a Senha]() (Arthur Diniz)
 - [Configurações de conta]() (Arthur Diniz)

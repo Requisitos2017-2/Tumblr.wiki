@@ -204,7 +204,7 @@
 
 **Episódios**
 - Os [usuários]() [clicam]() no barra de navegação na parte superior, na opção [perfil]().
-- O [perfil]() do [usuário]() é aberto onde pode se alterar as configurações da [conta]() e do [blog]().
+- O [perfil]() do [usuário]() é aberto onde pode se alterar as configurações da [conta]() e do [blog](), visualizar os posts curtidos, usuários seguidos e ajuda.
 
 ## 8. Realizar uma Publicação
 **Objetivo**

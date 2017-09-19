@@ -50,21 +50,92 @@ O usuário criou ou não um cadastro próprio para acessar o site com suas infor
 
 ---
 ## UC02 - Fazer Login
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC03 - Conversar Através de Mensagens
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC04 - Realizar Buscas de Conteúdos e Blogs
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC05 - Curtir Posts
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC06 - Navegar pelo Feed de Conteúdo
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC07 - Acessar o Perfil
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC08 - Realizar uma Publicação
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC09 - Compartilhar de Conteúdo
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC10 - Explorar Conteúdo
-
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---
 ## UC11 - Seguir um Usuário ou Blog
+#### Descrição
+#### Atores
+#### Pré-Condições
+#### Fluxo Básico
+#### Fluxo Alternativo
+#### Fluxo de Exceção
+#### Pós-Condição
+---

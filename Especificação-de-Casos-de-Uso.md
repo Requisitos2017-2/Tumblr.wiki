@@ -175,11 +175,11 @@ O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) interage com os [conteúdos exibidos]().
 
 #### Fluxo Alternativo
--
+
 #### Fluxo de Exceção
--
+
 #### Pós-Condição
--
+O usuário visualiza e interage com os conteudos exibidos conforme rola a página.
 
 ---
 ## UC07 - Acessar o Perfil
@@ -206,6 +206,7 @@ O usuário está disponivel para editar suas configurações pessoais e de apres
 ## UC08 - Realizar uma Publicação
 #### Descrição
 [Publicar]() algum tipo [publicação]() aceita pelo [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+
 #### Atores
 Todos os tipos de [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [logados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).
 
@@ -256,19 +257,47 @@ A [publicação]() vai para o [perfil do usuário]().
 ---
 ## UC10 - Explorar Conteúdo
 #### Descrição
+O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) sugere [postagens]() e [blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) para o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio), imaginando que seja parecido com o gosto do mesmo.
+
 #### Atores
+Todos os tipos de [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [logados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).
+
 #### Pré-Condições
+Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+
 #### Fluxo Básico
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na aba de "Explore" que está situada na [barra de navegação]() do [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escolhe alguma das opções que deseja explorar.
+- O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) mostra ao [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [postagens]() e [blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) que se pareça com o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+
 #### Fluxo Alternativo
 #### Fluxo de Exceção
 #### Pós-Condição
+O usuário interage com as postagens que aparecem pra ele.
+
 ---
 ## UC11 - Seguir um Usuário ou Blog
 #### Descrição
+Acompanhar os conteúdos [postados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) pelo [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) ou [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
+
 #### Atores
+Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).
+
 #### Pré-Condições
+Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+
 #### Fluxo Básico
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [busca]() ou [encontra]() algum [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) de seu interesse.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de seguir, exposto na parte superior do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
+- Agora o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poderá acompanhar todo os [conteúdos]() [postados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) pelo [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) em seu [Feed de Conteúdo](#6-navegar-pelo-feed-de-conteúdo).
+
 #### Fluxo Alternativo
+- Se o usuário já segue o blog
+  - O usuário tem a opção de deixar de seguir o blog.
+
 #### Fluxo de Exceção
+- Caso seja um visitante (usuário não cadastrado), e tentar seguir um [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) redireciona diretamente para a página inicial, para o usuário poder [Realizar Cadastro](#1-realizar-cadastro) ou [Fazer Login](#2-fazer-login).
+
 #### Pós-Condição
+O usuário agora segue o blog
 ---

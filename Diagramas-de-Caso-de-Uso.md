@@ -1,6 +1,6 @@
 ## Índice
 [1. Diagrama de Casos de Uso Geral](#1-diagrama-de-casos-de-uso-geral)  
-[2. Diagramas de Casos de Uso Específicos](#2-diagramas-de-casos-de-uso)  
+[2. Diagramas de Casos de Uso Específicos](#2-diagramas-de-casos-de-uso-específicos)  
 >[2.1 UC01 - Realizar Cadastro](#21-uc01---realizar-cadastro)  
 >[2.2 UC02 - Fazer login](#22-uc02---fazer-login)  
 >[2.3 UC03 - Conversar Através de Mensagens](#23-uc03---conversar-através-de-mensagens)  

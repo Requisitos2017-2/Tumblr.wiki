@@ -300,4 +300,5 @@ Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-l
 
 #### Pós-Condição
 O usuário agora segue o blog
+
 ---

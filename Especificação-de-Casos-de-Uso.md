@@ -54,6 +54,12 @@ Nenhum
 #### Pós-Condição
 O usuário criou ou não um cadastro próprio para acessar o site com suas informações pessoais.
 
+### Regras de Negócio
+
+|   ID | Descrição                                                          | Obrigatoriedade | Passo do Fluxo Associado |
+|-----:|--------------------------------------------------------------------|-----------------|--------------------------|
+| RN01 | Modelo básico de e-mail sendo: exemplo@dominio.com                 | Sim             | FB01                     |
+| RN02 | Senha padronizada com um campo de texto com no mínimo 8 caracteres | Sim             | FB02                     |
 ---
 ## UC02 - Fazer Login
 #### Descrição

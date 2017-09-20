@@ -355,3 +355,57 @@
 - Abre um [campo](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#19-campo) para digitar uma mensagem, caso o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) queira.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na seta de compartilhar.
 - É aberto o [chat](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#1-chat) entre os dois [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que interagiram.
+
+
+
+
+
+
+## Esquecer a Senha - Arthur Diniz
+**Objetivo**
+
+
+**Contexto**
+- Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+- Pré-Condição:
+    
+**Atores**
+- Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que tenha perdido sua senha.
+
+**Recursos**
+- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
+- Computador, celular ou tablet.
+- Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#13-realizar-buscas-de-conteúdos-e-blogs).
+- [Navegar pelo Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo)
+
+**Exceção**
+
+**Episódios**
+
+
+
+## Configurar a Conta - Arthur Diniz
+**Objetivo**
+
+
+**Contexto**
+- Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+- Pré-Condição:
+    
+**Atores**
+- Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).
+
+**Recursos**
+- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
+- Computador, celular ou tablet.
+- Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#13-realizar-buscas-de-conteúdos-e-blogs).
+- [Navegar pelo Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo)
+
+**Exceção**
+
+**Episódios**
+
+
+
+
+

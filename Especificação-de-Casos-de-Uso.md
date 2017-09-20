@@ -58,8 +58,8 @@ O usuário criou ou não um cadastro próprio para acessar o site com suas infor
 
 |   ID | Descrição                                                          | Obrigatoriedade | Passo do Fluxo Associado |
 |-----:|--------------------------------------------------------------------|-----------------|--------------------------|
-| RN01 | Modelo básico de e-mail sendo: exemplo@dominio.com                 | Sim             | FB01                     |
-| RN02 | Senha padronizada com um campo de texto com no mínimo 8 caracteres | Sim             | FB02                     |
+| RN01 | Modelo básico de e-mail sendo: exemplo@dominio.com                 | Sim             | FE01                     |
+| RN02 | Senha padronizada com um campo de texto com no mínimo 8 caracteres | Sim             | FE02                     |
 ---
 ## UC02 - Fazer Login
 #### Descrição
@@ -67,18 +67,18 @@ Permitir que o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A
 
 #### Atores
 [Usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).  
-[Blogueiros](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).  
-[Fotógrafos](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).  
 
 #### Pré-Condições
 O ator possuir um cadastro válido - [Realizar Cadastro](#uc01---realizar-cadastro).
 
 #### Fluxo Básico
-**FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche seus dados  
-**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) faz o teste de verificação [reCAPTCHA](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#24-captcha)   
+**FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche seu email no campo reservado.  
+**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica no botão Next. 
+**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche a senha no campo reservado.  
 
 #### Fluxo Alternativo
-Nenhum
+Nenhum.
+
 #### Fluxo de Exceção
 **FE01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) errou seu email ou sua senha  
   * O sistema retorna uma mensagem com a informação de que algum campo foi preenchido erroneamente.
@@ -87,6 +87,14 @@ Nenhum
 
 #### Pós-Condição
 O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) agora possui acesso livre ao site e suas funcionalidades
+
+### Regras de Negócio
+
+|   ID | Descrição                                                          | Obrigatoriedade | Passo do Fluxo Associado |
+|-----:|--------------------------------------------------------------------|-----------------|--------------------------|
+| RN01 | Modelo básico de e-mail sendo: exemplo@dominio.com não cadastrado no sistema                | Sim             | FE01                     |
+| RN02 | Senha padronizada com um campo de texto com no mínimo 8 caracteres e relacionado com o email, válido, digitado anteriormente| Sim             | FE02                     |
+---
 
 ---
 ## UC03 - Conversar Através de Mensagens

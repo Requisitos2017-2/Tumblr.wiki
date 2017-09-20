@@ -299,7 +299,7 @@
 - Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#3-realizar-buscas-de-conteúdos-e-blogs).
 
 **Exceção**
-- Caso seja um visitante (usuário não cadastrado), e tentar segui um [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) redireciona diretamente para a página inicial, para o usuário poder [Realizar Cadastro](#1-realizar-cadastro) ou [Fazer Login](#2-fazer-login).
+- Caso seja um visitante (usuário não cadastrado), e tentar seguir um [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) redireciona diretamente para a página inicial, para o usuário poder [Realizar Cadastro](#1-realizar-cadastro) ou [Fazer Login](#2-fazer-login).
 
 **Episódios**
 

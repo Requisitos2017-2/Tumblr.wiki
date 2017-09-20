@@ -50,7 +50,7 @@
 
 [Léxicos Individuais](#léxicos-individuais)
 
->[25. Mensagem](#25-compartilhar)
+>[25. Mensagem - Guilherme Lacerda](#25-mensagem---guilherme-lacerda)
 
 # Léxicos em Grupo
 
@@ -311,7 +311,7 @@
 
 # Léxicos Individuais
 
-## 25. Mensagem
+## 25. Mensagem - Guilherme Lacerda
 
 **Noção:**
 - Tudo que é transmitido do emissor ao receptor, via texto, imagem, vídeos.

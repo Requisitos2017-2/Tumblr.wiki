@@ -1,6 +1,6 @@
 ## Índice
 [1. Diagrama de Casos de Uso Geral](#1-diagrama-de-casos-de-uso-geral)  
-[2. Diagramas de Casos de Uso](#2-diagramas-de-casos-de-uso)  
+[2. Diagramas de Casos de Uso Específicos](#2-diagramas-de-casos-de-uso)  
 >[2.1 UC01 - Realizar Cadastro](#21-uc01---realizar-cadastro)  
 >[2.2 UC02 - Fazer login](#22-uc02---fazer-login)  
 >[2.3 UC03 - Conversar Através de Mensagens](#23-uc03---conversar-através-de-mensagens)  
@@ -13,7 +13,7 @@
 >[2.10 UC10 - Explorar Conteúdo](#210-uc10---explorar-conteúdo)  
 >[2.11. UC11 - Seguir um Usuário ou Blog](#211-uc11---seguir-um-usuário-ou-blog)  
 
-## 1. Diagrama de Caso de Uso Geral
+## 1. Diagrama de Casos de Uso Geral
 
 ![diagrama de caso de uso geral](https://user-images.githubusercontent.com/26308278/30649186-32a6cffc-9e0f-11e7-9fe9-dab48c013e8d.png)
 

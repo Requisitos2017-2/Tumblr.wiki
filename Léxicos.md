@@ -48,16 +48,20 @@
 
 >[24.Captcha](#24-captcha)
 
+[Léxicos Individuais](#léxicos-individuais)
+
+>[25. Mensagem](#25-compartilhar)
+
 # Léxicos em Grupo
 
 ## 1. Chat
 
 **Noção:** Ferramenta que suporta a interação, privativa, entre dois usuários.    
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - Dois usuários tem agora suporte para conversarem entre si.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Sem sinônimos.  
 
 
@@ -65,10 +69,10 @@
 
 **Noção:** Ação de entrar e logar no site.  
 **Classificação:** Verbo.  
-**Impacto(s):** 
+**Impacto(s):**
 - Pode acessar por totalidade as funcionalidades do site.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Sem sinônimos.  
 
 
@@ -79,58 +83,58 @@
 **Impacto(s):**
 - Interação entre os usuários.   
 - A visualização de todas as postagens do usuário seguido.
-  
-**Sinônimo(s):** 
+
+**Sinônimo(s):**
 - Sem sinônimos.  
 
 ## 4. Gif
 
 **Noção:** Imagem animada, estilo vídeo, sem áudio.  
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - Visualização de um mini vídeo, imagem animada, que não possua áudio.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Sem sinônimos.  
 
 ## 5. Post
 
 **Noção:** Divulgação de determinado conteúdo publicado no blog.  
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - Publicação de posts pelo usuário, que poderão ser visualizados pelos visitantes e seguidores.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Sem sinônimos.  
 
 ## 7. Like
 
 **Noção:** Ação de mostrar a outros usuários o interesse sobre sua publicação.  
 **Classificação:** Verbo.  
-**Impacto(s):** 
+**Impacto(s):**
 - Pode distinguir pessoas com maiores interesses das de menor interesse.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Curtir, gostar.  
 
 ## 8. Profile
 
 **Noção:** Acessar as ferramentas de usuários, disponíveis para edição e atualização de suas informações.  
 **Classificação:** Estado.  
-**Impacto(s):** 
+**Impacto(s):**
 - Alteração de informações pessoais.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Perfil.  
 
 ## 9. Reblog
 
 **Noção:** Ação de gerar uma referência  e compartilhamento a postagens de outros usuários.  
 **Classificação:** Verbo.  
-**Impacto(s):** 
+**Impacto(s):**
 - A interação entre os usuários cadastrados e os posts, com o modo de compartilhamento, reblog.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Compartilhar, Repost.  
 
 ## 10. Logar  
@@ -140,7 +144,7 @@
 **Impacto(s):**   
 - O usuário consegue logar no site.  
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Entrar
 - Acessar
 
@@ -150,14 +154,14 @@
 **Classificação:** Estado.  
 **Impacto(s):**     
 - O usuário realiza o login e tem acesso ao uso de posts, likes e reblogs; acesso a seguir outros blogs e alterar privacidade, entre outras opções.
-  
+
 **Sinônimo(s):**     
 
 ## 12. Usuário
 
 **Noção:** Indivíduo que faz uso do site.  
 **Classificação:** Sujeito.  
-**Impacto(s):** 
+**Impacto(s):**
 - O usuário cria um blog.
 - O usuário segue outros usuários.
 - O usuário faz um post.
@@ -176,17 +180,17 @@
 **Classificação:** Objeto.  
 **Impacto(s):** Conecta o usuário ao Tumblr.  
 
-**Sinônimo(s):** - 
+**Sinônimo(s):** -
 
 ## 14. Senha
 
 **Noção:** Chave de segurança que, associada ao e-mail registrado, cria as informações para o login dos usuários no Tumblr.  
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - O e-mail tem uma senha associada.
 - A senha define a segurança de uma conta de usuário.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Senhas
 - Password
 
@@ -199,7 +203,7 @@
 - Confirmação de registro por e-mail.
 - Permissão de edição de informações pessoais do usuário.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Endereço eletrônico
 - E-mails
 
@@ -207,21 +211,21 @@
 
 **Noção:** Nome identificador definido pelo usuário, onde não deve existir repetições.  
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - O nome de usuário se torna parte da url base do blog do usuário.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Username
 
 ## 17. Cadastrado
 
 **Noção:** Resultado de registro dentro do Tumblr.  
 **Classificação:** Estado.  
-**Impacto(s):** 
+**Impacto(s):**
 - Usuário é cadastrado no site.
 - Cadastro é homologado no banco de dados.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Registro
 - Registros
 - Cadastro
@@ -232,23 +236,23 @@
 
 **Noção:** Página pessoal, pertencente a um ou mais usuários, onde os usuários compartilham experiências, informações e conteúdos.  
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - Blog pode possuir vários posts.
 - Blog pode ter seu design alterado.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Espaço do usuário
 
 ## 19. Campo
 
 **Noção:** Área onde se insere alguma informação requisitada anteriormente, tendo uma finalidade específica.    
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - O usuário insere o e-mail do campo de e-mail.
 - O usuário insere a senha no campo da senha.
 - O usuário faz publicação inserindo no campo de postagem.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Campos.
 - Área de busca.
 - Área de postagem.
@@ -257,21 +261,21 @@
 
 **Noção:** Seção do sistema onde exibe as informações cadastrais e configurações do usuário.  
 **Classificação:** Objeto   
-**Impacto(s):** 
+**Impacto(s):**
 - Armazena informações cadastrais do usuário
 - Permite que determinadas informações sejam modificadas
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Profile
 
 ## 21. Botão
 
 **Noção:** Funcionalidade do sistema que permite ao usuário selecionar opções e/ou performar ações.  
 **Classificação:** Objeto.  
-**Impacto(s):** 
+**Impacto(s):**
 - Ao ser clicado, alguma opção é selecionada e/ou alguma ação é performada no sistema.  
 
-**Sinônimo(s):** - 
+**Sinônimo(s):** -
 
 ## 22. Clicar
 
@@ -279,15 +283,15 @@
 **Classificação:** Verbo.  
 **Impacto(s):** Uma mudança qualquer no estado do sistema.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Pressionar
 
 ## 23. Tumblr
 **Noção:** Plataforma de blog que permite aos usuários publicarem conteúdos multimídia, fotos, vídeos, animações.   
 **Classificação:** Sistema.   
-**Impacto(s):** Liberdade de expressão, personalização de blogs. 
+**Impacto(s):** Liberdade de expressão, personalização de blogs.
 
-**Sinônimo(s):** 
+**Sinônimo(s):**
 - Microblog.
 - Blog.
 - Rede social.
@@ -304,3 +308,18 @@
 - Teste de acessibilidade.
 - Teste não sou um robô.
 - Teste visual.
+
+# Léxicos Individuais
+
+## 25. Mensagem
+
+**Noção:**
+- Tudo que é transmitido do emissor ao receptor, via texto, imagem, vídeos.
+- Comunicação direta entre dois ou mais usuários.
+
+**Classificação:**
+- Objeto.
+
+**Impacto(s):**
+- Ferramenta que permite a interação de dois ou mais usuários por mensagem de texto.
+- Utilização para a comunicação entre dois usuários que queiram falar, expressar algo entre si.

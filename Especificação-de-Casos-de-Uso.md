@@ -51,12 +51,30 @@ O usuário criou ou não um cadastro próprio para acessar o site com suas infor
 ---
 ## UC02 - Fazer Login
 #### Descrição
+Permitir que o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) acesse o [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) e suas demais [funcionalidades]().
+
 #### Atores
+[Usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+[Blogueiros](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+[Fotógrafos](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+
 #### Pré-Condições
+O ator possuir um cadastro válido - [Realizar Cadastro](#uc01---realizar-cadastro).
+
 #### Fluxo Básico
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche seus dados
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) faz o teste de verificação [reCAPTCHA](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#24-captcha) 
+
 #### Fluxo Alternativo
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) errou seu email ou sua senha
+  * O sistema retorna uma mensagem com a informação de que algum campo foi preenchido erroneamente.
+
 #### Fluxo de Exceção
+Caso não tenha [cadastro](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), será redirecionado para a tela de [registro](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado).
+
 #### Pós-Condição
+O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) agora possui acesso livre ao site e suas funcionalidades
+
 ---
 ## UC03 - Conversar Através de Mensagens
 #### Descrição

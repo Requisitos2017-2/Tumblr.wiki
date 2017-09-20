@@ -363,11 +363,14 @@
 
 ## Esquecer a Senha - Arthur Diniz
 **Objetivo**
-
+- Recuperar a senha esquecida através do e-mail do usuário.
 
 **Contexto**
 - Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
 - Pré-Condição:
+   - Já ter se cadastrado no Site.
+   - Ter errado a senha pelo menos uma vez na hora de fazer o login.
+
     
 **Atores**
 - Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que tenha perdido sua senha.
@@ -379,8 +382,16 @@
 - [Navegar pelo Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo)
 
 **Exceção**
+- Caso seja um visitante (usuário não cadastrado), o Tumblr não disponibilizará a funcionalidade.
+- Caso o usuário não confirme o e-mail de redefinição de senha no seu e-mail, a senha não será alterada.
 
 **Episódios**
+- O usuário encontra um link embaixo do campo de senha.
+- O usuário clica em "Esqueceu sua senha".
+- Abre uma tela com um campo onde o usuário pode colocar seu e-mail onde sua conta foi registrada
+- O usuário clica em "não sou um robô" para autenticar sua presença.
+- O usuário clica em Redefinir Senha
+- Uma mensagem notifica que um e-mail foi mandado para o endereço digitado acima para redefinir sua senha.
 
 
 

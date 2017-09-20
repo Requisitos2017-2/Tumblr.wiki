@@ -45,7 +45,7 @@
 - [Ask me]() (Bruna)
 - [Acessar Outros Blog]() "logado" (Guilherme A.)
 - [VisitarBlogs]() "como visitante" (Guilherme A.)
-- [Compartilhar conteudo](Guilherme G.)
+- [Compartilhar conteudo]()(Guilherme G.)
 - [Esquecer a Senha]() (Arthur Diniz)
 - [Configurações de conta]() (Arthur Diniz)
 - [Visualizar Posts curtidos]() (Bruna)

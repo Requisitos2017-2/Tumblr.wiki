@@ -27,6 +27,10 @@
 
 >[Compartilhar Conteúdo - Guilherme Lacerda](#compartilhar-conteúdo---guilherme-lacerda)
 
+>[Esquecer a Senha - Arthur Diniz](#esquecer-a-senha---arthur-diniz)
+
+>[Configurar Conta - Arthur Diniz](#configurar-conta---arthur-diniz)
+
 # 1. Cenários em Grupo
 
 ## 1.1 Realizar Cadastro
@@ -363,7 +367,7 @@
 
 ## Esquecer a Senha - Arthur Diniz
 **Objetivo**
-- Recuperar a senha esquecida através do e-mail do usuário.
+- Recuperar a senha esquecida através do e-mail do [usuário]().
 
 **Contexto**
 - Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
@@ -378,43 +382,49 @@
 **Recursos**
 - [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
 - Computador, celular ou tablet.
-- Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#13-realizar-buscas-de-conteúdos-e-blogs).
-- [Navegar pelo Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo)
+
 
 **Exceção**
 - Caso seja um visitante (usuário não cadastrado), o Tumblr não disponibilizará a funcionalidade.
 - Caso o usuário não confirme o e-mail de redefinição de senha no seu e-mail, a senha não será alterada.
 
 **Episódios**
-- O usuário encontra um link embaixo do campo de senha.
-- O usuário clica em "Esqueceu sua senha".
-- Abre uma tela com um campo onde o usuário pode colocar seu e-mail onde sua conta foi registrada
-- O usuário clica em "não sou um robô" para autenticar sua presença.
-- O usuário clica em Redefinir Senha
-- Uma mensagem notifica que um e-mail foi mandado para o endereço digitado acima para redefinir sua senha.
+- O [usuário]() encontra um link embaixo do campo de [senha]().
+- O [usuário]() clica no link "Esqueceu sua senha".
+- Abre uma tela com um campo onde o [usuário]() pode colocar seu [e-mail]() onde sua conta foi registrada.
+- O [usuário]() [clica]() em "não sou um robô" para [autenticar]() sua presença e logo após no [botão]() Redefinir Senha.
+- Uma mensagem notifica que um e-mail foi mandado para o endereço digitado acima para redefinir sua [senha]().
+- Deve se acessar o [e-mail]() em que foi enviado e [clicar]() em um [link]() que foi enviado no corpo do [e-mail]().
+- Esse link irá [redirecionar]() para uma pagina do [tumblr]() onde o usuario irá digitar sua nova senha.
 
 
+## Configurar Conta - Arthur Diniz
 
-## Configurar a Conta - Arthur Diniz
 **Objetivo**
-
+- Usuario poder alterar [propriedades]() da sua [conta](), Painel, Notificações, Aplicativos e Labs.
 
 **Contexto**
 - Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
 - Pré-Condição:
-    
+   - Já ter se cadastrado no Site.
+   
+
 **Atores**
 - Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).
 
 **Recursos**
 - [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
 - Computador, celular ou tablet.
-- Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#13-realizar-buscas-de-conteúdos-e-blogs).
-- [Navegar pelo Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo)
+- Ferramenta para [Configuração]().
+
 
 **Exceção**
+- Caso seja um visitante (usuário não cadastrado), o Tumblr não disponibilizará a funcionalidade.
 
 **Episódios**
+- O usuario clica na [toolbar]() na aba [conta]().
+- Seleciona a [opção]() Configurações.
+- Uma [janela]() será aberta com todas as [propriedades]() da sua [conta]() e [blog]() que sao possiveis alterar
 
 
 

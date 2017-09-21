@@ -27,6 +27,7 @@
 
 >[Compartilhar Conteúdo - Guilherme Lacerda](#compartilhar-conteúdo---guilherme-lacerda)
 
+<<<<<<< Updated upstream
 >[Esquecer a Senha - Arthur Diniz](#esquecer-a-senha---arthur-diniz)
 
 > [Configurar Conta - Arthur Diniz](#configurar-conta---arthur-diniz)  
@@ -34,6 +35,11 @@
 > [Visualizar Seguidores e Seguidos - Icaro Oliveira](#visualizar-seguidores-e-seguidos---icaro-oliveira)   
 
 > [Acessar Ajuda - Icaro Oliveira](#acessar-ajuda---icaro-oliveira)   
+=======
+>[Enviar Perguntas ao Blog - Bruna Pinos](#enviar-perguntas-ao-blog---bruna-pinos)
+
+>[Visualizar Posts Curtidos - Bruna Pinos](#visualizar-posts-curtidos---bruna-pinos)
+>>>>>>> Stashed changes
 
 # 1. Cenários em Grupo
 
@@ -469,5 +475,32 @@ Exibir a página de ajuda.
 * O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) navega até o rodapé da dashboard.
 * O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica no link de ajuda.
 * O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) exibe a seção de ajuda do site.
+
+
+## Enviar Perguntas ao Blog - Bruna Pinos
+
+**Objetivo**
+- Enviar perguntas, ou pequenas [mensagens](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#25-mensagem---guilherme-lacerda) ao dono do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) [visitado]((https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos).
+
+**Contexto**
+- Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) ou [Blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) [visitado]((https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos).
+- Pré Condição:
+
+**Atores**
+- [Usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) ou não no [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), que esteja [visitando]((https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos) outro [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
+
+**Recurso**
+- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet)
+- [Computador](), [celular]() ou [tablet]().
+
+**Exceção**
+- Caso o [dono do blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não tenha ativado esta funcionalidade, esta não aparece para o [usuário/visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+
+**Episódios**
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [visita](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos)  um [blog]() utilizando a Url deste.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na aba ou botão de [Ask me](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#29-ask-me---bruna-pinos)
+- O usuário [digita]() sua pergunta ao [dono do blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio)
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) espera a resposta do [dono do blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) na página principal do [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) que se enviou a pergunta.
+
 
 

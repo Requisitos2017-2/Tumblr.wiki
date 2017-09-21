@@ -29,7 +29,11 @@
 
 >[Esquecer a Senha - Arthur Diniz](#esquecer-a-senha---arthur-diniz)
 
->[Configurar Conta - Arthur Diniz](#configurar-conta---arthur-diniz)
+> [Configurar Conta - Arthur Diniz](#configurar-conta---arthur-diniz)  
+
+> [Visualizar Seguidores e Seguidos - Icaro Oliveira](#visualizar-seguidores-e-seguidos---icaro-oliveira)   
+
+> [Acessar Ajuda - Icaro Oliveira](#acessar-ajuda---icaro-oliveira)   
 
 # 1. Cenários em Grupo
 
@@ -419,14 +423,51 @@
 
 
 **Exceção**
-- Caso seja um visitante (usuário não cadastrado), o Tumblr não disponibilizará a funcionalidade.
+- Caso seja um visitante (usuário não cadastrado), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) não disponibilizará a funcionalidade.
 
 **Episódios**
 - O usuario clica na [toolbar]() na aba [conta]().
 - Seleciona a [opção]() Configurações.
 - Uma [janela]() será aberta com todas as [propriedades]() da sua [conta]() e [blog]() que sao possiveis alterar
 
+## Visualizar seguidores e seguidos - Icaro Oliveira
+### Objetivo
+* Conhecer quem são os seguidores do [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) e quem ele está está seguindo.
+### Contexto
+* Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).  
+* Pré-Condição: 
+	 * Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) no site.
+### Atores
+* Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+### Recursos
+* [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
+*  Computador, celular ou tablet.
+### Exceção
+* Não há exceção.
+### Episódios
+* O usuário clica em Conta. 
+* O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) exibe a quantidade de seguidores que o usuário possui e a quantidade de usuários que ele segue
+* O usuário clica em Seguidores.
+* O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) exibe uma lista com os seguidores que o usuário possui e outra com os usuários que ele segue.
 
+## Acessar Ajuda
+### Objetivo
+Exibir a página de ajuda.
+### Contexto
+* Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+* Pré Condição: Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) no site.
+### Atores
+* Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).    
+### Recursos
+* [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
+* Computador, celular ou tablet.
+* Estar na dashboard. 
+### Exceção
+* Caso não esteja logado no site, o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não conseguirá visualizar a página de ajuda.
 
+### Episódios
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) navega até o rodapé da dashboard.
+* O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica no link de ajuda.
+* O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) exibe a seção de ajuda do site.
 
 

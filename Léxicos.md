@@ -416,6 +416,7 @@
 **Noção:** Ferramenta que exibe os posts que atraíram a atenção da comunidade recentemente.
 
 **Classificação:** Objeto  
+
 **Impacto(s):**
 
 * A promoção do conteúdo postado pelo usuário original.
@@ -423,22 +424,28 @@
 
 **Sinônimo(s):** - 
 
-## 32. Comunidade - Guilherme Augusto
+## 32. Comunidade - Guilherme Augusto  
+  
+**Noção:** Conjunto de indivíduos que ficam em harmonia em determinado ambiente, mas especificamente falando no Tumblr.  
+  
+**Classificação:​**  Sujeito.  
+  
+**Impacto(s):** ​ Uma comunidade que representa um conjunto de usuários com determinado gosto associado, compartilhando conteúdos a respeito desse gosto.  
+  
+**Sinônimo(s):**   
+- Comunidades  
+- Público  
 
-**Noção:**​ Conjunto de indivíduos que ficam em harmonia em determinado ambiente, mas especificamente falando no [Tumblr]().
-**Classificação:​** Sujeito.
-**Impacto:**​ Uma comunidade que representa um conjunto de usuários com determinado gosto associado, compartilhando conteúdos a respeito desse gosto.
-**Sinônimos:**
-- Comunidades
-- Público
-
-## 33. Visitante - Guilherme Augusto
-
-**Noção:**​ Indivíduo que visualiza informações do [site]() mas não é [cadastrado]().
-**Classificação:​** Sujeito.
-**Impacto:**​ O visitante entra nos [blogs]() especificados sem realizar o [cadastro]() e o [login]()
-em determinado [blog]().
-**Sinônimos:**
-- Visitantes.
-- Visitas.
-- Usuários não-cadastrados.
+## 33. Visitante - Guilherme Augusto  
+  
+**Noção:** Indivíduo que visualiza informações do site mas não é cadastrado.  
+  
+**Classificação:​** Sujeito.  
+  
+**Impacto(s):** O visitante entra nos blogs especificados sem realizar o cadastro e o login em determinado blog.  
+  
+**Sinônimo(s):**  
+- Visitantes.  
+- Visitas.  
+- Usuários não-cadastrados.  
+  

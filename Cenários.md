@@ -450,7 +450,7 @@
 * O usuário clica em Seguidores.
 * O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) exibe uma lista com os seguidores que o usuário possui e outra com os usuários que ele segue.
 
-## Acessar Ajuda
+## Acessar Ajuda - Icaro Oliveira
 ### Objetivo
 Exibir a página de ajuda.
 ### Contexto

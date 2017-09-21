@@ -52,6 +52,10 @@
 
 >[25. Mensagem - Guilherme Lacerda](#25-mensagem---guilherme-lacerda)
 
+>[26. Link - Arthur Diniz](#26-link---arthur-diniz)
+
+>[27. Botão - Arthur Diniz](#27-botão---arthur-diniz)
+
 # Léxicos em Grupo
 
 ## 1. Chat
@@ -311,6 +315,7 @@
 
 # Léxicos Individuais
 
+
 ## 25. Mensagem - Guilherme Lacerda
 
 **Noção:**
@@ -323,3 +328,33 @@
 **Impacto(s):**
 - Ferramenta que permite a interação de dois ou mais usuários por mensagem de texto.
 - Utilização para a comunicação entre dois usuários que queiram falar, expressar algo entre si.
+
+
+## 26. Link - Arthur Diniz
+**Noção:**
+- Texto que ao ser clicado, faz o redirecionamento da pagina para uma area dirente na mesma ou para outra pagina.
+- Utilização para acesso a diferentes paginas
+
+**Classificação:**
+- Objeto.
+
+**Impacto(s):**
+- Texto que permite a acesso a diferentes parte da mesma pagina ou de paginas diferentes.
+- Utilização para mover usuarios dentro de aplicativos web.
+
+
+
+## 27. Botão - Arthur Diniz
+
+**Noção:**
+- Caixa que ao ser clicado, executa alguma ação definida.
+- Utilização para executar acoes dentro do site, como: Login, Registrar.
+
+**Classificação:**
+- Objeto.
+
+**Impacto(s):**
+- Caixa que permite uma maior interação do usuario com a aplicação.
+- Utilização para disparar acões.
+
+

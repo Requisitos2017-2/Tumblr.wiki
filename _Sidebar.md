@@ -49,5 +49,3 @@
 - [Esquecer a Senha]() (Arthur Diniz)
 - [Configurar a Conta]() (Arthur Diniz)
 - [Visualizar Posts curtidos]() (Bruna)
-- [Visualizar Seguidores e Seguidos]() (Icaro)
-- [Acessar Ajuda]() (Icaro)

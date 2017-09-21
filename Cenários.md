@@ -27,7 +27,6 @@
 
 >[Compartilhar Conteúdo - Guilherme Lacerda](#compartilhar-conteúdo---guilherme-lacerda)
 
-<<<<<<< Updated upstream
 >[Esquecer a Senha - Arthur Diniz](#esquecer-a-senha---arthur-diniz)
 
 > [Configurar Conta - Arthur Diniz](#configurar-conta---arthur-diniz)  
@@ -35,11 +34,9 @@
 > [Visualizar Seguidores e Seguidos - Icaro Oliveira](#visualizar-seguidores-e-seguidos---icaro-oliveira)   
 
 > [Acessar Ajuda - Icaro Oliveira](#acessar-ajuda---icaro-oliveira)   
-=======
+
 >[Enviar Perguntas ao Blog - Bruna Pinos](#enviar-perguntas-ao-blog---bruna-pinos)
 
->[Visualizar Posts Curtidos - Bruna Pinos](#visualizar-posts-curtidos---bruna-pinos)
->>>>>>> Stashed changes
 
 # 1. Cenários em Grupo
 

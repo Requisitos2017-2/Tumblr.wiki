@@ -60,6 +60,9 @@
 
 >[29. Ask Me - Bruna Pinos](#29-ask-me---bruna-pinos)
 
+>[30. Dashboard - Icaro Oliveira](#30-dashboard---icaro-oliveira)
+
+>[31. Radar - Icaro Oliveira](#31-radar---icaro-oliveira)
 
 # Léxicos em Grupo
 
@@ -387,4 +390,31 @@
 - O usuário, sendo ele cadastrado ou não,  consegue enviar perguntas ou mensagens ao dono do blog através desta área.
 - O usuário espera esta resposta aparecer no Feed de conteúdo do blog perguntado.
 
+## 30. Dashboard - Icaro Oliveira
+**Noção**
 
+* Seção do site onde o usuário vê atualizações dos outros usuários de acordo com seus interesses, publica novos posts e acessa outras seções do site.  
+
+**Classificação:** Objeto.    
+**Impacto(s):**
+
+* Permite ao usuário fazer um post.  
+* Permite ao usuário visualizar posts das pessoas que ele segue.  
+* Permite ao usuário acessar outras opções do site.  
+* Indica ao usuário novos blogs de acordo com seus interesses.
+
+
+**Sinônimo(s):**
+
+* Painel 
+
+## 31. Radar - Icaro Oliveira
+**Noção:** Ferramenta que exibe os posts que atraíram a atenção da comunidade recentemente.
+
+**Classificação:** Objeto  
+**Impacto(s):**
+
+* A promoção do conteúdo postado pelo usuário original.
+* O acesso dos outros usuários a um conteúdo de alta relevância.
+
+**Sinônimo(s):** - 

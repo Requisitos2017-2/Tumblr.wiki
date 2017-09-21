@@ -480,14 +480,14 @@ Exibir a página de ajuda.
 ## Enviar Perguntas ao Blog - Bruna Pinos
 
 **Objetivo**
-- Enviar perguntas, ou pequenas [mensagens](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#25-mensagem---guilherme-lacerda) ao dono do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) [visitado]((https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos).
+- Enviar perguntas, ou pequenas [mensagens](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#25-mensagem---guilherme-lacerda) ao dono do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) [visitado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos).
 
 **Contexto**
-- Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) ou [Blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) [visitado]((https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos).
+- Local: Site [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) ou [Blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) [visitado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos).
 - Pré Condição:
 
 **Atores**
-- [Usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) ou não no [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), que esteja [visitando]((https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos) outro [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
+- [Usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) ou não no [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), que esteja [visitando](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos) outro [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
 
 **Recurso**
 - [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet)

@@ -64,6 +64,10 @@
 
 >[31. Radar - Icaro Oliveira](#31-radar---icaro-oliveira)
 
+>[32. Comunidade - Guilherme Augusto](#32-comunidade---guilherme-augusto)
+
+>[33. Visitante - Guilherme Augusto](#33-visitante---guilherme-augusto)
+
 # Léxicos em Grupo
 
 ## 1. Chat
@@ -418,3 +422,23 @@
 * O acesso dos outros usuários a um conteúdo de alta relevância.
 
 **Sinônimo(s):** - 
+
+## 32. Comunidade - Guilherme Augusto
+
+**Noção:**​ Conjunto de indivíduos que ficam em harmonia em determinado ambiente, mas especificamente falando no [Tumblr]().
+**Classificação:​** Sujeito.
+**Impacto:**​ Uma comunidade que representa um conjunto de usuários com determinado gosto associado, compartilhando conteúdos a respeito desse gosto.
+**Sinônimos:**
+- Comunidades
+- Público
+
+## 33. Visitante - Guilherme Augusto
+
+**Noção:**​ Indivíduo que visualiza informações do [site]() mas não é [cadastrado]().
+**Classificação:​** Sujeito.
+**Impacto:**​ O visitante entra nos [blogs]() especificados sem realizar o [cadastro]() e o [login]()
+em determinado [blog]().
+**Sinônimos:**
+- Visitantes.
+- Visitas.
+- Usuários não-cadastrados.

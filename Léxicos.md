@@ -56,6 +56,11 @@
 
 >[27. Botão - Arthur Diniz](#27-botão---arthur-diniz)
 
+>[28. Visitar - Bruna Pinos](#28-visitar---bruna-pinos)
+
+>[29. Ask Me - Bruna Pinos](#29-ask-me---bruna-pinos)
+
+
 # Léxicos em Grupo
 
 ## 1. Chat
@@ -356,5 +361,30 @@
 **Impacto(s):**
 - Caixa que permite uma maior interação do usuario com a aplicação.
 - Utilização para disparar acões.
+
+
+## 28. Visitar - Bruna Pinos
+
+**Noção:**
+- Entrar em um [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) para visualizar suas postagens utilizando sua [Url](), estando [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) ou não.
+
+**Classificação:**
+- Verbo.
+
+**Impacto(s):**
+- O usuário, sendo ele cadastrado ou não,  consegue visualizar as postagens.
+
+
+## 29. Ask Me - Bruna Pinos
+
+**Noção:**
+- Em uma mensagem para um [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) pela área chamada Ask Me, estando [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) ou não.
+
+**Classificação:**
+- Verbo.
+
+**Impacto(s):**
+- O usuário, sendo ele cadastrado ou não,  consegue enviar perguntas ou mensagens ao dono do blog através desta área.
+- O usuário espera esta resposta aparecer no Feed de conteúdo do blog perguntado.
 
 

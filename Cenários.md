@@ -37,6 +37,9 @@
 
 >[Enviar Perguntas ao Blog - Bruna Pinos](#enviar-perguntas-ao-blog---bruna-pinos)
 
+>[Acessar outros Blogs - Guilherme Augusto](#acessar-outros-blogs---guilherme-augusto)
+
+>[Visitar Blogs - Guilherme Augusto](#visitar-blogs---guilherme-augusto)
 
 # 1. Cenários em Grupo
 
@@ -499,5 +502,40 @@ Exibir a página de ajuda.
 - O usuário [digita]() sua pergunta ao [dono do blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio)
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) espera a resposta do [dono do blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) na página principal do [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) que se enviou a pergunta.
 
+## Acessar outros Blogs - Guilherme Augusto
 
+**Objetivo:​** Acessar outros blogs para poder visualizar suas postagens.
+**Contexto:**
+- Local - [Site Tumblr]()
+- Pré-condição: Ter realizado o [cadastro]() no [site]() e realizado o [login]().
+**Atores:**​ Qualquer tipo de [usuário]() que já tenha se [cadastrado]().
+**Recursos:**
+- [Internet]()
+- [Computador]()
+**Exceções:**
+- O [usuário]() pode [clicar]() em um [tumblr]() em específico de uma [conta excluída](), ocorrendo a transmissão de informações de forma incorreta.
+**Episódios:**
+- O [usuário]() entra no [site do Tumblr]().
+- O [usuário]() [pesquisa]() por um [blog]() em específico.
+- O [usuário]() [clica]() em um item da lista de [blogs]() retornados a partir da [pesquisa]()
+feita.
+- O [usuário]() [clica]() no [link]() do [blog](), disposto no canto superior da [amostra do
+blog]().
+- O [usuário]() é redirecionado ao [blog]() escolhido.
 
+## Visitar Blogs - Guilherme Augusto
+
+**Objetivo:**​ [Visitar]() [blogs]() de diferentes [temas]() e [conteúdos]().
+**Contexto:**
+- Local - [Site Tumblr]()
+- Pré-condição: Nenhuma
+**Atores:**​ Qualquer tipo de [visitante]() que queira visualizar informações relativas a determinado [blog]().
+**Recursos:**
+- [Internet]()
+- [Computador]()
+**Exceções:**
+- O [usuário]() entra em determinado [blog]() do [Tumblr]() e não consegue visualizar as informações, pelo fato do [dono do blog]() utilizar o [Modo Seguro]().
+**Episódios:**
+- O [visitante]() entra em um [link]() específico de [algum blog]().
+- O [visitante]() visualiza as [postagens](), caso o [blog]() correspondente não esteja
+com o [Modo Seguro]() [ativado]().

@@ -25,7 +25,7 @@
 
 [2. Especificações de Casos de Uso Individuais](#2-especificações-de-casos-de-uso-individuais)
 
->[UC12 - Compartilhar Conteúdo - Guilherme Lacerda](#uc12-compartilhar-conteúdo---guilherme-lacerda)
+>[UC12 - Compartilhar Conteúdo - Guilherme Lacerda](#uc12---compartilhar-conteúdo---guilherme-lacerda)
 
 *** 
 

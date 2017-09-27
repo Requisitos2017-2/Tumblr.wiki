@@ -1,25 +1,25 @@
 # Tema
-- Rede Social
+- TM01 - Rede Social
 
 # Épicos
-- Acesso a todas as funcionalidades do site.
-- Sugerir blogs e noticias para o usuário.
-- Interação do usuário com os post.
-- Interação entre usuários e blogs.
-- Ajustes de perfil e blog.
-- Suporte ao usuário.
+- EP01 - Acesso a todas as funcionalidades do site.
+- EP02 - Sugerir blogs e noticias para o usuário.
+- EP03 - Interação do usuário com os post.
+- EP04 - Interação entre usuários e blogs.
+- EP05 - Ajustes de perfil e blog.
+- EP06 - Suporte ao usuário.
  
 # Funcionalidades (Feature)
-- Publicar diferentes tipos de mídias e textos em um post.
-- Pesquisar blogs e posts.
-- Sugerir assuntos e blogs específicos ao usuário.
-- Chat entre usuários.
-- Explorar conteúdos.
-- Opção de contas.
-- Alterar dados pessoais.
-- Alterar layout do blog.
-- Compartilhamento de conteúdo.
-- Organizar _feed_ de conteúdo.
+- FT01 - Publicar diferentes tipos de mídias e textos em um post.
+- FT02 - Pesquisar blogs e posts.
+- FT03 - Sugerir assuntos e blogs específicos ao usuário.
+- FT04 - Chat entre usuários.
+- FT05 - Explorar conteúdos.
+- FT06 - Opção de contas.
+- FT07 - Alterar dados pessoais.
+- FT08 - Alterar layout do blog.
+- FT09 - Compartilhamento de conteúdo.
+- FT10 - Organizar _feed_ de conteúdo.
 
 
 

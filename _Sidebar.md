@@ -40,6 +40,8 @@
 - [Especificação de Casos de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 
 - [Especificação Suplementar](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+
+- [Product Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog)
 # Cenários a Fazer 
 
 - [Ask me]() (Bruna)

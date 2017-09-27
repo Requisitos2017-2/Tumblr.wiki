@@ -1,3 +1,26 @@
+# Épicos
+- Acesso a todas as funcionalidades do site.
+- Sugerir blogs e noticias para o usuário.
+- Interação do usuário com os post.
+- Interação entre usuários e blogs.
+- Ajustes de perfil e blog.
+- Suporte ao usuário.
+ 
+# Funcionalidades (Feature)
+- Publicar diferentes tipos de mídias e textos em um post.
+- Pesquisar blogs e posts.
+- Sugerir assuntos e blogs específicos ao usuário.
+- Chat entre usuários.
+- Explorar conteúdos.
+- Opção de contas.
+- Alterar dados pessoais.
+- Alterar layout do blog.
+- Compartilhamento de conteúdo.
+- Organizar _feed_ de conteúdo.
+
+
+
+# User Story
 
 |    ID   |      Tipo     |     Eu como    |      Desejo       | De modo que | Prioridade | Status    |
 |:-------:|:-------------:|:--------------:|:-----------------:|:-----------:|:----------:|:---------:|

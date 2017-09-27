@@ -1,20 +1,35 @@
 # Índice
+[1. Especificações dos Casos de Uso em Grupo](#1-especificações-dos-casos-de-uso-em-grupo) 
 
-- [UC01 - Realizar Cadastro](#uc01---realizar-cadastro)
-- [UC02 - Fazer Login](#uc02---fazer-login)
-- [UC03 - Conversar Através de Mensagens](#uc03---conversar-através-de-mensagens)
-- [UC04 - Realizar Buscas de Conteúdos e Blogs](#uc04---realizar-buscas-de-conteúdos-e-blogs)
-- [UC05 - Curtir Posts](#uc05---curtir-posts)
-- [UC06 - Navegar pelo Feed de Conteúdo](#uc06---navegar-pelo-feed-de-conteúdo)
-- [UC07 - Acessar o Perfil](#uc07---acessar-o-perfil)
-- [UC08 - Realizar uma Publicação](#uc08---realizar-uma-publicação)
-- [UC09 - Reblogar Conteúdo](#uc09---reblogar-conteúdo)
-- [UC10 - Explorar Conteúdo](#uc10---explorar-conteúdo)
-- [UC11 - Seguir um Usuário ou Blog](#uc11---seguir-um-usuário-ou-blog)
+>[UC01 - Realizar Cadastro](#uc01---realizar-cadastro)
+
+>[UC02 - Fazer Login](#uc02---fazer-login)
+
+>[UC03 - Conversar Através de Mensagens](#uc03---conversar-através-de-mensagens)
+
+>[UC04 - Realizar Buscas de Conteúdos e Blogs](#uc04---realizar-buscas-de-conteúdos-e-blogs)
+
+>[UC05 - Curtir Posts](#uc05---curtir-posts)
+
+>[UC06 - Navegar pelo Feed de Conteúdo](#uc06---navegar-pelo-feed-de-conteúdo)
+
+>[UC07 - Acessar o Perfil](#uc07---acessar-o-perfil)
+
+>[UC08 - Realizar uma Publicação](#uc08---realizar-uma-publicação)
+
+>[UC09 - Reblogar Conteúdo](#uc09---reblogar-conteúdo)
+
+>[UC10 - Explorar Conteúdo](#uc10---explorar-conteúdo)
+
+>[UC11 - Seguir um Usuário ou Blog](#uc11---seguir-um-usuário-ou-blog)
+
+[2. Especificações de Casos de Uso Individuais](#2-especificações-de-casos-de-uso-individuais)
+
+>[UC12 - Compartilhar Conteúdo - Guilherme Lacerda](#uc12-compartilhar-conteúdo---guilherme-lacerda)
 
 *** 
 
-# Especificações dos Casos de Uso  
+# 1. Especificações dos Casos de Uso em Grupo 
 
 ## UC01 - Realizar Cadastro  
 #### Descrição  
@@ -328,3 +343,33 @@ Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-l
 O usuário agora segue o blog
 
 ---
+
+# 2. Especificações de Casos de Uso Individuais
+
+## UC12 - Compartilhar Conteúdo - Guilherme Lacerda
+
+#### Descrição
+Compartilhar/enviar um conteúdo [postado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) para um outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) via chat.
+
+#### Atores
+Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).  
+
+#### Pré-Condições
+Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).  
+
+#### Fluxo Básico
+**FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [busca]() ou [encontra]() algum conteúdo de seu interesse.  
+**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de compartilhar, exposto na parte inferior do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).  
+**FB03** - O sistema abre uma tela de compartilhamento que terá campos para escolher a pessoa a quem quer que envie o conteúdo.
+**FB04** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escolhe para quem quer enviar o post.
+**FB05** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em compartilhar.
+**FB06** - É aberto uma tela de conversa entre os dois usuários mostrando o post que foi compartilhado.
+
+#### Fluxo Alternativo
+- Não se aplica 
+
+#### Fluxo de Exceção
+**FE01** - Caso seja um visitante (usuário não cadastrado), e tentar compartilhar um [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) redireciona diretamente para a página inicial, para o usuário poder [Realizar Cadastro](#1-realizar-cadastro) ou [Fazer Login](#2-fazer-login).  
+
+#### Pós-Condição
+O usuário compartilha o [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) com outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) e pode haver uma interação.

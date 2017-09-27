@@ -358,11 +358,17 @@ Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3
 Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).  
 
 #### Fluxo Básico
+
 **FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [busca]() ou [encontra]() algum conteúdo de seu interesse.  
-**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de compartilhar, exposto na parte inferior do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).  
+
+**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de compartilhar, exposto na parte inferior do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post). 
+ 
 **FB03** - O sistema abre uma tela de compartilhamento que terá campos para escolher a pessoa a quem quer que envie o conteúdo.
+
 **FB04** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escolhe para quem quer enviar o post.
+
 **FB05** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em compartilhar.
+
 **FB06** - É aberto uma tela de conversa entre os dois usuários mostrando o post que foi compartilhado.
 
 #### Fluxo Alternativo

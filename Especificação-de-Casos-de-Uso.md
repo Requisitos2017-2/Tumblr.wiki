@@ -1,5 +1,5 @@
 # Índice
-[1. Especificações dos Casos de Uso em Grupo](#1-especificações-dos-casos-de-uso-em-grupo) 
+[1. Especificações dos Casos de Uso em Grupo](#1-especificações-dos-casos-de-uso-em-grupo)
 
 >[UC01 - Realizar Cadastro](#uc01---realizar-cadastro)
 
@@ -27,9 +27,12 @@
 
 >[UC12 - Compartilhar Conteúdo - Guilherme Lacerda](#uc12---compartilhar-conteúdo---guilherme-lacerda)
 
-*** 
+>[UC13 - Esquecer a senha - Arthur Diniz](#uc13---esquecer-a-senha---arthur-diniz)
 
-# 1. Especificações dos Casos de Uso em Grupo 
+
+***
+
+# 1. Especificações dos Casos de Uso em Grupo
 
 ## UC01 - Realizar Cadastro  
 #### Descrição  
@@ -57,10 +60,10 @@ Nenhum
 
 **FE01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) informa um [E-mail](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#15-e-mail) inválido  
  * O sistema retorna uma mensagem de erro  
- 
+
 **FE02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não aceita os termos de uso  
  * O sistema envia uma mensagem sobre a obrigatoridade de aceitar a caixa de confirmação  
- 
+
  **FE03** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não preenche algum campo  
  * O sistema impede o cadastro enquanto o campo não for preenchido
 
@@ -88,7 +91,7 @@ O ator possuir um cadastro válido - [Realizar Cadastro](#uc01---realizar-cadast
 
 #### Fluxo Básico
 **FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche seu email no campo reservado.  
-**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica no botão Next. 
+**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica no botão Next.
 **FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche a senha no campo reservado.  
 
 #### Fluxo Alternativo
@@ -330,7 +333,7 @@ Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-l
 #### Fluxo Básico
 **FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [busca]() ou [encontra]() algum [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) de seu interesse.  
 **FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de seguir, exposto na parte superior do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).  
-**FB03** - Agora o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poderá acompanhar todo os [conteúdos]() [postados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) pelo [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) em seu [Feed de Conteúdo](#6-navegar-pelo-feed-de-conteúdo).	
+**FB03** - Agora o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poderá acompanhar todo os [conteúdos]() [postados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) pelo [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) em seu [Feed de Conteúdo](#6-navegar-pelo-feed-de-conteúdo).
 
 #### Fluxo Alternativo
 **FA01** - Se o usuário já segue o blog
@@ -361,8 +364,8 @@ Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-l
 
 **FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [busca]() ou [encontra]() algum conteúdo de seu interesse.  
 
-**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de compartilhar, exposto na parte inferior do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post). 
- 
+**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de compartilhar, exposto na parte inferior do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).
+
 **FB03** - O sistema abre uma tela de compartilhamento que terá campos para escolher a pessoa a quem quer que envie o conteúdo.
 
 **FB04** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escolhe para quem quer enviar o post.
@@ -372,10 +375,41 @@ Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-l
 **FB06** - É aberto uma tela de conversa entre os dois usuários mostrando o post que foi compartilhado.
 
 #### Fluxo Alternativo
-- Não se aplica 
+- Não se aplica
 
 #### Fluxo de Exceção
 **FE01** - Caso seja um visitante (usuário não cadastrado), e tentar compartilhar um [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) redireciona diretamente para a página inicial, para o usuário poder [Realizar Cadastro](#1-realizar-cadastro) ou [Fazer Login](#2-fazer-login).  
 
 #### Pós-Condição
 O usuário compartilha o [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) com outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) e pode haver uma interação.
+
+
+
+## UC13 - Esquecer a senha - Arthur Diniz
+
+#### Descrição
+Apos a solicitação, enviar um link para o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) recuperar sua [senha]() esquecida.
+
+#### Atores
+Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que já tenha se [cadastrado]().  
+
+#### Pré-Condições
+Ter se [cadastrado]().
+
+#### Fluxo Básico
+
+**FB01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escreve o e-mail que deseja recuperar a senha.  
+
+**FB02** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de enviar, exposto na parte inferior da área do texto.
+
+**FB03** - O sistema abre uma tela explicando ao [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que foi enviado para o [e-mail]() dele instruções e um [link]() de recuperação da [senha]() esquecida.
+
+
+#### Fluxo Alternativo
+- Não se aplica
+
+#### Fluxo de Exceção
+**FE01** - Caso não exista um [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) com aquele [e-mail]()([usuário]() não cadastrado), e tentar recuperar [senha](), o [Tumblr]() irá mostrar uma mensagem dizendo que nao exite nenhum [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) cadastrado com esse [e-mail]() e redirecionará para página inicial, onde o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poder [Realizar Cadastro]() ou [Fazer Login]().  
+
+#### Pós-Condição
+O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) recupera sua [senha]() e consegue fazer o [Login]() no [site]().

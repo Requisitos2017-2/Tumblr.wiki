@@ -3,6 +3,8 @@
 |    ID   |      Tipo     |     Eu como    |      Desejo       | De modo que | Prioridade | Status    |
 |:-------:|:-------------:|:--------------:|:-----------------:|:-----------:|:----------:|:---------:|
 |    1    |   Funcional   | Usuário        | navegar pelo feed de conteúdo |    consiga ver todos os post em um só lugar | Alta | To Do |
+|    1    |   Funcional   | Usuário        | cadastrar no site | possa logar no site | Alta | To Do |
+|    1    |   Funcional   | Usuário        | logar no site | tenha acesso a todas funcionalidades do Tumblr | Alta | To Do |
 |    1    |   Funcional   | Usuário        | realizar publicação contendo foto, GIFs, textos, videos... | - | Alta | To Do |
 |    1    |   Funcional   | Usuário        | seguir outros usuários ou blogs | consiga visualizar os posts feitos pelos usuários seguidos | Alta | To Do |
 |    1    |   Funcional   | Usuário        | atribuir tags aos meus posts | a partir da busca realizada pelos usuários, o conteúdo possa ser filtrado | Alta | To Do | 

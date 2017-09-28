@@ -29,6 +29,9 @@
 
 >[UC13 - Esquecer a senha - Arthur Diniz](#uc13---esquecer-a-senha---arthur-diniz)
 
+>[UC14 - Enviar Pergunta ao Blog](#uc14---enviar-pergunta-ao-blog---bruna-pinos)
+
+
 
 ***
 
@@ -413,3 +416,41 @@ Ter se [cadastrado]().
 
 #### Pós-Condição
 O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) recupera sua [senha]() e consegue fazer o [Login]() no [site]().
+
+
+## UC14 - Enviar Pergunta ao Blog
+
+#### Descrição
+O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio), logado ou não, poderá enviar uma mensagem resumida ao dono do blog visitado ou acessado, através do campo "Ask Me".
+
+#### Atores
+Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que já tenha se [cadastrado](), ou usuários sem cadastro prévio.  
+
+#### Pré-Condições
+O dono do blog visitado ter habilitado seu Tumblr a receber mensagens.
+
+#### Fluxo Básico
+
+**FB01** - O [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) [visita](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos) o Tumblr.  
+
+**FB02** - O [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) [**Ask Me**](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#29-ask-me---bruna-pinos), exposto no Tumblr de acordo com o tema do [dono do Blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+
+**FB03** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) envia a pergunta e espera sua resposta na página do blog visitado.
+
+
+#### Fluxo Alternativo
+**FA01** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [loga](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) em seu Tumblr.
+_Continua no_ **FB02**
+
+Ou
+
+Partindo do **FA01** 
+**FA02.1** - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) navega pelo seu feed de notícia.  
+_Continua no_ **FB02**
+
+#### Fluxo de Exceção
+
+**FE01** - Caso o [dono do Blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não tenha habilitado esta funcionalidade, o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não poderá perguntar
+
+#### Pós-Condição
+O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) aguardará, se logado, a resposta em sua **caixa de mensagem**. Caso seja visitante, terá que esperar a resposta aparecer na página do blog perguntado.

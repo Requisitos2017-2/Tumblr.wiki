@@ -29,7 +29,7 @@
 
 >[UC13 - Esquecer a senha - Arthur Diniz](#uc13---esquecer-a-senha---arthur-diniz)
 
->[UC14 - Enviar Pergunta ao Blog](#uc14---enviar-pergunta-ao-blog---bruna-pinos)
+>[UC14 - Enviar Pergunta ao Blog - Bruna Pinos](#uc14---enviar-pergunta-ao-blog---bruna-pinos)
 
 
 
@@ -418,7 +418,7 @@ Ter se [cadastrado]().
 O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) recupera sua [senha]() e consegue fazer o [Login]() no [site]().
 
 
-## UC14 - Enviar Pergunta ao Blog
+## UC14 - Enviar Pergunta ao Blog - Bruna Pinos
 
 #### Descrição
 O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio), logado ou não, poderá enviar uma mensagem resumida ao dono do blog visitado ou acessado, através do campo "Ask Me".

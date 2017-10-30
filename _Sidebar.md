@@ -60,5 +60,5 @@
 
 # Modelagem Estrela
 
-- [iStarSD]()
+- [iStarSD](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD)
 - [iStarSR]()

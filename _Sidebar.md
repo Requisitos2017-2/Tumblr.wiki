@@ -6,7 +6,7 @@
 ### Richpicture 🖼
 
 - [Richpicture :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-V1)
-- [Richpicture Individual :soon:]()
+- [Richpicture Individual :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-Individual)
 
 
 ### Argumentações 📃

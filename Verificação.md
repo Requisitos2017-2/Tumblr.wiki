@@ -6,7 +6,7 @@ Nesse porto então para achar os erros cometidos e identificar as partes necess�
 Apos a reunião levantamos o que estava precisando melhorar e fizemos um check list contendo todas as alterações necessária incluindo as  dicas que foram dadas sobre melhoramentos durante as interações.
 
 
-## CHECKLIST
+## Planejamento
 
 #### Rich Picture
 

@@ -70,6 +70,8 @@
 
 # Léxicos em Grupo
 
+>[34. Computador](#34-computador)
+
 ## 1. Chat
 
 **Noção:** Ferramenta que suporta a interação, privativa, entre dois usuários.    
@@ -448,4 +450,16 @@
 - Visitantes.  
 - Visitas.  
 - Usuários não-cadastrados.  
+
+## 34. Computador
+
+**Noção:** é uma máquina capaz de variados tipos de tratamento automático de informações ou processamento de dados.
+
+**Classificação:** Objeto.
+
+**Impacto(s):** Meio físico para o usuário/visitante acessar o Tumblr.
+
+**Sinônimo(s):**
+- Celular.
+- Tablet
   

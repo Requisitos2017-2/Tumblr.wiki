@@ -11,7 +11,7 @@
 
 ### Argumentações 📃
 - [Argumentação :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1)
-- [Argumentação Individual :soon:]()
+- [Argumentação Individual :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-Individual)
 
 
 # Elicitação de Requisitos

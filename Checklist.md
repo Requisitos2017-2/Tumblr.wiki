@@ -1,4 +1,8 @@
-### Cenário
+### Cenário 
+
+Feito por: Arthur Diniz e Icaro Oliveira
+
+Responsável: Guilherme Lacerda
 
 1 - Todos os cenários possuem título? 
  - Resposta: Sim
@@ -51,6 +55,10 @@
 
 ---
 ### Especificação de Casos de Uso
+
+Feito por: Guilherme Augusto e Bruna Pinos
+
+Responsável: Ícaro Oliveira
 
 1 - Todas as pré-condições estão devidamente informadas nas regras de negócio?
  - Resposta: Não

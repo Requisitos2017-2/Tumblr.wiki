@@ -57,3 +57,8 @@
 - [Esquecer a Senha]() (Arthur Diniz)
 - [Configurar a Conta]() (Arthur Diniz)
 - [Visualizar Posts curtidos]() (Bruna)
+
+# Modelagem Estrela
+
+- [iStarSD]()
+- [iStarSR]()

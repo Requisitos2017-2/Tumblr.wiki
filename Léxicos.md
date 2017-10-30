@@ -68,10 +68,11 @@
 
 >[33. Visitante - Guilherme Augusto](#33-visitante---guilherme-augusto)
 
-# Léxicos em Grupo
+[Léxicos em Grupo](#léxicos-em-grupo)
 
 >[34. Computador](#34-computador)
 
+# Léxicos em Grupo
 ## 1. Chat
 
 **Noção:** Ferramenta que suporta a interação, privativa, entre dois usuários.    

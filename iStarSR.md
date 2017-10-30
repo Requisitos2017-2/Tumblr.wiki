@@ -22,6 +22,11 @@
 
 # 1. iStarSR Geral
 
+![dono do blog - istarsr](https://user-images.githubusercontent.com/26308278/32183827-7874ba44-bd81-11e7-9348-e6b6439d20a4.jpg)
+
+![tumblr - istarsr](https://user-images.githubusercontent.com/26308278/32183828-78906b36-bd81-11e7-9c24-267c5ea6dfd3.jpg)
+
+
 # 2. iStarSR Específicos
 
 ## 2.1 Adicionar Video

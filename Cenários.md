@@ -163,7 +163,7 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio)/[visitante]() [digita]() o que é de seu interesse no [campo de busca](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#19-campo).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio)/[visitante]() [acessa]() algum tópico da sua [pesquisa]().
 
-## 1.5 Curtir [Posts](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post)
+## 1.5 [Curtir](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#7-like) [Posts](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post)
 
 **Objetivo**
 - [curtir](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#7-like) um [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) de um outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).

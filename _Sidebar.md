@@ -46,7 +46,7 @@
 - [Product Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog)
 
 # Análise de Requisitos
-- [Verificação]() 
+- [Verificação](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o) 
 
 # Sprints
 - [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 

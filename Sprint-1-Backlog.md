@@ -29,19 +29,19 @@
 
 #### _**Tasks**_
 
-- [ ] . Criar campos para inserção de dados.
+- [ ] . T1 - Criar campos para inserção de dados.
 
-- [ ] . Validar dados cadastrados.
+- [ ] . T2 - Validar dados cadastrados.
 
-- [ ] . Registrar dados no banco de dados.
+- [ ] . T3 - Registrar dados no banco de dados.
 
 #### Critérios de Aceitação
 
-- [ ] . Criptografia da senha.
+- [ ] . T2/T3 - Criptografia da senha.
 
-- [ ] . O usuário deve ser capaz de se cadastrar no site.
+- [ ] . T1/T2 - O usuário deve ser capaz de se cadastrar no site.
 
-- [ ] . O código adicionado deve ser testado.
+- [ ] . T1/T2/T3 - O código adicionado deve ser testado.
 
 **Responsáveis:** Arthur Diniz e Guilherme Lacerda
 
@@ -51,17 +51,17 @@
 
 #### _**Tasks**_
 
-- [ ] . Criar campos para inserção de dados.
+- [ ] . T1 - Criar campos para inserção de dados.
 
-- [ ] . Validar dados inseridos com do banco de dados.
+- [ ] . T2 - Validar dados inseridos com do banco de dados.
 
-- [ ] . Redirecionar o usuário para a página inicial.
+- [ ] . T3 - Redirecionar o usuário para a página inicial.
 
 #### Critérios de Aceitação
 
-- [ ] . O usuário deve ser capaz de logar no site.
+- [ ] . T1/T2/T3 -  O usuário deve ser capaz de logar no site.
 
-- [ ] . O código adicionado deve ser testado.
+- [ ] . T1/T2/T3 - O código adicionado deve ser testado.
 
 **Responsáveis:** Bruna Pinos e Guilherme Augusto
 
@@ -71,17 +71,17 @@
 
 #### _**Tasks**_
 
-- [ ] . Criar uma área para a navegação no feed de conteúdo.
+- [ ] . T1 - Criar uma área para a navegação no feed de conteúdo.
 
-- [ ] . Suporte para diferentes tipos de mídia.
+- [ ] . T2 - Suporte para diferentes tipos de mídia.
 
-- [ ] . Recuperar posts do banco de dados.
+- [ ] . T3 - Recuperar posts do banco de dados.
 
 #### Critérios de Aceitação
 
-- [ ] . O usuário deve ser capaz de visualizar e navegar o feed de conteúdo.
+- [ ] . T1/T2 - O usuário deve ser capaz de visualizar e navegar o feed de conteúdo.
 
-- [ ] . O código adicionado deve ser testado.
+- [ ] . T1/T2/T3 - O código adicionado deve ser testado.
 
 **Responsáveis:** Ícaro Oliveira e Fernando Aguilar
 

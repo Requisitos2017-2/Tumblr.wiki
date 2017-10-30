@@ -52,17 +52,7 @@
 - [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 
 - [Backlog Sprint-2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-2-Backlog) 
 
-# Cenários a Fazer 
-
-- [Ask me]() (Bruna)
-- [Acessar Outros Blog]() "logado" (Guilherme A.)
-- [VisitarBlogs]() "como visitante" (Guilherme A.)
-- [Compartilhar conteudo]()(Guilherme G.)
-- [Esquecer a Senha]() (Arthur Diniz)
-- [Configurar a Conta]() (Arthur Diniz)
-- [Visualizar Posts curtidos]() (Bruna)
-
 # Modelagem Estrela
 
 - [iStarSD](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD)
-- [iStarSR]()
+- [iStarSR](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR)

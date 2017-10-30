@@ -47,6 +47,7 @@
 
 # Análise de Requisitos
 - [Verificação](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o) 
+- [Checklist](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
 
 # Sprints
 - [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 

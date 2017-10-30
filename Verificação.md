@@ -5,3 +5,44 @@ Nesse porto então para achar os erros cometidos e identificar as partes necess�
 
 Apos a reunião levantamos o que estava precisando melhorar e fizemos um check list contendo todas as alterações necessária incluindo as  dicas que foram dadas sobre melhoramentos durante as interações.
 
+
+## CHECKLIST
+
+#### Rich Picture
+
+- Passar o que tem do individual para a Wiki.
+
+#### Cenário
+- Adicionar mais cenários.
+- Fazer sub cenários (fragmentar).
+- Linkar com os léxicos.
+
+#### Léxico
+- Fazer mais léxicos.
+
+#### Elicitação de requisitos
+- Adicionar mais técnicas de elicitação.
+
+#### Diagrama de caso de uso
+- Fazer mais diagramas.
+- Modificar as setas (include etc).
+
+#### Especificação de caso de uso
+- Fazer mais.
+- Adicionar regras de negócio.
+
+#### Sprints e Backlog
+- Especificar os critérios de aceitação para cada task.
+
+#### Épicos/Features
+- Indicar de quais Épicos derivam as Features.
+- Incrementar o que for necessário.
+
+#### iStar
+- Colocar na Wiki.
+- Fazer mais baseado nos cenários.
+
+#### NFR
+- Aprender como funciona. 
+
+

@@ -542,6 +542,7 @@ blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
 
 **Atores:**​ 
 - Qualquer tipo de [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) que queira visualizar informações relativas a determinado [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
+
 **Recursos:**
 - [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet)
 - [Computador](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador)

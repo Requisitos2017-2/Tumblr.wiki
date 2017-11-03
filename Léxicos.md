@@ -88,6 +88,31 @@
 
 >[42. Sessões Ativas](#42-sessões-ativas)
 
+>[43. Explore](#43-explore)
+
+>[44. Caixa de Entrada](#44-caixa-de-entrada)
+
+>[45. Atividade](#45-atividade)
+
+>[46. Conta](#46-conta)
+
+>[47.Texto](#47-texto)
+
+>[48.Foto](#48-foto)
+
+>[49. Citação](#49-citação)
+
+>[50. Diálogo](#50-diálogo)
+
+>[51. Blogs sugeridos](#51-blogs-sugeridos)
+
+>[52. Áudio](#52-áudio)
+
+>[53. Vídeo](#53-vídeo)
+
+>[54. Nota](#54-nota)
+
+>[55. Fila](#55-fila)
 
 # Léxicos em Grupo
 ## 1. Chat
@@ -214,9 +239,10 @@
 
 **Noção:** Rede de computadores interligados que permite aos usuários trocarem informações entre si e se conectarem ao Tumblr.  
 **Classificação:** Objeto.  
-**Impacto(s):** Conecta o usuário ao Tumblr.  
-
-**Sinônimo(s):** -
+**Impacto(s):**
+- Conecta o usuário ao Tumblr.  
+**Sinônimo(s):**
+- Web
 
 ## 14. Senha
 
@@ -576,3 +602,130 @@
 - Serão mostrados todos os dispositivos que acessaram a conta, além do dia em que foi acessada.
 
 **Sinônimo(s):**
+
+## 43. Explore
+
+**Noção:** Funcionalidade que tem como função filtrar postagens de acordo com os gostos pré-definidos pelo usuário.
+**Classificação:** Objeto.
+**Impacto(s):**
+- O usuário tem as postagens filtradas pelos gostos pela opção “Explore”.
+**Sinônimo(s):**
+- Explorar
+
+## 44. Caixa de Entrada
+
+**Noção:** Funcionalidade que armazena todas as mensagens recebidas pelo blog.
+**Classificação:** Objeto.
+**Impacto(s):**
+- O usuário consegue visualizar todas as mensagens recebidas na opção “Caixa de entrada”.
+**Sinônimo(s):**
+- Inbox
+
+## 45. Atividade
+
+**Noção:** Funcionalidade que permite a visualização do andamento das avaliações das publicações feitas pelo usuário.
+**Classificação:** Objeto.
+**Impacto(s):**
+- O usuário consegue visualizar na opção “Atividade” as avaliações recebidas de cada publicação.
+**Sinônimo(s):**
+
+## 46. Conta
+
+**Noção:** Registro de usuário onde ele tem acesso a todas as funcionalidades do Tumblr.
+**Classificação:** Objeto.
+**Impacto(s):**
+- Cada usuário consegue visualizar os dados de sua conta e de todas as funcionalidades existentes no Tumblr.
+**Sinônimo(s):**
+- Account
+- Contas
+- Conta de usuário
+
+## 47. Texto
+
+**Noção:** Conjunto de palavras escritas que compõem uma publicação.
+**Classificação:** Objeto.
+**Impacto(s):**
+- Cada texto tem seu corpo incluso na publicação.
+**Sinônimo(s):**
+- Text(s)
+- Parágrafo(s)
+- Textos
+
+## 48. Foto
+
+**Noção:** Publicação de qualquer imagem onde pode ser feita o upload do computador ou através de links.
+**Classificação:** Objeto.
+**Impacto(s):** A foto poderá ser visualizada em sua respectiva publicação.
+**Sinônimo(s):**
+- Imagem(s)
+- Fotografia(s)
+- Figura(s)
+- Fotos
+
+## 49. Citação
+
+**Noção:** Publicação de trecho de obras ou frases de pessoas.
+**Classificação:** Objeto.
+**Impacto(s):**
+- A citação poderá ser visualizada onde pode ser informado o autor daquela frase ou trecho de texto.
+**Sinônimo(s):**
+- Citações
+
+## 50. Diálogo
+
+**Noção:** Publicação de histórias ou simples conversas entre personagens.
+**Classificação:** Objeto.
+**Impacto(s):**
+- O diálogo poderá ser visualizado onde cada personagem será destacado entre os textos, em negrito.
+**Sinônimo(s):**
+- Diálogos
+- Fala(s)
+- História(s)
+
+## 51. Blogs sugeridos
+
+**Noção:** Lista de blogs que possuem como tema o mesmo dos gostos pré-definidos pelo usuário.
+**Classificação:** Objeto.
+**Impacto(s):**
+- Os blogs poderão ser visualizados permitindo que o usuário possa seguir ou visualizar o blog listado.
+**Sinônimo(s):**
+- Tumblr(s) sugerido(s)
+
+## 52. Áudio
+
+**Noção:** Publicação de músicas oriundas do Soundcloud e do Spotify, podcasts ou áudios comuns.
+**Classificação:** Objeto.
+**Impacto(s):**
+- O áudio poderá ser escutado a partir da publicação realizada.
+**Sinônimo(s):**
+- Áudios
+- Música(s)
+- Som(ns)
+
+## 53. Vídeo
+
+**Noção:** Publicação de qualquer vídeo onde pode ser feito o upload pelo computador ou através de um link.
+**Classificação:** Objeto.
+**Impacto(s):**
+- O vídeo poderá ser visualizado a partir da publicação realizada.
+**Sinônimo(s):**
+- Vídeos
+- Filmagem(s)
+
+## 54. Nota
+
+**Noção:** Reações e/ou comentários realizados em determinada publicação.
+**Classificação:** Objeto.
+**Impacto(s):**
+- Informa ao usuário a quantidade de curtidas e reblogs em determinada publicação.
+**Sinônimo(s):**
+- Notas
+
+## 55. Fila
+
+**Noção:** Conjunto de publicações que estão ordenadas para serem postadas posteriormente.
+**Classificação:** Objeto.
+**Impacto(s):**
+- É construída uma fila de publicações onde o usuário pode realizá-las quando quiser.
+**Sinônimo(s):**
+- Filas

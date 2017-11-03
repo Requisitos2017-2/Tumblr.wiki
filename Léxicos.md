@@ -72,6 +72,23 @@
 
 >[34. Computador](#34-computador)
 
+>[35. Rascunho](#35-rascunho)
+
+>[36. Filtragem](#36-filtragem)
+
+>[37. Fonte do Conteúdo ](#37-fonte-do-conteúdo)
+
+>[38. URL](#38-url)
+
+>[39. Data do Post](#39-data-do-post)
+
+>[40. Marcador](#40-marcador)
+
+>[41. Disponibilidade](#41-disponibilidade)
+
+>[42. Sessões Ativas](#42-sessões-ativas)
+
+
 # Léxicos em Grupo
 ## 1. Chat
 
@@ -300,7 +317,8 @@
 
 **Noção:** Ação performática que consiste em apertar um botão sobre um lugar específico na tela, esperando alguma reação diretamente proporcional ao lugar onde o clique foi feito.  
 **Classificação:** Verbo.  
-**Impacto(s):** Uma mudança qualquer no estado do sistema.
+**Impacto(s):**
+- Uma mudança qualquer no estado do sistema.
 
 **Sinônimo(s):**
 - Pressionar
@@ -308,7 +326,8 @@
 ## 23. Tumblr
 **Noção:** Plataforma de blog que permite aos usuários publicarem conteúdos multimídia, fotos, vídeos, animações.   
 **Classificação:** Sistema.   
-**Impacto(s):** Liberdade de expressão, personalização de blogs.
+**Impacto(s):**
+- Liberdade de expressão, personalização de blogs.
 
 **Sinônimo(s):**
 - Microblog.
@@ -405,15 +424,15 @@
 **Classificação:** Objeto.    
 **Impacto(s):**
 
-* Permite ao usuário fazer um post.  
-* Permite ao usuário visualizar posts das pessoas que ele segue.  
-* Permite ao usuário acessar outras opções do site.  
-* Indica ao usuário novos blogs de acordo com seus interesses.
+- Permite ao usuário fazer um post.  
+- Permite ao usuário visualizar posts das pessoas que ele segue.  
+- Permite ao usuário acessar outras opções do site.  
+- Indica ao usuário novos blogs de acordo com seus interesses.
 
 
 **Sinônimo(s):**
 
-* Painel 
+* Painel
 
 ## 31. Radar - Icaro Oliveira
 **Noção:** Ferramenta que exibe os posts que atraíram a atenção da comunidade recentemente.
@@ -422,31 +441,31 @@
 
 **Impacto(s):**
 
-* A promoção do conteúdo postado pelo usuário original.
-* O acesso dos outros usuários a um conteúdo de alta relevância.
+- A promoção do conteúdo postado pelo usuário original.
+- O acesso dos outros usuários a um conteúdo de alta relevância.
 
-**Sinônimo(s):** - 
+**Sinônimo(s):** -
 
 ## 32. Comunidade - Guilherme Augusto  
-  
+
 **Noção:** Conjunto de indivíduos que ficam em harmonia em determinado ambiente, mas especificamente falando no Tumblr.  
-  
+
 **Classificação:​**  Sujeito.  
-  
+
 **Impacto(s):** ​ Uma comunidade que representa um conjunto de usuários com determinado gosto associado, compartilhando conteúdos a respeito desse gosto.  
-  
+
 **Sinônimo(s):**   
 - Comunidades  
 - Público  
 
 ## 33. Visitante - Guilherme Augusto  
-  
+
 **Noção:** Indivíduo que visualiza informações do site mas não é cadastrado.  
-  
+
 **Classificação:​** Sujeito.  
-  
+
 **Impacto(s):** O visitante entra nos blogs especificados sem realizar o cadastro e o login em determinado blog.  
-  
+
 **Sinônimo(s):**  
 - Visitantes.  
 - Visitas.  
@@ -454,7 +473,7 @@
 
 ## 34. Computador
 
-**Noção:** é uma máquina capaz de variados tipos de tratamento automático de informações ou processamento de dados.
+**Noção:** É uma máquina capaz de variados tipos de tratamento automático de informações ou processamento de dados.
 
 **Classificação:** Objeto.
 
@@ -463,4 +482,97 @@
 **Sinônimo(s):**
 - Celular.
 - Tablet
-  
+
+## 35. Rascunho
+
+**Noção:** É uma postagem iniciada, mas não publicada.
+
+**Classificação:** Objeto.
+
+**Impacto(s):**
+- A postagem iniciada fica armazena em uma região chamada "Rascunhos"
+
+**Sinônimo(s):**
+- Draft
+- Rascunhos
+
+## 36. Filtragem
+
+**Noção:** É a opção de esconder conteúdo adulto no painel de busca.
+
+**Classificação:** Objeto.
+
+**Impacto(s):**
+- Qualquer tipo de informação de conteúdo sensível será escondido pelo Tumblr
+
+**Sinônimo(s):**
+- Modo Seguro
+
+## 37. Fonte do Conteúdo
+
+**Noção:** Local de onde é retirado a citação publicada pelo usuário.
+
+**Classificação:** Objeto.
+
+**Impacto(s):**
+- A fonte de suas citações estarão disiponíveis.
+
+**Sinônimo(s):**
+- Referência
+
+## 38. URL
+
+**Noção:** "Uniform Resource Locator". Se refere ao endereço de rede no qual se encontra algum recurso informático, como por exemplo um arquivo de computador ou um dispositivo periférico (impressora, equipamento multifuncional, unidade de rede etc.). Essa rede pode ser a Internet, uma rede corporativa (como uma intranet) etc. [URL - Wikipédia](https://pt.wikipedia.org/wiki/URL)
+
+**Classificação:** Objeto.
+
+**Impacto(s):**
+- Qualquer usuário pode acessar seu Tumblr utilizando a URL.
+
+**Sinônimo(s):**
+- Link
+
+## 39. Data do Post
+
+**Noção:** Data que a publicação foi realizada.
+
+**Classificação:** Estado.
+
+**Impacto(s):**
+- Qualquer usuário que visualizar a publicação saberá quão recente esta foi realizada.
+
+**Sinônimo(s):**
+
+## 40. Marcador
+
+**Noção:** Texto iniciado com # que determina o assunto relacionado com a postagem.
+
+**Classificação:** Objeto.
+
+**Impacto(s):**
+- Aquelas postagens com marcadores serão mostradas na busca quando pesquisados alguma palavra chave relacionada.
+
+**Sinônimo(s):**
+- Tag
+
+## 41. Disponibilidade
+
+**Noção:** É opção de deixar visível a outos usuários se o dono do blog está online
+
+**Classificação:** Estado.
+
+**Impacto(s):**
+- Todos aqueles que vitarem o Tumblr verá que o dono está online.
+
+**Sinônimo(s):**
+
+## 42. Sessões Ativas
+
+**Noção:** Local onde é mostrado dispositivos em que foram acessados a conta.
+
+**Classificação:** Estado.
+
+**Impacto(s):**
+- Serão mostrados todos os dispositivos que acessaram a conta, além do dia em que foi acessada.
+
+**Sinônimo(s):**

@@ -27,6 +27,8 @@
 
 >[1.13 Editar Tema do Blog](#113-editar-tema-do-blog)
 
+>[1.14 Excluir Conta](#114-excluir-conta)
+
 [2. Cenários Individuais](#2-cenários-individuais)
 
 >[Compartilhar Conteúdo - Guilherme Lacerda](#compartilhar-conteúdo---guilherme-lacerda)

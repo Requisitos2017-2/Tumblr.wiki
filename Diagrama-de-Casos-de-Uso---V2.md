@@ -15,6 +15,8 @@
 >[2.12 UC12 - Responder Publicação](#212-uc12---responder-publicação)  
 >[2.13 UC13 - Editar Tema do Blog](#213-uc13---editar-tema-do-blog)  
 >[2.14 UC14 - Excluir Conta](#214-uc14---excluir-conta)  
+>[2.15 UC15 - Enviar perguntas ao blog](#215-uc15---enviar-perguntas-ao-blog)  
+>[2.16 UC16 - Acessar outros blogs](#216-uc16---acessar-outros-blogs)   
 
 ## 1. Diagrama de Casos de Uso Geral
 

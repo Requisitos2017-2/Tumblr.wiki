@@ -11,26 +11,24 @@
 - Resposta: Não.
 - Modificações: 
 
->(Data, Versão) : (29/10, V1)
->Autor: Ícaro Oliveira
+>Data : 29/10   
+>Autor: Ícaro Oliveira 
 
->Data: 
->Autor: 
 ## Todos os léxicos possuem classificação?
 - Resposta: Sim.
 - Modificações: 
 > Nada a fazer.
 
->(Data, Versão) : (29/10, V1)
->Autor : Guilherme Lacerda
+>Data : 29/10  
+>Autor : Guilherme Lacerda  
 
 ## Todos os léxicos possuem impactos?
 - Resposta: Sim.
 - Modificações: 
 > Nada a fazer.
 
->(Data, Versão) : (29/10, V1)
->(Autor, Versão) : (Bruna Pinos, V1)
+>Data : 29/10  
+>Autor : Bruna Pinos
 
 ## Todos os léxicos possuem impactos corretamente definidos, com a repetição do léxico correspondente dentro da explicação?
 - Resposta: Não.

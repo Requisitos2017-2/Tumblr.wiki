@@ -11,10 +11,10 @@
 >[2.8 UC08 - Realizar uma Publicação](#28-uc08---realizar-uma-publicação)  
 >[2.9 UC09 - Reblogar Conteúdo](#29-uc09---reblogar-conteúdo)  
 >[2.10 UC10 - Explorar Conteúdo](#210-uc10---explorar-conteúdo)  
->[2.11 UC11 - Seguir um Usuário ou Blog](#211-uc11---seguir-um-usuário-ou-blog)
->[2.12 UC12 - Responder Publicação](#212-uc12---responder-publicação)
->[2.13 UC13 - Editar Tema do Blog](#213-uc13---editar-tema-do-blog)
->[2.14 UC14 - Excluir Conta](#214-uc14---excluir-conta)
+>[2.11 UC11 - Seguir um Usuário ou Blog](#211-uc11---seguir-um-usuário-ou-blog)  
+>[2.12 UC12 - Responder Publicação](#212-uc12---responder-publicação)  
+>[2.13 UC13 - Editar Tema do Blog](#213-uc13---editar-tema-do-blog)  
+>[2.14 UC14 - Excluir Conta](#214-uc14---excluir-conta)  
 
 ## 1. Diagrama de Casos de Uso Geral
 

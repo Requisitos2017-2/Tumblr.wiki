@@ -49,15 +49,15 @@
 - [Verificação](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o) 
 
 ## [Checklist V1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
-- [Léxico V2](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
-- [Cenário V2](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
+- [Léxico](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
+- [Cenário](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
 - [Diagrama de Caso de Uso V2](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-de-Casos-de-Uso)
-- [Especificação de Caso de Uso V2]()
-- [Especificação Suplementar V2]()
-- [Sprint e Backlog V2]()
-- [Épicos e Features V2]()
-- [Diagrama iStar V2]()
-- [Diagrama NRF V2]()
+- [Especificação de Caso de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
+- [Especificação Suplementar]()
+- [Sprint e Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Sprint-e-Backlog)
+- [Épicos e Features](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-%C3%89picos-e-Features)
+- [Diagrama iStar](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-iStar)
+- [Diagrama NRF]()
 
 # Sprints
 - [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 

@@ -30,6 +30,8 @@
 
 ![fazer login](https://user-images.githubusercontent.com/26308278/30649200-35ab1e92-9e0f-11e7-8f13-29f40da381f9.png)  
 
+Responsável: Guilherme Lacerda.
+
 ### 2.3 UC03 - Conversar Através de Mensagens
 
 ![conversar atraves de mensagens](https://user-images.githubusercontent.com/18364727/32172540-1f3e51ec-bd63-11e7-9965-0bcf46daa96f.png) 
@@ -75,3 +77,15 @@
 ### 2.14 UC14 - Excluir Conta
 
 ![cenario14 2](https://user-images.githubusercontent.com/26297247/32555502-11ca36d4-c484-11e7-9f20-2384b36a6be6.jpg)
+
+### 2.15 UC15 - Enviar perguntas ao blog
+
+![copia de enviar perguntas ao blog](https://user-images.githubusercontent.com/26308278/32560450-d7061e48-c490-11e7-976e-140177915425.png)
+
+Responsável: Bruna Pinos
+
+### 2.16 UC16 - Acessar outros blogs
+
+![acessar outros blogs 1](https://user-images.githubusercontent.com/26308278/32560493-ecf7346c-c490-11e7-847c-15dbeeec40d0.jpg)
+
+Responsável: Guilherme Augusto

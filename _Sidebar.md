@@ -47,7 +47,17 @@
 
 # Análise de Requisitos
 - [Verificação](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o) 
-- [Checklist](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
+
+## [Checklist V1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
+- [Léxico V2](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
+- [Cenário V2]()
+- [Diagrama de Caso de Uso V2]()
+- [Especificação de Caso de Uso V2]()
+- [Especificação Suplementar V2]()
+- [Sprint e Backlog V2]()
+- [Épicos e Features V2]()
+- [Diagrama iStar V2]()
+- [Diagrama NRF V2]()
 
 # Sprints
 - [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 

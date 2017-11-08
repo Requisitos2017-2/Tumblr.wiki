@@ -11,7 +11,10 @@
 >[2.8 UC08 - Realizar uma Publicação](#28-uc08---realizar-uma-publicação)  
 >[2.9 UC09 - Reblogar Conteúdo](#29-uc09---reblogar-conteúdo)  
 >[2.10 UC10 - Explorar Conteúdo](#210-uc10---explorar-conteúdo)  
->[2.11. UC11 - Seguir um Usuário ou Blog](#211-uc11---seguir-um-usuário-ou-blog)  
+>[2.11 UC11 - Seguir um Usuário ou Blog](#211-uc11---seguir-um-usuário-ou-blog)
+>[2.12 UC12 - Responder Publicação](#212-uc12---responder-publicação)
+>[2.13 UC13 - Editar Tema do Blog](#213-uc13---editar-tema-do-blog)
+>[2.14 UC14 - Excluir Conta](#214-uc14---excluir-conta)
 
 ## 1. Diagrama de Casos de Uso Geral
 
@@ -60,3 +63,15 @@
 ### 2.11. UC11 - Seguir um Usuário ou Blog
 
 ![seguir um usuario ou blog](https://user-images.githubusercontent.com/26308278/30649222-3edb7db8-9e0f-11e7-8f84-5bab9dda0ba6.jpg)
+
+### 2.12 UC12 - Responder Publicação
+
+![responder_publica](https://user-images.githubusercontent.com/26297247/32555447-eb6b7048-c483-11e7-9c1b-dccc495474e1.jpg)
+
+### 2.13 UC13 - Editar Tema do Blog
+
+![cen_13](https://user-images.githubusercontent.com/26297247/32555485-067bd1fc-c484-11e7-8280-693ff2785820.jpg)
+
+### 2.14 UC14 - Excluir Conta
+
+![cenario14 2](https://user-images.githubusercontent.com/26297247/32555502-11ca36d4-c484-11e7-9f20-2384b36a6be6.jpg)

@@ -71,7 +71,7 @@
 ### 3.1 Brainstorm
 <p align="Justify"> &emsp;&emsp; A ideia de fazer um brainstorm é em relação ao levantamento de requisitos mais técnicos. Tal técnica será aplicada juntamente com a equipe, que está desenvolvendo o projeto da disciplina. É uma técnica das reuniões em grupo mais conhecida para levantamento de requisitos. Ela é utilizada bem inicialmente, quando pouco do processo, produto e projeto é conhecido e contribui significativamente na fase de concepção de um sistema. </p>
  
-<p align="Justify"> &emsp;&emsp; Decidiu-se utilizar esta técnica pois o fluxo de ideias estava em alta devido aos Richpictures (link da wiki) feitos anteriormente. Ela irá ajudar a completar as ideias tidas anteriormente, além eliminar qualquer bloqueio criativo que ocorreram na fase anterior. </p>
+<p align="Justify"> &emsp;&emsp; Decidiu-se utilizar esta técnica pois o fluxo de ideias estava em alta devido aos Richpictures feitos anteriormente. Ela irá ajudar a completar as ideias tidas anteriormente, além eliminar qualquer bloqueio criativo que ocorreram na fase anterior. </p>
 
 <p align="Justify"> &emsp;&emsp; Esta parte servirá para as próximas fases de elicitação, entrevistas e questionário.  </p>
 

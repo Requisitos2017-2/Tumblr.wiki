@@ -50,7 +50,7 @@
 
 ## [Checklist V1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
 - [Léxico](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
-- [Cenário](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
+- [Cenário](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Cen%C3%A1rios)
 - [Diagrama de Caso de Uso V2](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-de-Casos-de-Uso)
 - [Especificação de Caso de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
 - [Especificação Suplementar]()

@@ -1,7 +1,7 @@
 # Histórico de Versionamento
 |Data|Versão| Autores |
 |----|------|---------|
-|28-08| [Versão 1](#versão-1) | Todos |
+|30-08| [Versão 1](#versão-1) | Todos |
 
 ## Índice
 

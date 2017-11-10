@@ -16,3 +16,14 @@
 |    Guilherme Guimarães Lacerda   |     [guiglacerda@gmail.com]()     |           [@guilacerda](https://github.com/guilacerda)           |
 |      ícaro Pereira de Oliveira    |      [icarooliv2@gmail.com]()    |         [@icarooliv](https://github.com/icarooliv)         |
 |        Fernando Ribeiro Aguilar       |     [fernando.aguilar@hotmail.com.br]()    |             [@fernand0aguilar](https://github.com/fernand0aguilar)             |
+
+
+
+## Equipe
+
+|               Nome               |               Email               |                                                   
+|:--------------------------------:|:---------------------------------:|
+|      Maurício Serrano            |        [serr.mau@gmail.com]()     |
+|       Milene Serrano             |       [mileneserrano@unb.br]()    |
+
+

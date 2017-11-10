@@ -1,7 +1,14 @@
+# Histórico de Versionamento
+|Data|Versão|
+|----|------|
+|04-09| [Versão 1](#versão-1) |
+
+# Introdução 
 Levantados os dados do questionário, utilizamos a técnica de priorização MOSCOW para elicitar os requisitos.
 
-## Must Have (Críticos)
+# Versão 1
 
+## Must Have (Críticos)
 ### Publicar <i>"Post"</i>
  
  Descrição: Fazer publicações em seu blog pessoal de mídias em gerais, como fotos, vídeos, "gifs", citações e etc.
@@ -21,8 +28,12 @@ Levantados os dados do questionário, utilizamos a técnica de priorização MOS
 
  Restrição: O e-mail do usuário deve estar cadastrado e a senha deve corresponder ao e-mail fornecido.
 
+##### Data : 04/09
+#### Autor: Guilherme Lacerda & Bruna Pinos
+
+-----------------------
+
 ## Should have (deveria ter)
-----------------
 ### Reblogar um <i>"Post"</i>
 
  Descrição: Compartilhar post de outro usuário, fazendo-o aparecer no feed de notícias de quem rebloga.
@@ -51,8 +62,11 @@ Levantados os dados do questionário, utilizamos a técnica de priorização MOS
 
  Restrição: Nenhuma.
 
-## Could have (Poderia Ter)
+##### Data : 04/09
+#### Autor: Arthur Diniz & Ícaro Oliveira
 -----------------------
+
+## Could have (Poderia Ter)
 ### Conversar mensagens 
 
  Descrição: Usuários logados podem, em uma área específica do Tumblr, conversar entre si através de um chat, onde um envia a mensagem e outro recebe esta.
@@ -100,4 +114,8 @@ Levantados os dados do questionário, utilizamos a técnica de priorização MOS
 Descrição: O usuário acessar uma área onde são mostrados todas as publicações que ele "curtiu".
 
  Restrição: Só usuários logados tem acesso a esta funcionalidade, e sua visibilidade pode ser restringida aos usuários ou só ele mesmo.
+
+##### Data : 04/09
+#### Autor: Guilherme Augusto & Fernando Aguilar
+-----------------------
 

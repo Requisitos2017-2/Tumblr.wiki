@@ -5,7 +5,7 @@
 
 ### Richpicture 🖼
 
-- [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-V1)
+- [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture)
 - [Richpicture Individual](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-Individual)
 
 

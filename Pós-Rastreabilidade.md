@@ -19,9 +19,11 @@
 
 ## Forward-from
 
+<p align="Justify"> &emsp;&emsp;O modelo Forward-from segue uma base de rastrear todos os requisitos desde o inicio ate o final. Na matéria de Requisitos começamos no richpicture e chegamos ate o Historia de Usuário</p>
 ![forward-from](https://user-images.githubusercontent.com/18387694/32660812-742e3dd8-c60b-11e7-8518-de76b13cfbb3.png)
 
 ## Backward-from
+<p align="Justify"> &emsp;&emsp;O modelo Backward-from segue uma base de rastrear todos os requisitos desde o inicio ate o final. Na matéria de Requisitos finalizamos nas Tasks e começamos no richpicture. A planilha identifica toda a rastreabilidade com links que mostrar de onde foram tirados</p>
 ![backward-from](https://user-images.githubusercontent.com/18387694/32660674-dcc0c312-c60a-11e7-91cc-4f08e5bfe802.png)
 
 [Link google drive](https://docs.google.com/spreadsheets/d/1cNHLDgzBhBLqRKMFOwg3ClaJ2JlUHp3_WnAItuuAKxg/edit?usp=sharing)

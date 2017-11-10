@@ -1,3 +1,8 @@
+# Histórico de Versionamento
+|Data|Versão| Autores |
+|----|------|---------|
+|28-08| [Versão 1](#versão-1) | Todos |
+
 ## Índice
 
 [1. Plano de Elicitação de Requisitos](#1-plano-de-elicitação-de-requisitos)
@@ -9,6 +14,8 @@
  >[2.2 Entrevista](#22-entrevista)
 
  >[2.3 Questionário](#23-questionário)
+
+# Versão 1
 
 ## 1. Plano de Elicitação de Requisitos
 

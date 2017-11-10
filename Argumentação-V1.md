@@ -3,6 +3,7 @@
 |----|------|
 |  23-08  |  [Versão 1](#versão-1)  |
 |  04-09  |  [Versão 2](#versão-2)  |
+|  10-11  |  [Versão 3](#versão-3)  |
 
 # Versão 1
 
@@ -41,3 +42,15 @@
 ### Guilherme Augusto
 ![argumentacao-guilherme-augusto](https://user-images.githubusercontent.com/18387694/32179210-fa0c02da-bd75-11e7-880b-f3ca5c06fe81.jpg)
 ##### Data : 04/09
+
+# Versão 3
+
+## Argumentação 1
+![argumentacaoelicitacao](https://user-images.githubusercontent.com/18364727/32674446-6cfbe93c-c63a-11e7-9d6b-6f83eef36728.png)
+##### Data : 10/11   
+##### Autor: Bruna Pinos
+
+## Argumentação 2
+![argumentacaointroducao](https://user-images.githubusercontent.com/18364727/32674447-6d280d00-c63a-11e7-917a-11aa918d4d25.png)
+##### Data : 10/11   
+##### Autor: Bruna Pinos

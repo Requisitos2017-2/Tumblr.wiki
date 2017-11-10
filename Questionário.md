@@ -1,3 +1,8 @@
+# Histórico de Versionamento
+|Data|Versão| Autores |
+|----|------|---------|
+|30-08| [Versão 1](#versão-1) | Todos |
+
 ## Índice
 
 [1. Introdução](#1-introdução)  
@@ -14,6 +19,8 @@
 ## 1. Introdução
 
 <p align="Justify"> &emsp;&emsp; Como segundo passo para nossa elicitação de requisitos, optamos pela criação de um questionário com o objetivo de entender como os usuários do Tumblr se sentem ao utilizá-lo, e, caso nunca tenham tido contato, o que faz o Tumblr não ser atrativo para ele, informando-nos suas preferências, pontos positivos e negativos a respeito do próprio Tumblr e de suas funcionalidades atuais, realizando 9 questões para cada tipo de público: para o que ainda usa ou já utilizou e para o que nunca teve contato.
+
+# Versão 1
 
 ## 2. Questões abordadas
 

@@ -1,4 +1,10 @@
 
+# Histórico de Versionamento
+|  Data   |           Versão        |
+|---------|-------------------------|
+|  10-11  |  [Versão 1](#versão-1)  |
+
+
 # Pós Rastreabilidade
 
 ## Introdução
@@ -16,6 +22,8 @@
 
 
 > _REQUISITOS NÃO PODEM SER EFETIVAMENTE GERENCIADOS SEM RASTREABILIDADE_
+
+# Versão 1
 
 ## Forward-from
 

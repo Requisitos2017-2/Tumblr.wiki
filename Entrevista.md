@@ -1,3 +1,8 @@
+# Histórico de Versionamento
+|Data|Versão| Autores |
+|----|------|---------|
+|28-08| [Versão 1](#versão-1) | Todos |
+
 ## Índice
 
 [1. Introdução](#1-introdução)  
@@ -11,6 +16,8 @@
 <p align="Justify"> &emsp;&emsp; O intuito de realizar a entrevista, como explicitado no plano de elicitação de requisitos, é obter uma base para a construção do nosso questionário, necessariamente entrevistando pessoas que tem algum contato maior com o Tumblr.</p>
 
 <p align="Justify"> &emsp;&emsp;A entrevista foi feita de forma mista, onde mesmo dando a liberdade do entrevistado falar, o próprio foi restringido a responder obrigatoriamente 5 questões. Para a modelagem das questões, utilizamos a técnica de <b><i>Brainstorming</i></b> focando no entendimento do uso do Tumblr e motivação, além do sentimento do usuário ao usar.</p>
+
+# Versão 1
 
 ## 2. Perguntas realizadas
 
@@ -33,7 +40,6 @@
 <p align="Justify"> &emsp;&emsp;A seguir temos o arquivo contendo as perguntas realizadas e as respostas, enumeradas de 1 a 5 e mantendo o anonimato dos entrevistados:</p>
 
 > [Rastreabildade da Entrevista (Arquivo .pdf)](https://github.com/Requisitos2017-2/Tumblr/files/1274863/Elicitacao.de.Requisitos.-.Entrevista.pdf)
-
 
 ## 4. Conclusão
 <p align="Justify"> &emsp;&emsp; Após a coleta e organizaçao das respostas, percebeu-se um fato curioso que consolidou o sucesso do Tumblr: a possibilidade de estar no limiar da anonimidade. A rede social permite, de forma muito mais fácil que outras, que o usuário foque no que ele gosta e não em quem ele é (como por exemplo o Facebook) e encontre pessoas com os gostos iguais ao seu. Além de poder ter uma conta temática, sem a preocupação de tornar-se repetitivo ou atrair menos visitantes. As threads de discussão foram outro ponto alto levantado pelos usuários. Em contrapartida, a parte estrutural foi criticada: o site apresenta alto consumo de banda, otimização baixa forçando o navegador a consumir mais memória e player de vídeo com carregamento bastante lento.

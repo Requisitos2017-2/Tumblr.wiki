@@ -5,25 +5,25 @@
 
 ### Richpicture 🖼
 
-- [Richpicture :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-V1)
-- [Richpicture Individual :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-Individual)
+- [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-V1)
+- [Richpicture Individual](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-Individual)
 
 
 ### Argumentações 📃
-- [Argumentação :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1)
-- [Argumentação Individual :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-Individual)
+- [Argumentação](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1)
+- [Argumentação Individual](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-Individual)
 
 
 # Elicitação de Requisitos
 
 ## Planejamento
 
-- [Plano de Elicitação de Requisitos :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Plano-de-Elicitacao-Requisitos)
+- [Plano de Elicitação de Requisitos](https://github.com/Requisitos2017-2/Tumblr/wiki/Plano-de-Elicitacao-Requisitos)
 
 ## Técnicas de Elicitação utilizadas
 
-- [Entrevista :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista)
-- [Questionário :white_check_mark:](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio)
+- [Entrevista](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista)
+- [Questionário](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio)
 
 ## Técnicas de Priorização utilizadas
 
@@ -48,7 +48,7 @@
 # Análise de Requisitos
 - [Verificação](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o) 
 
-## [Checklist V1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist)
+## Checklist V1
 - [Léxico](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
 - [Cenário](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Cen%C3%A1rios)
 - [Diagrama de Caso de Uso V2](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-de-Casos-de-Uso)

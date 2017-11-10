@@ -4,7 +4,7 @@
 |28-08| [Versão 1](#versão-1) | Todos |
 |10-11| [Versão 2](#versão-2) | Ícaro Oliveira |
 
-## Índice
+## Índice V1
 
 [1. Plano de Elicitação de Requisitos](#1-plano-de-elicitação-de-requisitos)
 
@@ -15,6 +15,16 @@
  >[2.2 Entrevista](#22-entrevista)
 
  >[2.3 Questionário](#23-questionário)
+ >
+## Índice V2
+
+[3. Plano de Elicitação de Requisitos](#3-plano-de-elicitação-de-requisitos)
+
+ >[3.1 Brainstorm](#31-brainstorm)
+
+ >[3.2 Entrevista](#32-entrevista)
+
+ >[3.3 Questionário](#33-questionário)
 
 # Versão 1
 
@@ -48,17 +58,7 @@
 
 # Versão 2
 
-## Índice
-
-[1. Plano de Elicitação de Requisitos](#1-plano-de-elicitação-de-requisitos)
-
- >[1.1 Brainstorm](#11-brainstorm)
-
- >[1.2 Entrevista](#12-entrevista)
-
- >[1.3 Questionário](#13-questionário)
-
-## 1. Plano de Elicitação de Requisitos
+## 3. Plano de Elicitação de Requisitos
 
 <p align="Justify"> &emsp;&emsp; O plano adotado para a elicitação de requisitos do projeto é a mesclagem entre Brainstorm, Questionários e entrevistas. </p>
 
@@ -68,7 +68,7 @@
 
 <p align="Justify"> &emsp;&emsp; Os dados coletados formarão os requisitos que serão adotados, organizados e priorizados no MoSCoW. </p>
 
-### 1.1 Brainstorm
+### 3.1 Brainstorm
 <p align="Justify"> &emsp;&emsp; A ideia de fazer um brainstorm é em relação ao levantamento de requisitos mais técnicos. Tal técnica será aplicada juntamente com a equipe, que está desenvolvendo o projeto da disciplina. </p>
 
 <p align="Justify"> &emsp;&emsp; É uma técnica das reuniões em grupo mais conhecida para levantamento de requisitos. Ela é utilizada bem inicialmente, quando pouco do processo, produto e projeto é conhecido e contribui significativamente na fase de concepção de um sistema.  </p>
@@ -77,13 +77,13 @@
 
 <p align="Justify"> &emsp;&emsp; Esta parte servirá para as próximas fases de elicitação, entrevistas e questionário.  </p>
 
-### 1.2 Entrevista
+### 3.2 Entrevista
 <p align="Justify"> &emsp;&emsp; A entrevista é uma técnica ao buscar requisitos ideias para o sistema. Assim, as questões formuladas servirão para coletar mais requisitos com caráter subjetivo.  </p>
 
 <p align="Justify"> &emsp;&emsp; Foram contactados os usuários antigos do Tumblr para coletar as principais funcionalidades utilizadas por eles, que assim irão virar o modelo para o questionário.  </p>
 
 
-### 1.3 Questionário
+### 3.3 Questionário
 <p align="Justify"> &emsp;&emsp; O questionário é uma técnica capaz de lidar com um número de pessoas, e é muito utilizada quando há uma necessidade de levantamento estatístico sob qualquer aspecto envolvendo os interessados.  </p>
 
 <p align="Justify"> &emsp;&emsp;Para este questionário, será utilizado a ferramenta Google Forms e a divulgação será feita através das redes sociais. Ele terá duração de uma semana.  </p>

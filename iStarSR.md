@@ -34,6 +34,11 @@
 
 <p align="Justify"> &emsp;&emsp;O modelo descreve dependências entre atores . Existem quatro elementos para descrevê-los: objetivo , objetivo suave , tarefa e recurso . O conceito central em i * é de fato o do ator intencional . Os atores organizacionais são vistos como tendo propriedades intencionais, tais como metas, crenças, habilidades e compromissos (conceito de intencionalidade distribuída). Os atores dependem um do outro para que os objetivos sejam alcançados, tarefas a serem realizadas e recursos a serem fornecidos. Dependendo de outros, um ator pode conseguir metas que são difíceis ou impossíveis de alcançar por conta própria; Por outro lado, um ator torna-se vulnerável se os atores dependentes não entregarem. Os atores são estratégicos no sentido de que eles estão preocupados com oportunidades e vulnerabilidades, e buscam o rearranjo de seus ambientes que melhor atendam seus interesses reestruturando relacionamentos intencionais.</p>
 
+#### Razões para utilizar
+<p align="Justify"> &emsp;&emsp;iStar fornece a possibilidade de obter informações em uma fase inicial do processo de engenharia de software. Nos dias anteriores, a UML era usada para tornar a informação visível, mas como a UML freqüentemente se concentra em objetos organizacionais, que não são tão importantes na fase inicial, quando a ênfase deveria ser ajudar as partes interessadas a compreender melhor as várias possibilidades de usar sistemas de informação em suas organizações.</p>
+
+<p align="Justify"> &emsp;&emsp;Os modelos * * oferecem uma série de níveis de análise, em termos de capacidade , capacidade de trabalho , viabilidade e credibilidade.</p>
+
 #### Modelo de Racionalidade Estratégica (SR)
 
 <p align="Justify"> &emsp;&emsp;Um modelo SR permite a modelagem das razões associadas a cada ator e suas dependências, e fornece informações sobre como os atores atingem seus objetivos e metas suaves. Este modelo inclui apenas elementos considerados importantes o bastante para impactar os resultados de um objetivo.</p>

@@ -9,6 +9,8 @@
 
 ### Argumentações 📃
 - [Argumentação](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1)
+- [Argumentação Individual](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-Individual)
+
 
 # Elicitação de Requisitos
 
@@ -68,6 +70,6 @@
 
 # Pós-Rastreabilidade
 ### Matriz de Rastreabilidade
-- [Introdução](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade)
-- [Forward-from](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade)
-- [Backward-from](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade)
+- [Introdução](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade/#introdução)
+- [Forward-from](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade/#forward-from)
+- [Backward-from](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade/#backward-from)

@@ -6,8 +6,6 @@
 ### Richpicture 🖼
 
 - [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture)
-- [Richpicture Individual](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture-Individual)
-
 
 ### Argumentações 📃
 - [Argumentação](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1)
@@ -72,6 +70,6 @@
 
 # Pós-Rastreabilidade
 ### Matriz de Rastreabilidade
-- [Introdução](https://github.com/Requisitos2017-2/Tumblr/wiki)
-- [Forward-from](https://github.com/Requisitos2017-2/Tumblr/wiki)
-- [Backward-from](https://github.com/Requisitos2017-2/Tumblr/wiki)
+- [Introdução](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade)
+- [Forward-from](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade)
+- [Backward-from](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade)

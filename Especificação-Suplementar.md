@@ -39,8 +39,8 @@
 
 [7. Restrições de Design](#7-restrições-de-design)  
 
-> [7.1 Restrição de Design de Linguagem de Programação](#71-restrição-de-design-de-linguagem-de-programação)
-> [7.2 Restrição de Design de Ferramenta](#72-restriçao-de-design-de-ferramenta)  
+ > [7.1 Restrição de Design de Linguagem de Programação](#71-restrição-de-design-de-linguagem-de-programação)    
+ > [7.2 Restrição de Design de Ferramenta](#72-restriçao-de-design-de-ferramenta)   
 
 [8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line](#8-requisitos-de-sistema-de-ajuda-e-de-documentação-de-usuário-on--line)  
 

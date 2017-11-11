@@ -46,8 +46,6 @@
 
 - [Diagramas de Caso de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Diagramas-de-Caso-de-Uso)
 
-- [Diagrama de Caso de Uso V2](https://github.com/Requisitos2017-2/Tumblr/wiki/Diagrama-de-Casos-de-Uso---V2)
-
 - [Especificação de Casos de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#vers%C3%A3o-1)
   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#vers%C3%A3o-2)

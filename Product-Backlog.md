@@ -108,7 +108,7 @@
 ## User Story
 
 |    ID   |      Tipo     |     Eu como    |      Desejo       | De modo que | Prioridade | Status    | ID RELACIONADO (FEATURES) |
-|:-------:|:-------------:|:--------------:|:-----------------:|:-----------:|:----------:|:---------:|
+|:-------:|:-------------:|:--------------:|:-----------------:|:-----------:|:----------:|:---------:|:-------------------------------:|
 |    US01    |   Funcional   | Usuário        | cadastrar no site | possa logar no site | Alta | To Do | FT05 |
 |    US02    |   Funcional   | Usuário        | logar no site | tenha acesso a todas funcionalidades do Tumblr | Alta | To Do | FT06 |
 |    US03    |   Funcional   | Usuário        | navegar pelo feed de conteúdo |    consiga ver todos os post em um só lugar | Alta | To Do | FT02, FT03, FT10 |

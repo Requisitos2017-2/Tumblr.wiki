@@ -10,7 +10,7 @@
 A argumentação possui um papel essencial na sociedade. Diariamente diversas
 pessoas participam de discussões, negociações, deliberações e várias outras atividades
 colaborativas em que o ato de argumentar é constante. A argumentação possibilita às
-pessoas ferramentas para que elas possam defender seus interesses e crenças. [(Cavalcante, A. C. A., 2014)]()
+pessoas ferramentas para que elas possam defender seus interesses e crenças. [(Cavalcante, A. C. A., 2014)](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1/_edit#refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 Para rastrear as argumentações feitas durante o trabalho, em relação à elicitação de requisitos,
 e continuidade da rastreabilidade, foi utilizado o framework ACE 4.
@@ -23,7 +23,7 @@ discutidos em uma reunião.
 
 O framework é composto de uma linguagem para representar as informações extraídas de uma discussão, uma condição
 de aceitabilidade para verificar a existência de consenso entre os participantes e
-procedimentos para checar a condição de aceitabilidade automaticamente.[(Cavalcante, A. C. A., 2014)]()
+procedimentos para checar a condição de aceitabilidade automaticamente.[(Cavalcante, A. C. A., 2014)](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1/_edit#refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 
 Os modelos de argumentação, gerados com base na linguagem contida no ACE,
@@ -33,7 +33,7 @@ servem de entrada ou saída para inferências (It). Os vértices com o rótulo (
 a aplicação de inferências a fim de obter determinadas saídas. Os vértices com rótulo (C)
 representam regras de conflito envolvendo dois ou mais vértices em um grafo. Finalmente,
 os vértices com rótulo (P) representam regras de preferência envolvendo a predileção de
-dois ou mais vértices do grafo. [(Cavalcante, A. C. A., 2014)]()
+dois ou mais vértices do grafo. [(Cavalcante, A. C. A., 2014)](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1/_edit#refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 # Versão 1
 
@@ -87,3 +87,5 @@ dois ou mais vértices do grafo. [(Cavalcante, A. C. A., 2014)]()
 
 
 # Referências Bibliográficas
+> André Cruz Alves Cavalcante, ACE-CAST: Uma Ferramenta de Apoio à Argumentação Colaborativa./ André
+Cruz Alves Cavalcante. – Brasília, DF, 2014-. <b>Disponível em: [http://bdm.unb.br/bitstream/10483/9267/1/2014_AndreCruzAlvesCavalcante.pdf]()</b> <b>Acessado em: 11/11/2017</b>

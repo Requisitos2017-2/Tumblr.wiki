@@ -1,5 +1,11 @@
+# Histórico de Versionamento
+|Data|Versão|
+|----|------|
+|  18-09  |  [Versão 1](#versão-1)  |
+|  27-09  |  [Versão 2](#versão-2)  |
+
 # Índice
-[1. Especificações dos Casos de Uso em Grupo](#1-especificações-dos-casos-de-uso-em-grupo)
+[Versão 1](#versão-1)
 
 >[UC01 - Realizar Cadastro](#uc01---realizar-cadastro)
 
@@ -23,7 +29,7 @@
 
 >[UC11 - Seguir um Usuário ou Blog](#uc11---seguir-um-usuário-ou-blog)
 
-[2. Especificações de Casos de Uso Individuais](#2-especificações-de-casos-de-uso-individuais)
+[Versão 2](#versão-2)
 
 >[UC12 - Compartilhar Conteúdo - Guilherme Lacerda](#uc12---compartilhar-conteúdo---guilherme-lacerda)
 
@@ -31,11 +37,7 @@
 
 >[UC14 - Enviar Pergunta ao Blog - Bruna Pinos](#uc14---enviar-pergunta-ao-blog---bruna-pinos)
 
-
-
-***
-
-# 1. Especificações dos Casos de Uso em Grupo
+# Versão 1
 
 ## UC01 - Realizar Cadastro  
 #### Descrição  
@@ -57,7 +59,7 @@ O usuário deve possuir um endereço de email válido e acesso à internet
 
 #### Fluxo Alternativo  
 
-Nenhum  
+- Nenhum  
 
 #### Fluxo de Exceção  
 
@@ -81,6 +83,10 @@ O usuário criou ou não um cadastro próprio para acessar o site com suas infor
 |-----:|--------------------------------------------------------------------|-----------------|--------------------------|
 | RN01 | Modelo básico de e-mail sendo: exemplo@dominio.com                 | Sim             | FE01                     |
 | RN02 | Senha padronizada com um campo de texto com no mínimo 8 caracteres | Sim             | FE02                     |
+
+##### Data : 18/09   
+##### Autor: Arthur Diniz
+
 ---
 ## UC02 - Fazer Login
 #### Descrição
@@ -115,7 +121,9 @@ O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu
 |-----:|--------------------------------------------------------------------|-----------------|--------------------------|
 | RN01 | Modelo básico de e-mail sendo: exemplo@dominio.com não cadastrado no sistema                | Sim             | FE01                     |
 | RN02 | Senha padronizada com um campo de texto com no mínimo 8 caracteres e relacionado com o email, válido, digitado anteriormente| Sim             | FE02                     |
----
+
+##### Data : 18/09   
+##### Autor: Guilherme Augusto
 
 ---
 ## UC03 - Conversar Através de Mensagens
@@ -144,7 +152,10 @@ Nenhum.
 **FE02** - Enviar [mensagens]() para blogs inexistentes.  
 #### Pós-Condição
 Um chat entro os usuários é aberto.  
-Os dois podem visualizar a mensagem.  
+Os dois podem visualizar a mensagem. 
+
+##### Data : 18/09   
+##### Autor: Guilherme Lacerda 
 
 ---
 ## UC04 - Realizar Buscas de Conteúdos e Blogs
@@ -171,7 +182,10 @@ Acessar o [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23
 Não há exceção.  
 
 #### Pós-Condição
-O usuário é redirecionado para a página com o tópico de sua pesquisa.  
+O usuário é redirecionado para a página com o tópico de sua pesquisa.
+
+##### Data : 18/09   
+##### Autor: Bruna Pinos  
 
 ---
 ## UC05 - Curtir Posts
@@ -198,7 +212,10 @@ Não há fluxo alternativo.
 Caso não esteja [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr), o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) será redirecionado para uma [página]() para [Realizar Cadastro](#1-realizar-cadastro) ou para [Fazer Login](#2-fazer-login).  
 
 #### Pós-Condição
-O dono do post recebe uma notificação de curtida. O usuário agora curtiu o post.  
+O dono do post recebe uma notificação de curtida. O usuário agora curtiu o post. 
+
+##### Data : 18/09   
+##### Autor: Ícaro Oliveira 
 
 ---
 ## UC06 - Navegar pelo Feed de Conteúdo
@@ -223,6 +240,9 @@ Nenhum.
 #### Pós-Condição
 O usuário visualiza e interage com os conteudos exibidos conforme rola a página.  
 
+##### Data : 18/09   
+##### Autor: Guilherme Lacerda
+
 ---
 ## UC07 - Acessar o Perfil
 #### Descrição
@@ -245,6 +265,9 @@ Nenhum.
 Nenhum.
 #### Pós-Condição
 O usuário está disponivel para editar suas configurações pessoais e de apresentação do perfil.
+
+##### Data : 18/09   
+##### Autor: Guilherme Augusto
 
 ---
 ## UC08 - Realizar uma Publicação
@@ -273,6 +296,9 @@ Nenhum.
 #### Pós-Condição
 O usuário criou um novo post no seu blog.
 
+##### Data : 18/09   
+##### Autor: Arthur Diniz
+
 ---
 ## UC09 - Compartilhar de Conteúdo
 #### Descrição
@@ -299,6 +325,9 @@ Tem que ser um [usuário cadastrado]() e estar [logado](https://github.com/Requi
 #### Pós-Condição
 A [publicação]() vai para o [perfil do usuário]().
 
+##### Data : 18/09   
+##### Autor: Bruna Pinos
+
 ---
 ## UC10 - Explorar Conteúdo
 #### Descrição
@@ -321,6 +350,9 @@ Nenhum.
 Nenhum.
 #### Pós-Condição
 O usuário interage com as postagens que aparecem pra ele.
+
+##### Data : 18/09   
+##### Autor: Guilherme Lacerda
 
 ---
 ## UC11 - Seguir um Usuário ou Blog
@@ -348,9 +380,12 @@ Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-l
 #### Pós-Condição
 O usuário agora segue o blog
 
+##### Data : 18/09   
+##### Autor: Guilherme Augusto
+
 ---
 
-# 2. Especificações de Casos de Uso Individuais
+# Versão 2
 
 ## UC12 - Compartilhar Conteúdo - Guilherme Lacerda
 
@@ -386,7 +421,8 @@ Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-l
 #### Pós-Condição
 O usuário compartilha o [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) com outro [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) e pode haver uma interação.
 
-
+##### Data : 27/09   
+##### Autor: Guilherme Lacerda 
 
 ## UC13 - Esquecer a senha - Arthur Diniz
 
@@ -417,6 +453,8 @@ Ter se [cadastrado]().
 #### Pós-Condição
 O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) recupera sua [senha]() e consegue fazer o [Login]() no [site]().
 
+##### Data : 27/09   
+##### Autor: Arthur Diniz
 
 ## UC14 - Enviar Pergunta ao Blog - Bruna Pinos
 
@@ -454,3 +492,6 @@ _Continua no_ **FB02**
 
 #### Pós-Condição
 O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) aguardará, se logado, a resposta em sua **caixa de mensagem**. Caso seja visitante, terá que esperar a resposta aparecer na página do blog perguntado.
+
+##### Data : 27/09   
+##### Autor: Bruna Pinos

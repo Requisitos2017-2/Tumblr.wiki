@@ -14,7 +14,7 @@
 
 ## Planejamento
 
-- [Plano de Elicitação de Requisitos](https://github.com/Requisitos2017-2/Tumblr/wiki/Plano-de-Elicita%C3%A7%C3%A3o-Requisitos)
+- [Plano de Elicitação de Requisitos](https://github.com/Requisitos2017-2/Tumblr/wiki/Plano-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
 
 ## Técnicas de Elicitação utilizadas
 

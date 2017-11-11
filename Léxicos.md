@@ -6,9 +6,16 @@
 <p align="Justify"> &emsp;&emsp;Trata-se de uma técnica que procura descrever os símbolos de uma linguagem. O principal objetivo a ser perseguido pelos Engenheiros de Requisitos é a identificação de palavras ou frases peculiares ao meio social da aplicação sob estudo.</p>
  
 
+# Histórico de Versionamento
+|Data|Versão|
+|----|------|
+|  12-09  |  [Versão 1](#versão-1)  |
+|  20-09  |  [Versão 2](#versão-2)  |
+|  03-11  |  [Versão 3](#versão-3)  |
+
 # Índice  
 
-[Léxicos em Grupo](#léxicos-em-grupo)
+[Versão 1](#versão-1)
 
 >[1.Chat](#1-chat)
 
@@ -56,7 +63,7 @@
 
 >[24.Captcha](#24-captcha)
 
-[Léxicos Individuais](#léxicos-individuais)
+[Versão 2](#versão-2)
 
 >[25. Mensagem - Guilherme Lacerda](#25-mensagem---guilherme-lacerda)
 
@@ -76,7 +83,7 @@
 
 >[33. Visitante - Guilherme Augusto](#33-visitante---guilherme-augusto)
 
-[Léxicos em Grupo](#léxicos-em-grupo)
+[Versão 3](#versão-3)
 
 >[34. Computador](#34-computador)
 
@@ -122,7 +129,7 @@
 
 >[55. Fila](#55-fila)
 
-# Léxicos em Grupo
+# Versão 1
 ## 1. Chat
 
 **Noção:** Ferramenta que suporta a interação, privativa, entre dois usuários.    
@@ -131,7 +138,10 @@
 - Dois usuários tem agora suporte para conversarem entre si.  
 
 **Sinônimo(s):**
-- Sem sinônimos.  
+- Sem sinônimos.
+
+##### Data : 12/09   
+##### Autor: Ícaro Oliveira  
 
 
 ## 2. Entrar
@@ -142,7 +152,10 @@
 - Pode acessar por totalidade as funcionalidades do site.  
 
 **Sinônimo(s):**
-- Sem sinônimos.  
+- Sem sinônimos. 
+
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda 
 
 
 ## 3. Follow
@@ -156,6 +169,9 @@
 **Sinônimo(s):**
 - Sem sinônimos.  
 
+##### Data : 12/09   
+##### Autor: Ícaro Oliveira
+
 ## 4. Gif
 
 **Noção:** Imagem animada, estilo vídeo, sem áudio.  
@@ -166,6 +182,9 @@
 **Sinônimo(s):**
 - Sem sinônimos.  
 
+##### Data : 12/09   
+##### Autor: Guilherme Augusto
+
 ## 5. Post
 
 **Noção:** Divulgação de determinado conteúdo publicado no blog.  
@@ -174,7 +193,10 @@
 - Publicação de posts pelo usuário, que poderão ser visualizados pelos visitantes e seguidores.  
 
 **Sinônimo(s):**
-- Sem sinônimos.  
+- Sem sinônimos. 
+ 
+##### Data : 12/09   
+##### Autor: Bruna Pinos
 
 ## 7. Like
 
@@ -184,7 +206,10 @@
 - Pode distinguir pessoas com maiores interesses das de menor interesse.  
 
 **Sinônimo(s):**
-- Curtir, gostar.  
+- Curtir, gostar. 
+ 
+##### Data : 12/09   
+##### Autor: Arthur Diniz 
 
 ## 8. Profile
 
@@ -195,6 +220,9 @@
 
 **Sinônimo(s):**
 - Perfil.  
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda
 
 ## 9. Reblog
 
@@ -204,7 +232,10 @@
 - A interação entre os usuários cadastrados e os posts, com o modo de compartilhamento, reblog.  
 
 **Sinônimo(s):**
-- Compartilhar, Repost.  
+- Compartilhar, Repost. 
+ 
+##### Data : 12/09   
+##### Autor: Arthur Diniz 
 
 ## 10. Logar  
 
@@ -216,6 +247,9 @@
 **Sinônimo(s):**
 - Entrar
 - Acessar
+ 
+##### Data : 12/09   
+##### Autor: Bruna Pinos
 
 ## 11. Login
 
@@ -224,7 +258,10 @@
 **Impacto(s):**     
 - O usuário realiza o login e tem acesso ao uso de posts, likes e reblogs; acesso a seguir outros blogs e alterar privacidade, entre outras opções.
 
-**Sinônimo(s):**     
+**Sinônimo(s):**    
+ 
+##### Data : 12/09   
+##### Autor: Arthur Diniz 
 
 ## 12. Usuário
 
@@ -242,6 +279,9 @@
 - Blogueiros
 - Fotógrafos
 - Users
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Augusto
 
 ## 13. Internet
 
@@ -251,6 +291,9 @@
 - Conecta o usuário ao Tumblr.  
 **Sinônimo(s):**
 - Web
+ 
+##### Data : 12/09   
+##### Autor: Ícaro Oliveira
 
 ## 14. Senha
 
@@ -263,6 +306,9 @@
 **Sinônimo(s):**
 - Senhas
 - Password
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda
 
 ## 15. E-mail
 
@@ -276,6 +322,9 @@
 **Sinônimo(s):**
 - Endereço eletrônico
 - E-mails
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda
 
 ## 16. Nome de usuário
 
@@ -286,6 +335,9 @@
 
 **Sinônimo(s):**
 - Username
+ 
+##### Data : 12/09   
+##### Autor: Arthur Diniz
 
 ## 17. Cadastrado
 
@@ -301,6 +353,9 @@
 - Cadastro
 - Cadastros
 - Registrado
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Augusto
 
 ## 18. Blog
 
@@ -312,6 +367,9 @@
 
 **Sinônimo(s):**
 - Espaço do usuário
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Augusto
 
 ## 19. Campo
 
@@ -326,6 +384,9 @@
 - Campos.
 - Área de busca.
 - Área de postagem.
+ 
+##### Data : 12/09   
+##### Autor: Bruna Pinos
 
 ## 20. Perfil
 
@@ -337,6 +398,9 @@
 
 **Sinônimo(s):**
 - Profile
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda
 
 ## 21. Botão
 
@@ -346,6 +410,9 @@
 - Ao ser clicado, alguma opção é selecionada e/ou alguma ação é performada no sistema.  
 
 **Sinônimo(s):** -
+ 
+##### Data : 12/09   
+##### Autor: Arthur Diniz
 
 ## 22. Clicar
 
@@ -356,6 +423,9 @@
 
 **Sinônimo(s):**
 - Pressionar
+ 
+##### Data : 12/09   
+##### Autor: Bruna Pinos
 
 ## 23. Tumblr
 **Noção:** Plataforma de blog que permite aos usuários publicarem conteúdos multimídia, fotos, vídeos, animações.   
@@ -367,6 +437,9 @@
 - Microblog.
 - Blog.
 - Rede social.
+ 
+##### Data : 12/09   
+##### Autor: Ícaro Oliveira
 
 ## 24. Captcha
 **Noção:** Funcionalidade que garante que o usuário seja um ser humano em consciência, com habilidades cognitivas superiores a de um robô. Teste de Turing público completamente automatizado para diferenciação entre computadores e humanos.  
@@ -380,9 +453,11 @@
 - Teste de acessibilidade.
 - Teste não sou um robô.
 - Teste visual.
+ 
+##### Data : 12/09   
+##### Autor: Guilherme Augusto
 
-# Léxicos Individuais
-
+# Versão 2
 
 ## 25. Mensagem - Guilherme Lacerda
 
@@ -397,6 +472,8 @@
 - Ferramenta que permite a interação de dois ou mais usuários por mensagem de texto.
 - Utilização para a comunicação entre dois usuários que queiram falar, expressar algo entre si.
 
+##### Data : 20/09   
+##### Autor: Guilherme Lacerda
 
 ## 26. Link - Arthur Diniz
 **Noção:**
@@ -410,7 +487,8 @@
 - Texto que permite a acesso a diferentes parte da mesma pagina ou de paginas diferentes.
 - Utilização para mover usuarios dentro de aplicativos web.
 
-
+##### Data : 20/09   
+##### Autor: Arthur Diniz
 
 ## 27. Botão - Arthur Diniz
 
@@ -425,6 +503,9 @@
 - Caixa que permite uma maior interação do usuario com a aplicação.
 - Utilização para disparar acões.
 
+##### Data : 20/09   
+##### Autor: Arthur Diniz
+
 
 ## 28. Visitar - Bruna Pinos
 
@@ -436,6 +517,9 @@
 
 **Impacto(s):**
 - O usuário, sendo ele cadastrado ou não,  consegue visualizar as postagens.
+
+##### Data : 20/09   
+##### Autor: Bruna Pinos
 
 
 ## 29. Ask Me - Bruna Pinos
@@ -449,6 +533,9 @@
 **Impacto(s):**
 - O usuário, sendo ele cadastrado ou não,  consegue enviar perguntas ou mensagens ao dono do blog através desta área.
 - O usuário espera esta resposta aparecer no Feed de conteúdo do blog perguntado.
+
+##### Data : 20/09   
+##### Autor: Bruna Pinos
 
 ## 30. Dashboard - Icaro Oliveira
 **Noção**
@@ -465,8 +552,10 @@
 
 
 **Sinônimo(s):**
+- Painel
 
-* Painel
+##### Data : 20/09   
+##### Autor: Ícaro Oliveira
 
 ## 31. Radar - Icaro Oliveira
 **Noção:** Ferramenta que exibe os posts que atraíram a atenção da comunidade recentemente.
@@ -480,6 +569,9 @@
 
 **Sinônimo(s):** -
 
+##### Data : 20/09   
+##### Autor: Ícaro Oliveira
+
 ## 32. Comunidade - Guilherme Augusto  
 
 **Noção:** Conjunto de indivíduos que ficam em harmonia em determinado ambiente, mas especificamente falando no Tumblr.  
@@ -491,6 +583,9 @@
 **Sinônimo(s):**   
 - Comunidades  
 - Público  
+
+##### Data : 20/09   
+##### Autor: Guilherme Augusto
 
 ## 33. Visitante - Guilherme Augusto  
 
@@ -505,6 +600,11 @@
 - Visitas.  
 - Usuários não-cadastrados.  
 
+##### Data : 20/09   
+##### Autor: Guilherme Augusto
+
+# Versão 3
+
 ## 34. Computador
 
 **Noção:** É uma máquina capaz de variados tipos de tratamento automático de informações ou processamento de dados.
@@ -515,7 +615,10 @@
 
 **Sinônimo(s):**
 - Celular.
-- Tablet
+- Tablet.
+
+##### Data : 03/11   
+##### Autor: Ícaro Oliveira
 
 ## 35. Rascunho
 
@@ -530,6 +633,9 @@
 - Draft
 - Rascunhos
 
+##### Data : 03/11   
+##### Autor: Guilherme Lacerda
+
 ## 36. Filtragem
 
 **Noção:** É a opção de esconder conteúdo adulto no painel de busca.
@@ -541,6 +647,9 @@
 
 **Sinônimo(s):**
 - Modo Seguro
+
+##### Data : 03/11   
+##### Autor: Bruna Pinos
 
 ## 37. Fonte do Conteúdo
 
@@ -554,6 +663,9 @@
 **Sinônimo(s):**
 - Referência
 
+##### Data : 03/11   
+##### Autor: Bruna Pinos
+
 ## 38. URL
 
 **Noção:** "Uniform Resource Locator". Se refere ao endereço de rede no qual se encontra algum recurso informático, como por exemplo um arquivo de computador ou um dispositivo periférico (impressora, equipamento multifuncional, unidade de rede etc.). Essa rede pode ser a Internet, uma rede corporativa (como uma intranet) etc. [URL - Wikipédia](https://pt.wikipedia.org/wiki/URL)
@@ -566,6 +678,9 @@
 **Sinônimo(s):**
 - Link
 
+##### Data : 03/11   
+##### Autor: Arthur Diniz
+
 ## 39. Data do Post
 
 **Noção:** Data que a publicação foi realizada.
@@ -576,6 +691,9 @@
 - Qualquer usuário que visualizar a publicação saberá quão recente esta foi realizada.
 
 **Sinônimo(s):**
+
+##### Data : 03/11   
+##### Autor: Arthur Diniz
 
 ## 40. Marcador
 
@@ -589,6 +707,9 @@
 **Sinônimo(s):**
 - Tag
 
+##### Data : 03/11   
+##### Autor: Ícaro Oliveira
+
 ## 41. Disponibilidade
 
 **Noção:** É opção de deixar visível a outos usuários se o dono do blog está online
@@ -600,6 +721,9 @@
 
 **Sinônimo(s):**
 
+##### Data : 03/11   
+##### Autor: Guilherme Lacerda
+
 ## 42. Sessões Ativas
 
 **Noção:** Local onde é mostrado dispositivos em que foram acessados a conta.
@@ -610,6 +734,9 @@
 - Serão mostrados todos os dispositivos que acessaram a conta, além do dia em que foi acessada.
 
 **Sinônimo(s):**
+
+##### Data : 03/11   
+##### Autor: Guilherme Augusto
 
 ## 43. Explore  
 
@@ -623,6 +750,9 @@
 **Sinônimo(s):**  
 - Explorar  
 
+##### Data : 03/11   
+##### Autor: Guilherme Lacerda
+
 ## 44. Caixa de Entrada
 
 **Noção:** Funcionalidade que armazena todas as mensagens recebidas pelo blog.  
@@ -635,6 +765,9 @@
 **Sinônimo(s):**  
 - Inbox  
 
+##### Data : 03/11   
+##### Autor: Arthur Diniz
+
 ## 45. Atividade  
 
 **Noção:** Funcionalidade que permite a visualização do andamento das avaliações das publicações feitas pelo usuário.  
@@ -645,6 +778,9 @@
 - O usuário consegue visualizar na opção “Atividade” as avaliações recebidas de cada publicação.  
 
 **Sinônimo(s):**  
+
+##### Data : 03/11   
+##### Autor: Bruna Pinos
 
 ## 46. Conta
 
@@ -660,6 +796,9 @@
 - Contas  
 - Conta de usuário  
 
+##### Data : 03/11   
+##### Autor: Ícaro Oliveira
+
 ## 47. Texto  
 
 **Noção:** Conjunto de palavras escritas que compõem uma publicação.  
@@ -673,6 +812,9 @@
 - Text(s)  
 - Parágrafo(s)  
 - Textos  
+
+##### Data : 03/11   
+##### Autor: Arthur Diniz
 
 ## 48. Foto  
 
@@ -688,6 +830,9 @@
 - Figura(s)  
 - Fotos  
 
+##### Data : 03/11   
+##### Autor: Guilherme Augusto
+
 ## 49. Citação  
 
 **Noção:** Publicação de trecho de obras ou frases de pessoas.  
@@ -699,6 +844,9 @@
 
 **Sinônimo(s):**  
 - Citações  
+
+##### Data : 03/11   
+##### Autor: Guilherme Augusto
 
 ## 50. Diálogo
 
@@ -714,6 +862,9 @@
 - Fala(s)  
 - História(s)  
 
+##### Data : 03/11   
+##### Autor: Bruna Pinos
+
 ## 51. Blogs sugeridos  
 
 **Noção:** Lista de blogs que possuem como tema o mesmo dos gostos pré-definidos pelo usuário.  
@@ -725,6 +876,9 @@
 
 **Sinônimo(s):**  
 - Tumblr(s) sugerido(s)  
+
+##### Data : 03/11   
+##### Autor: Guilherme Lacerda
 
 ## 52. Audio  
 
@@ -740,6 +894,9 @@
 - Música(s)  
 - Som(ns)  
 
+##### Data : 03/11   
+##### Autor: Ícaro Oliveira
+
 ## 53. Vídeo  
 
 **Noção:** Publicação de qualquer vídeo onde pode ser feito o upload pelo computador ou através de um link.  
@@ -753,6 +910,9 @@
 - Vídeos  
 - Filmagem(s)  
 
+##### Data : 03/11   
+##### Autor: Bruna Pinos
+
 ## 54. Nota
 
 **Noção:** Reações e/ou comentários realizados em determinada publicação.  
@@ -765,6 +925,9 @@
 **Sinônimo(s):**  
 - Notas  
 
+##### Data : 03/11   
+##### Autor: Arthur Diniz
+
 ## 55. Fila
 
 **Noção:** Conjunto de publicações que estão ordenadas para serem postadas posteriormente.  
@@ -776,3 +939,6 @@
   
 **Sinônimo(s):**  
 - Filas  
+
+##### Data : 03/11   
+##### Autor: Arthur Diniz

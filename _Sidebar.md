@@ -52,6 +52,8 @@
 - [Especificação Suplementar](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 - [Product Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog#vers%C3%A3o-1)
+   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog#vers%C3%A3o-2)
 
 # Análise de Requisitos
 - [Verificação](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o) 

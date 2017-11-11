@@ -1,9 +1,9 @@
 # Histórico de Versionamento
 |Data|Versão|
 |----|------|
-|  23-08  |  [Versão 1](#versão-1)  |
-|  04-09  |  [Versão 2](#versão-2)  |
-|  10-11  |  [Versão 3](#versão-3)  |
+|  23-08  |  [Versão 1](#2-versão-1)  |
+|  04-09  |  [Versão 2](#3-versão-2)  |
+|  10-11  |  [Versão 3](#4-versão-3)  |
 
 # Índice
 
@@ -148,7 +148,7 @@ jpg)
 
 
 
-# 3. Versão 3
+# 4. Versão 3
 
 ##### Data : 04/09
 #### Autor: TODOS

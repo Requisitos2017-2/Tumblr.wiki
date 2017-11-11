@@ -1,6 +1,7 @@
+![logo](https://user-images.githubusercontent.com/18387694/32693100-e30bd732-c70b-11e7-9bf4-0fe2a092a79b.png)
+
 
 # Pré-Rastreabilidade
-
 
 ### [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture) 🖼
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#2-versão-1)

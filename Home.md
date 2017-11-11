@@ -14,7 +14,7 @@
 |      Bruna Pinos de Oliveira     |     [bruna.pinos@gmail.com]()     |           [@brunapinos](https://github.com/brunapinos)           |
 | Guilherme Augusto Nunes da Silva |  [guilherme.francais@gmail.com]() |           [@guiaugusto](https://github.com/guiaugusto)           |
 |    Guilherme Guimarães Lacerda   |     [guiglacerda@gmail.com]()     |           [@guilacerda](https://github.com/guilacerda)           |
-|      ícaro Pereira de Oliveira    |      [icarooliv2@gmail.com]()    |         [@icarooliv](https://github.com/icarooliv)         |
+|      Ícaro Pereira de Oliveira    |      [icarooliv2@gmail.com]()    |         [@icarooliv](https://github.com/icarooliv)         |
 |        Fernando Ribeiro Aguilar       |     [fernando.aguilar@hotmail.com.br]()    |             [@fernand0aguilar](https://github.com/fernand0aguilar)             |
 
 

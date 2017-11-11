@@ -3,15 +3,12 @@
 
 ## Planejamento
 
-### Richpicture 🖼
-
-- [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture)
+### [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture) 🖼
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#2-versão-1)
   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#3-versão-2)
   * [Versão 3](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#4-versão-3)
  
-### Argumentações 📃
-- [Argumentação](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o)
+### [Argumentações](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o) 📃
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o#versão-1)
   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o#versão-2)
   * [Versão 3](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o#versão-3)
@@ -53,7 +50,6 @@
   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#vers%C3%A3o-2)
 
 - [Especificação Suplementar](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
-   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-Suplementar#vers%C3%A3o-1)
 
 - [Product Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog)
 

@@ -129,10 +129,10 @@
 |    US16    |   Não Funcional   | Desenvolvedor  | criar um algoritmo de recomendação | os usuários possam visualizar, em seu feed de conteúdo, publicações de seu gosto | Alta| To Do | FT11
 |    US17    |   Não Funcional   | Desenvolvedor  | resgatar do banco os posts e informações necessárias | os usuários possam visualizar suas publicações | Alta | To Do| FT05
 |    US18    |   Não Funcional   | Desenvolvedor  | salvar no banco os posts de um usuário | seja mantido os dados de forma persistente | Alta | To Do | FT05
-|    US19    | Não Funcional | Desenvolvedor  | realizar testes na API  | para garantir uma melhor qualidade do código e evitar erros|  Média | To Do | 
-|    US20    | Não Funcional | Usuário        | dar upload de uma imagems ou GIFs com tamanho maior que 50Mb | consiga postar imagens com uma melhor qualidade | Média | To Do |
-|    US21    | Não Funciona  | Desenvolvedor  | limitar tamanho de upload de imagens para ?MB | evite latência no servidor e recupere os dados mais rapidamente | Alta | To Do |
-|    US22    |   Não Funcional   | Desenvolvedor  | criar e utilizar algoritmo de redução de resolução de imagens, videos, GIFs, áudios, etc | carregar paginas mais rápido e utilizar menos dados | Alta | To Do |
+|    US19    | Não Funcional | Desenvolvedor  | realizar testes na API  | para garantir uma melhor qualidade do código e evitar erros|  Média | To Do | - 
+|    US20    | Não Funcional | Usuário        | dar upload de uma imagems ou GIFs com tamanho maior que 50Mb | consiga postar imagens com uma melhor qualidade | Média | To Do | FT01
+|    US21    | Não Funciona  | Desenvolvedor  | limitar tamanho de upload de imagens para ?MB | evite latência no servidor e recupere os dados mais rapidamente | Alta | To Do | FT01
+|    US22    |   Não Funcional   | Desenvolvedor  | criar e utilizar algoritmo de redução de resolução de imagens, videos, GIFs, áudios, etc | carregar paginas mais rápido e utilizar menos dados | Alta | To Do | FT01
 |    US23    |   Funcional   | Usuário        | poder editar meu posts | consiga realizar alterações nos textos nele contido | Alta | To Do | FT10 |
 
 ##### Data : 27/09   

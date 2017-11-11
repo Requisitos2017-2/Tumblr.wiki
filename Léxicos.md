@@ -1,17 +1,16 @@
-# Introdução
-<p align="Justify"> &emsp;&emsp;Uma notação que usa descrição de termos via léxicos é o:</p>
-
-> LAL - Léxico Ampliado da Linguagem
-
-<p align="Justify"> &emsp;&emsp;Trata-se de uma técnica que procura descrever os símbolos de uma linguagem. O principal objetivo a ser perseguido pelos Engenheiros de Requisitos é a identificação de palavras ou frases peculiares ao meio social da aplicação sob estudo.</p>
- 
-
 # Histórico de Versionamento
 |Data|Versão|
 |----|------|
 |  12-09  |  [Versão 1](#versão-1)  |
 |  20-09  |  [Versão 2](#versão-2)  |
 |  03-11  |  [Versão 3](#versão-3)  |
+
+# Introdução
+<p align="Justify"> &emsp;&emsp;Uma notação que usa descrição de termos via léxicos é o:</p>
+
+> LAL - Léxico Ampliado da Linguagem
+
+<p align="Justify"> &emsp;&emsp;Trata-se de uma técnica que procura descrever os símbolos de uma linguagem. O principal objetivo a ser perseguido pelos Engenheiros de Requisitos é a identificação de palavras ou frases peculiares ao meio social da aplicação sob estudo.</p>
 
 # Índice  
 

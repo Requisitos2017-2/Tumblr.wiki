@@ -35,6 +35,9 @@
 # Modelagem
 
 - [Léxicos](https://github.com/Requisitos2017-2/Tumblr/wiki/Léxicos)
+  * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Léxicos#1-versão-1)
+  * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Léxicos#2-versão-2)
+  * [Versão 3](https://github.com/Requisitos2017-2/Tumblr/wiki/Léxicos#3-versão-3)
 
 - [Cenários](https://github.com/Requisitos2017-2/Tumblr/wiki/Cenários)
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Cenários#1-versão-1)
@@ -73,8 +76,6 @@
 
 - [iStarSD](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD)
 - [iStarSR](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR)
-
-
 
 # Pós-Rastreabilidade
 ### Matriz de Rastreabilidade

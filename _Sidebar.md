@@ -24,7 +24,7 @@
 
 - [Entrevista](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista)
 - [Questionário](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio)
-
+- [Observação Participativa](https://github.com/Requisitos2017-2/Tumblr/wiki/Observa%C3%A7%C3%A3o-Participativa)
 ## Técnicas de Priorização utilizadas
 
 - [MoSCoW](https://github.com/Requisitos2017-2/Tumblr/wiki/MoSCoW)

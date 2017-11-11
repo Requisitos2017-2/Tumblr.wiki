@@ -1,4 +1,4 @@
-![logo](https://user-images.githubusercontent.com/18387694/32693100-e30bd732-c70b-11e7-9bf4-0fe2a092a79b.png)
+![logo](https://user-images.githubusercontent.com/18387694/32693134-8befbbfc-c70c-11e7-9ae6-572f880f2134.png)
 
 
 # Pré-Rastreabilidade

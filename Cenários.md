@@ -1,6 +1,15 @@
+# Histórico de Versionamento
+|Data|Versão|
+|----|------|
+|  12-09  |  [1. Versão 1](#1-versão-1)  |
+|  20-09  |  [2. Versão 2](#2-versão-2)  |
+|  07-11  |  [3. Versão 3](#3-versão-3)  |
+
+> Toda versão é sempre um incremento das versões anteriores, junto com as mudanças realizadas em cada cenário, caso haja necessidade.
+
 # Índice
 
-[1. Cenários em Grupo](#1-cenários-em-grupo)
+[1. Versão 1](#1-versão-1)
 >[1.1 Realizar Cadastro](#11-realizar-cadastro)
 
 >[1.2 Fazer Login](#12-fazer-login)
@@ -23,31 +32,33 @@
 
 >[1.11 Seguir um Usuário ou Blog](#111-seguir-um-usuário-ou-blog)
 
->[1.12 Responder Publicação](#112-responder-publicação)
+[2. Versão 2](#2-versão-2)
 
->[1.13 Editar Tema do Blog](#113-editar-tema-do-blog)
+>[2.12 Compartilhar Conteúdo - Guilherme Lacerda](#212-compartilhar-conteúdo---guilherme-lacerda)
 
->[1.14 Excluir Conta](#114-excluir-conta)
+>[2.13 Esquecer a Senha - Arthur Diniz](#213-esquecer-a-senha---arthur-diniz)
 
-[2. Cenários Individuais](#2-cenários-individuais)
+> [2.14 Configurar Conta - Arthur Diniz](#214-configurar-conta---arthur-diniz)
 
->[2.15 Compartilhar Conteúdo - Guilherme Lacerda](#215-compartilhar-conteúdo---guilherme-lacerda)
+> [2.15 Visualizar Seguidores e Seguidos - Icaro Oliveira](#215-visualizar-seguidores-e-seguidos---icaro-oliveira)
 
->[2.16 Esquecer a Senha - Arthur Diniz](#216-esquecer-a-senha---arthur-diniz)
+> [2.16 Acessar Ajuda - Icaro Oliveira](#216-acessar-ajuda---icaro-oliveira)
 
-> [2.17 Configurar Conta - Arthur Diniz](#217-configurar-conta---arthur-diniz)
+>[2.17 Enviar Perguntas ao Blog - Bruna Pinos](#217-enviar-perguntas-ao-blog---bruna-pinos)
 
-> [2.18 Visualizar Seguidores e Seguidos - Icaro Oliveira](#218-visualizar-seguidores-e-seguidos---icaro-oliveira)
+>[2.18 Acessar outros Blogs - Guilherme Augusto](#218-acessar-outros-blogs---guilherme-augusto)
 
-> [2.19 Acessar Ajuda - Icaro Oliveira](#219-acessar-ajuda---icaro-oliveira)
+>[2.19 Visitar Blogs - Guilherme Augusto](#219-visitar-blogs---guilherme-augusto)
 
->[2.20 Enviar Perguntas ao Blog - Bruna Pinos](#220-enviar-perguntas-ao-blog---bruna-pinos)
+# [3. Versão 3](#3-versão-3)
 
->[2.21 Acessar outros Blogs - Guilherme Augusto](#221-acessar-outros-blogs---guilherme-augusto)
+>[3.20 Responder Publicação](#320-responder-publicação)
 
->[2.22 Visitar Blogs - Guilherme Augusto](#222-visitar-blogs---guilherme-augusto)
+>[3.21 Editar Tema do Blog](#321-editar-tema-do-blog)
 
-# 1. Cenários em Grupo
+>[3.22 Excluir Conta](#322-excluir-conta)
+
+# 1. Versão 1
 
 ## 1.1 Realizar Cadastro
 
@@ -81,6 +92,9 @@
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) confirma que não é um robô com o [reCAPTCHA]().
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em “pronto”.
 
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda
+
 ## 1.2 Fazer Login
 
 **Objetivo**
@@ -112,6 +126,9 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) preenche o [campo do login](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#11-login).
 - Após o preenchimento dos [campos](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#19-campo), o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) [login](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#11-login) onde será redirecionado para seu [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile).
 
+##### Data : 12/09   
+##### Autor: Guilherme Augusto
+
 ## 1.3 Conversar através de mensagens
 
 **Objetivo**
@@ -141,6 +158,9 @@ seu trabalho.
 - O [segundo usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) recebe a [mensagem]().
 - O [segundo usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) responde a [mensagem]().
 
+##### Data : 12/09   
+##### Autor: Ícaro Oliveira
+
 ## 1.4 Realizar Buscas de Conteúdos e Blogs
 
 **Objetivo**
@@ -165,6 +185,9 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) ou [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) acessa o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio)/[visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) [digita]() o que é de seu interesse no [campo de busca](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#19-campo).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio)/[visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) [acessa]() algum tópico da sua [pesquisa]().
+
+##### Data : 12/09   
+##### Autor: Arthur Diniz
 
 ## 1.5 [Curtir](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#7-like) [Posts](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post)
 
@@ -192,6 +215,9 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em [curtir](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#7-like) um [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).
 - O [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) está [curtido](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#7-like) pelo [usuário](6-feed-de-conteúdo).
 
+##### Data : 12/09   
+##### Autor: Bruna Pinos
+
 ## 1.6 Navegar pelo feed de Conteúdo
 
 **Objetivo**
@@ -217,6 +243,9 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [navega]() pelo seu [feed]() vendo as [postagens](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) de outros [blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) e/ou [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) interage com os [conteúdos exibidos]().
 
+##### Data : 12/09   
+##### Autor: Bruna Pinos
+
 ## 1.7 Acessar o [Perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile)
 
 **Objetivo**
@@ -241,6 +270,9 @@ seu trabalho.
 **Episódios**
 - Os [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clicam](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na barra de navegação na parte superior, na opção [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile).
 - O [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile) do [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) é aberto onde pode se alterar as configurações da [conta]() e do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog), visualizar os [posts](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) curtidos, [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) seguidos e ajuda.
+
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda
 
 ## 1.8 Realizar uma Publicação
 **Objetivo**
@@ -268,6 +300,9 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escreve/descreve sua [postagem](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em [Publicar]().
 
+##### Data : 12/09   
+##### Autor: Guilherme Lacerda
+
 ## 1.9 [Reblogar](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#9-reblog) Conteúdo
 
 **Objetivo**
@@ -293,6 +328,9 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na opção de [compartilhar](), situada abaixo do [post](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post).
 - A [publicação]() vai para o [perfil](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#8-profile) do [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
 
+##### Data : 12/09   
+##### Autor: Ícaro Oliveira
+
 ## 1.10 Explorar Conteúdo
 
 **Objetivo**
@@ -316,6 +354,9 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na aba de "Explore" que está situada na [barra de navegação]() do [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) escolhe alguma das opções que deseja explorar.
 - O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) mostra ao [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [postagens](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) e [blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) que se pareça com o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
+
+##### Data : 12/09   
+##### Autor: Guilherme Augusto
 
 ## 1.11 Seguir um [Usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) ou Blog
 **Objetivo**
@@ -343,104 +384,12 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [botão](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#21-bot%C3%A3o) de seguir, exposto na parte superior do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
 - Agora o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poderá acompanhar todo os [conteúdos]() [postados](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post) pelo [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) em seu [Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo).
 
-## 1.12 Responder Publicação
+##### Data : 12/09   
+##### Autor: Arthur Diniz
 
-**Objetivo**
-- Responder um post feito por um [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) na qual o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) segue.
+# 2. Versão 2
 
-**Contexto**
-- Local: [Site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
-
-**Pré-Condição**
-- Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
-- Seguir o usuário que efetuou o post.
-
-**Atores**
-- Usuários que estejam [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).
-
-**Recursos**
-- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
-- [Computador](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador), [celular](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador) ou [tablet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador).
-- Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#13-realizar-buscas-de-conteúdos-e-blogs).
-- [Navegar pelo Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo)
-
-**Exceção**
-- Caso seja um [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) ([usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não [cadastrado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado)), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) não disponibilizará a funcionalidade.
-- Caso o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não siga o usuário responsável pela publicação, o Tumblr não disponibiliza a funcionalidade.
-
-**Episódios**
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) encontra um post de um seguidor pela ferramenta de busca, ou navegando em seu feed de notícia.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Responder.
-- Abre uma dialog que permite o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) visualizar comentários anteriores de outras pessoas e/ou realizar um novo comentário como resposta.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) digita o texto desejado no campo indicado para a resposta.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em “Responder”.
-
-
-## 1.13 Editar Tema do Blog
-
-**Objetivo**
-- Trocar tema do blog próprio blog.
-
-**Contexto**
-- Local: [Site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
-
-**Pré-Condição**
-- Ter criado um blog.
-- Ter vontade de trocar o tema.
-
-**Atores**
-- [Usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que estão logados.
-
-**Recursos**
-- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
-- [Computador](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador), [celular](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador) ou [tablet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador).
-- Conhecimento em design.
-
-**Exceção**
-- Caso seja visitante e não tenha criado seu blog. Torna-se impossível a troca de tema.
-
-**Episódios**
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Perfil.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Editar Aparência.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Editar Tema.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) edita o blog e tema a sua vontade.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Salvar.
-
-## 1.14 Excluir Conta
-
-**Objetivo**
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) deseja excluir sua conta.
-
-**Contexto**
-- Local: [Site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
-
-**Pré-Condição**
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) deve estar logado.
-
-**Atores**
-- Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) cadastrado.
-
-**Recursos**
-- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
-- [Computador](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador), [celular](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador) ou [tablet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador).
-
-**Exceção**
-- Caso seja visitante, o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) não disponibilizará a funcionalidade.
-
-**Episódios**
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Perfil".
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Conta".
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) desce a página.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Excluir sua Conta".
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) é redirecionado para uma tela de confirmação.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) digita os dados requeridos nos campos indicados.
-- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Excluir Tudo".
-- A conta foi devidamente excluída.
-
-
-# 2. Cenários Individuais
-
-## 2.15 Compartilhar Conteúdo - Guilherme Lacerda
+## 2.12 Compartilhar Conteúdo - Guilherme Lacerda
 **Objetivo**
 - Compartilhar um conteúdo via [chat](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#1-chat) com outro [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) ou [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
 
@@ -470,12 +419,10 @@ seu trabalho.
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) na seta de compartilhar.
 - É aberto o [chat](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#1-chat) entre os dois [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que interagiram.
 
+##### Data : 20/09   
+##### Autor: Guilherme Lacerda
 
-
-
-
-
-## 2.16 Esquecer a [Senha](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#14-senha) - Arthur Diniz
+## 2.13 Esquecer a [Senha](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#14-senha) - Arthur Diniz
 **Objetivo**
 - Recuperar a [senha](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#14-senha) esquecida através do [e-mail](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#15-e-mail) do [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio).
 
@@ -507,8 +454,10 @@ seu trabalho.
 - Deve se acessar o [e-mail](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#15-e-mail) em que foi enviado e [clicar](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em um [link](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#26-link---arthur-diniz) que foi enviado no corpo do [e-mail](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#15-e-mail).
 - Esse [link](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#26-link---arthur-diniz) irá [redirecionar]() para uma pagina do [tumblr]() onde o [usuario](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) irá digitar sua nova [senha](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#14-senha).
 
+##### Data : 20/09   
+##### Autor: Arthur Diniz
 
-## 2.17 Configurar Conta - Arthur Diniz
+## 2.14 Configurar Conta - Arthur Diniz
 
 **Objetivo**
 - [Usuario](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) poder alterar [propriedades]() da sua [conta](), Painel, Notificações, Aplicativos e Labs.
@@ -536,7 +485,10 @@ seu trabalho.
 - Seleciona a [opção]() Configurações.
 - Uma [janela]() será aberta com todas as [propriedades]() da sua [conta]() e [blog]() que sao possiveis alterar
 
-## 2.18 Visualizar seguidores e seguidos - Icaro Oliveira
+##### Data : 20/09   
+##### Autor: Arthur Diniz
+
+## 2.15 Visualizar seguidores e seguidos - Icaro Oliveira
 
 **Objetivo**
 * Conhecer quem são os seguidores do [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) e quem ele está está seguindo.
@@ -562,7 +514,10 @@ seu trabalho.
 * O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Seguidores.
 * O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) exibe uma lista com os seguidores que o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) possui e outra com os [usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que ele segue.
 
-## 2.19 Acessar Ajuda - Icaro Oliveira
+##### Data : 20/09   
+##### Autor: Ícaro Oliveira
+
+## 2.16 Acessar Ajuda - Ícaro Oliveira
 **Objetivo**  
 Exibir a página de ajuda.
 
@@ -586,8 +541,10 @@ Exibir a página de ajuda.
 * O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) no [link](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#26-link---arthur-diniz) de ajuda.
 * O [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) exibe a seção de ajuda do [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
 
+##### Data : 20/09   
+##### Autor: Ícaro Oliveira
 
-## 2.20 Enviar Perguntas ao [Blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) - Bruna Pinos
+## 2.17 Enviar Perguntas ao [Blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) - Bruna Pinos
 
 **Objetivo**
 - Enviar perguntas, ou pequenas [mensagens](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#25-mensagem---guilherme-lacerda) ao dono do [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) [visitado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#28-visitar---bruna-pinos).
@@ -612,7 +569,10 @@ Exibir a página de ajuda.
 - O usuário [digita]() sua pergunta ao [dono do blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio)
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) espera a resposta do [dono do blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) na página principal do [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) que se enviou a pergunta.
 
-## 2.21 Acessar outros [Blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) - Guilherme Augusto
+##### Data : 20/09   
+##### Autor: Bruna Pinos
+
+## 2.18 Acessar outros [Blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) - Guilherme Augusto
 
 **Objetivo​**  
 
@@ -643,7 +603,10 @@ feita.
 blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
 - O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) é redirecionado ao [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) escolhido.
 
-## 2.22 Visitar [Blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) - Guilherme Augusto
+##### Data : 20/09   
+##### Autor: Guilherme Augusto
+
+## 2.19 Visitar [Blogs](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) - Guilherme Augusto
 
 **Objetivo**
 
@@ -672,3 +635,111 @@ blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
 - O [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) entra em um [link](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#26-link---arthur-diniz) específico de [algum blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog).
 - O [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) visualiza as [postagens](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#5-post), caso o [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) correspondente não esteja
 com o [Modo Seguro]() [ativado]().
+
+##### Data : 20/09   
+##### Autor: Guilherme Augusto
+
+# 3. Versão 3
+
+## 3.20 Responder Publicação
+
+**Objetivo**
+- Responder um post feito por um [blog](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#18-blog) na qual o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) segue.
+
+**Contexto**
+- Local: [Site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+
+**Pré-Condição**
+- Estar [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar) no [site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+- Seguir o usuário que efetuou o post.
+
+**Atores**
+- Usuários que estejam [logado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#10-logar).
+
+**Recursos**
+- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
+- [Computador](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador), [celular](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador) ou [tablet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador).
+- Ferramenta para [Realizar Buscas de Conteúdos e Blogs](#13-realizar-buscas-de-conteúdos-e-blogs).
+- [Navegar pelo Feed de Conteúdo](#16-navegar-pelo-feed-de-conteúdo)
+
+**Exceção**
+- Caso seja um [visitante](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#33-visitante---guilherme-augusto) ([usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não [cadastrado](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#17-cadastrado)), o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) não disponibilizará a funcionalidade.
+- Caso o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) não siga o usuário responsável pela publicação, o Tumblr não disponibiliza a funcionalidade.
+
+**Episódios**
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) encontra um post de um seguidor pela ferramenta de busca, ou navegando em seu feed de notícia.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Responder.
+- Abre uma dialog que permite o [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) visualizar comentários anteriores de outras pessoas e/ou realizar um novo comentário como resposta.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) digita o texto desejado no campo indicado para a resposta.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em “Responder”.
+
+##### Data : 07/11   
+##### Autor: Arthur Diniz
+
+
+## 3.21 Editar Tema do Blog
+
+**Objetivo**
+- Trocar tema do blog próprio blog.
+
+**Contexto**
+- Local: [Site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+
+**Pré-Condição**
+- Ter criado um blog.
+- Ter vontade de trocar o tema.
+
+**Atores**
+- [Usuários](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) que estão logados.
+
+**Recursos**
+- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
+- [Computador](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador), [celular](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador) ou [tablet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador).
+- Conhecimento em design.
+
+**Exceção**
+- Caso seja visitante e não tenha criado seu blog. Torna-se impossível a troca de tema.
+
+**Episódios**
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Perfil.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Editar Aparência.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Editar Tema.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) edita o blog e tema a sua vontade.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) [clica](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#22-clicar) em Salvar.
+
+##### Data : 07/11   
+##### Autor: Guilherme Augusto
+
+## 3.22 Excluir Conta
+
+**Objetivo**
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) deseja excluir sua conta.
+
+**Contexto**
+- Local: [Site](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr).
+
+**Pré-Condição**
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) deve estar logado.
+
+**Atores**
+- Qualquer tipo de [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) cadastrado.
+
+**Recursos**
+- [Internet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#13-internet).
+- [Computador](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador), [celular](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador) ou [tablet](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#34-computador).
+
+**Exceção**
+- Caso seja visitante, o [Tumblr](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#23-tumblr) não disponibilizará a funcionalidade.
+
+**Episódios**
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Perfil".
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Conta".
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) desce a página.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Excluir sua Conta".
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) é redirecionado para uma tela de confirmação.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) digita os dados requeridos nos campos indicados.
+- O [usuário](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos#12-usu%C3%A1rio) clica em "Excluir Tudo".
+- A conta foi devidamente excluída.
+
+##### Data : 07/11   
+##### Autor: Bruna Pinos

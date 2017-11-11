@@ -6,9 +6,9 @@
 ### Richpicture 🖼
 
 - [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture)
-  * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#versão-1)
-  * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#versão-2)
-  * [Versão 3](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#versão-3)
+  * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#2-versão-1)
+  * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#3-versão-2)
+  * [Versão 3](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#4-versão-3)
  
 ### Argumentações 📃
 - [Argumentação](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o)

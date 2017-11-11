@@ -6,7 +6,7 @@
 
 
 ## Índice
-### Versao 1
+### Versão 1
 [1. Diagrama de Casos de Uso Geral](#1-diagrama-de-casos-de-uso-geral)  
 [2. Diagramas de Casos de Uso Específicos](#2-diagramas-de-casos-de-uso-específicos)  
 >[2.1 UC01 - Realizar Cadastro](#21-uc01---realizar-cadastro)  
@@ -21,7 +21,7 @@
 >[2.10 UC10 - Explorar Conteúdo](#210-uc10---explorar-conteúdo)  
 >[2.11. UC11 - Seguir um Usuário ou Blog](#211-uc11---seguir-um-usuário-ou-blog)  
 
-### Versao 2
+### Versão 2
 [1. Diagrama de Casos de Uso Geral](#1-diagrama-de-casos-de-uso-geral)  
 [2. Diagramas de Casos de Uso Específicos](#2-diagramas-de-casos-de-uso-específicos)  
 >[2.1 UC01 - Realizar Cadastro](#21-uc01---realizar-cadastro)  

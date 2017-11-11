@@ -3,11 +3,10 @@
 |----|------|
 |  27-09  |  [Versão 1](#versão-1)  |
 
-# Especificação Suplementar
 
 # Versão 1
 
-# Índice
+## Índice
 [1. Introdução](#1-introdução)  
 
  > [1.1 Finalidade](#11-finalidade)    

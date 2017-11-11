@@ -1,7 +1,6 @@
 
 # Pré-Rastreabilidade
 
-## Planejamento
 
 ### [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture) 🖼
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#2-versão-1)

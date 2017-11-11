@@ -60,14 +60,22 @@
 
 ## Checklist V1
 - [Léxico](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos#vers%C3%A3o-1)
 - [Cenário](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Cen%C3%A1rios)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Cen%C3%A1rios#vers%C3%A3o-1)
+   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Cen%C3%A1rios#vers%C3%A3o-2)
 - [Diagrama de Caso de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-de-Casos-de-Uso)
 - [Especificação de Caso de Uso](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#vers%C3%A3o-1)
 - [Especificação Suplementar]()
 - [Sprint e Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Sprint-e-Backlog)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Sprint-e-Backlog#vers%C3%A3o-1)
 - [Épicos e Features](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-%C3%89picos-e-Features)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-%C3%89picos-e-Features#vers%C3%A3o-1)
 - [Diagrama iStar](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-iStar)
-- [Diagrama NRF](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-NFR)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-iStar#vers%C3%A3o-1)
+- [Diagrama NFR](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-NFR)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-NFR#vers%C3%A3o-1)
 
 # Sprints
 - [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 

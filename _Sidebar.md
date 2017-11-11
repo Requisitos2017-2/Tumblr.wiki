@@ -8,7 +8,7 @@
 - [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture)
 
 ### Argumentações 📃
-- [Argumentação](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o-V1)
+- [Argumentação](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o)
 
 # Elicitação de Requisitos
 

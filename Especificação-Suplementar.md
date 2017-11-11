@@ -1,4 +1,13 @@
-## Índice
+# Histórico de Versionamento
+|Data|Versão|
+|----|------|
+|  27-09  |  [Versão 1](#versão-1)  |
+
+# Especificação Suplementar
+
+# Versão 1
+
+# Índice
 [1. Introdução](#1-introdução)  
 
  > [1.1 Finalidade](#11-finalidade)    
@@ -110,4 +119,5 @@ Estabelecida através de servidores exclusivos que se comunicam via Internet.
 O Tumblr está sob a licença DMCA (Digital Millennium Copyright Act). 
 ## 13. Padrões Aplicáveis
 
-
+##### Data : 27/09   
+##### Autor: TODOS

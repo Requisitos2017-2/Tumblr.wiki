@@ -1,8 +1,8 @@
 # Histórico de Versionamento
 |Data|Versão|
 |----|------|
-|  23-08  |  [Versão 1](#2-versão-1)  |
-|  04-09  |  [Versão 2](#3-versão-2)  |
+|  23-08  |  [Versão 1](#versão-1)  |
+|  04-09  |  [Versão 2](#versão-2)  |
 
 
 ## Índice

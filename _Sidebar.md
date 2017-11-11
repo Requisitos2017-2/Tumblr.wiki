@@ -65,7 +65,7 @@
 - [Sprint e Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Sprint-e-Backlog)
 - [Épicos e Features](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-%C3%89picos-e-Features)
 - [Diagrama iStar](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-iStar)
-- [Diagrama NRF]()
+- [Diagrama NRF](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-NFR)
 
 # Sprints
 - [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 

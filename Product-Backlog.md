@@ -104,6 +104,8 @@
 | FT08 | Alterar layout do blog. | EP01, EP05 |
 | FT09 | Compartilhamento de conteúdo. | EP01 |
 | FT10 | Organizar _feed_ de conteúdo. | EP01 |
+| FT11 | Recomendar conteudos. | EP03, EP04 |
+| FT12 | Pagina de ajuda. | EP06 |
 
 ## User Story
 
@@ -123,10 +125,10 @@
 |    US12    |   Funcional   | Usuário        | configurar minha conta | consiga trocar informações e preferências | Média |To Do | FT08 |
 |    US13    |   Funcional   | Usuário        | editar a aparência do blog | consiga trazer um melhor design e customização do blog | Baixa| To Do | FT08 |
 |    US14    | Não Funcional | Usuário        | ver as atividades recentes do blog | me atualize de minhas ultimas novidades | Baixa | To Do |  FT10 |
-|    US15    | Não Funcional | Desenvolvedor  | criar uma pagina de ajuda | auxilie os usuários a terem uma melhor interação com o site | Média | To Do | 
-|    US16    |   Não Funcional   | Desenvolvedor  | criar um algoritmo de recomendação | os usuários possam visualizar, em seu feed de conteúdo, publicações de seu gosto | Alta| To Do |
-|    US17    |   Não Funcional   | Desenvolvedor  | resgatar do banco os posts e informações necessárias | os usuários possam visualizar suas publicações | Alta | To Do|
-|    US18    |   Não Funcional   | Desenvolvedor  | salvar no banco os posts de um usuário | seja mantido os dados de forma persistente | Alta | To Do |
+|    US15    | Não Funcional | Desenvolvedor  | criar uma pagina de ajuda | auxilie os usuários a terem uma melhor interação com o site | Média | To Do | FT12
+|    US16    |   Não Funcional   | Desenvolvedor  | criar um algoritmo de recomendação | os usuários possam visualizar, em seu feed de conteúdo, publicações de seu gosto | Alta| To Do | FT11
+|    US17    |   Não Funcional   | Desenvolvedor  | resgatar do banco os posts e informações necessárias | os usuários possam visualizar suas publicações | Alta | To Do| FT05
+|    US18    |   Não Funcional   | Desenvolvedor  | salvar no banco os posts de um usuário | seja mantido os dados de forma persistente | Alta | To Do | FT05
 |    US19    | Não Funcional | Desenvolvedor  | realizar testes na API  | para garantir uma melhor qualidade do código e evitar erros|  Média | To Do | 
 |    US20    | Não Funcional | Usuário        | dar upload de uma imagems ou GIFs com tamanho maior que 50Mb | consiga postar imagens com uma melhor qualidade | Média | To Do |
 |    US21    | Não Funciona  | Desenvolvedor  | limitar tamanho de upload de imagens para ?MB | evite latência no servidor e recupere os dados mais rapidamente | Alta | To Do |

@@ -50,7 +50,7 @@
 
 >[2.19 Visitar Blogs - Guilherme Augusto](#219-visitar-blogs---guilherme-augusto)
 
-# [3. Versão 3](#3-versão-3)
+[3. Versão 3](#3-versão-3)
 
 >[3.20 Responder Publicação](#320-responder-publicação)
 

@@ -5,6 +5,36 @@
 |  04-09  |  [Versão 2](#versão-2)  |
 |  10-11  |  [Versão 3](#versão-3)  |
 
+# Introdução
+
+A argumentação possui um papel essencial na sociedade. Diariamente diversas
+pessoas participam de discussões, negociações, deliberações e várias outras atividades
+colaborativas em que o ato de argumentar é constante. A argumentação possibilita às
+pessoas ferramentas para que elas possam defender seus interesses e crenças. [(Cavalcante, A. C. A., 2014)]()
+
+Para rastrear as argumentações feitas durante o trabalho, em relação à elicitação de requisitos,
+e continuidade da rastreabilidade, foi utilizado o framework ACE 4.
+
+O ACE 4
+(JURETA; MYLOPOULOS; FAULKNER, 2009. Citado por Cavalcante, A. C. A., 2014) é um framework de argumentação
+baseado em proposições que possui origem na engenharia de requisitos. Este
+framework oferece maneiras de modelar e raciocinar acerca da validação relativa dos requisitos
+discutidos em uma reunião.
+
+O framework é composto de uma linguagem para representar as informações extraídas de uma discussão, uma condição
+de aceitabilidade para verificar a existência de consenso entre os participantes e
+procedimentos para checar a condição de aceitabilidade automaticamente.[(Cavalcante, A. C. A., 2014)]()
+
+
+Os modelos de argumentação, gerados com base na linguagem contida no ACE,
+são grafos direcionados com rótulos. Os vértices são classificados com base em quatro
+rótulos: i, It, P e C. Os vértices com rótulo (i) representam vértices de informação que
+servem de entrada ou saída para inferências (It). Os vértices com o rótulo (I) representam
+a aplicação de inferências a fim de obter determinadas saídas. Os vértices com rótulo (C)
+representam regras de conflito envolvendo dois ou mais vértices em um grafo. Finalmente,
+os vértices com rótulo (P) representam regras de preferência envolvendo a predileção de
+dois ou mais vértices do grafo. [(Cavalcante, A. C. A., 2014)]()
+
 # Versão 1
 
 ## Argumentação 1
@@ -54,3 +84,6 @@
 ![argumentacaointroducao](https://user-images.githubusercontent.com/18364727/32674447-6d280d00-c63a-11e7-917a-11aa918d4d25.png)
 ##### Data : 10/11   
 ##### Autor: Bruna Pinos
+
+
+# Referências Bibliográficas

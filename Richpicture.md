@@ -27,7 +27,7 @@
 
 ---
 
-[3. Versão 2](#versão-2)
+[2. Versão 2](#versão-2)
 
 >[3.1 Grupo](#21-grupo)
 
@@ -43,7 +43,7 @@
 
 ---
 
-[2. Versão 3](#versão-3)
+[3. Versão 3](#versão-3)
 
 >[2.1 Grupo](#21-grupo)
 

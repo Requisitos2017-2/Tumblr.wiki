@@ -28,6 +28,8 @@
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio#vers%C3%A3o-1)
    * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio#vers%C3%A3o-2)
 - [Observação Participativa](https://github.com/Requisitos2017-2/Tumblr/wiki/Observa%C3%A7%C3%A3o-Participativa)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Observa%C3%A7%C3%A3o-Participativa#vers%C3%A3o-1)
+
 ## Técnicas de Priorização utilizadas
 
 - [MoSCoW](https://github.com/Requisitos2017-2/Tumblr/wiki/MoSCoW)

@@ -67,7 +67,7 @@
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o#vers%C3%A3o-1)
    * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o#vers%C3%A3o-2)
 
-## Checklist V1
+## Checklist
 - [Léxico](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos)
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-L%C3%A9xicos#vers%C3%A3o-1)
 - [Cenário](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Cen%C3%A1rios)

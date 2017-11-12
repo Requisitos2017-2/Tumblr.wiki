@@ -1,7 +1,9 @@
 ## Histórico de Versionamento
 |Data|Versão|
 |----|------|
-|  11-11  |  [Versão 1](#versão-1)  |
+|  11-09  |  [Versão 1](#versão-1)  |
+
+# Versão 1
 
 ## Resultados
 Como resultado, percebemos que, relacionado à primeira questão levantada pelo brainstorming, o anonimato é algo prezado aos usuários. Isto faz com que eles se sintam mais confortáveis em não expor sentimentos e opiniões sem terem medos de serem julgados e mal vistos, é uma oportunidade de expressar os sentimentos de forma mais livre, sendo esse também um ponto que faz o Tumblr ser atraente. 

@@ -86,6 +86,7 @@
 # Modelagem Estrela
 
 - [iStarSD](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD#vers%C3%A3o-1)
 - [iStarSR](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR)
 
 # Pós-Rastreabilidade

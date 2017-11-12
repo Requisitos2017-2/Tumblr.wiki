@@ -24,6 +24,8 @@
 
 - [Entrevista](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista)
 - [Questionário](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio#vers%C3%A3o-1)
+   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio#vers%C3%A3o-2)
 - [Observação Participativa](https://github.com/Requisitos2017-2/Tumblr/wiki/Observa%C3%A7%C3%A3o-Participativa)
 ## Técnicas de Priorização utilizadas
 
@@ -85,7 +87,7 @@
    * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-2)
 - [Backlog Sprint-2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-2-Backlog) 
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-1)
-   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-1)
+   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-2)
 
 # Modelagem Estrela
 

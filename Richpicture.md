@@ -1,15 +1,15 @@
 # Histórico de Versionamento
 |Data|Versão|
 |----|------|
-|  23-08  |  [Versão 1](#2-versão-1)  |
-|  04-09  |  [Versão 2](#3-versão-2)  |
-|  10-11  |  [Versão 3](#4-versão-3)  |
+|  23-08  |  [Versão 1](#versão-1)  |
+|  04-09  |  [Versão 2](#versão-2)  |
+|  10-11  |  [Versão 3](#versão-3)  |
 
 # Índice
 
 [1. Introdução](#1-introdução)
 
-[Versão 1](#versão-1)
+- [Versão 1](#versão-1)
 
 >[2.1 Grupo](#21-grupo)
 
@@ -27,7 +27,7 @@
 
 ---
 
-[Versão 2](#versão-2)
+- [Versão 2](#versão-2)
 
 >[3.1 Grupo](#21-grupo)
 
@@ -43,15 +43,15 @@
 
 ---
 
-[Versão 3](#versão-3)
+- [Versão 3](#versão-3)
 
->[4.1 Grupo(#41-grupo)
+>[4.1 Grupo](#41-grupo)
 
->[4.2 Grupo(#42-grupo)
+>[4.2 Grupo](#42-grupo)
 
->[4.3 Grupo(#43-grupo)
+>[4.3 Grupo](#43-grupo)
 
->[4.4 Grupo(#44-grupo)
+>[4.4 Grupo](#44-grupo)
 
 
 # 1. Introdução 

@@ -50,6 +50,7 @@
   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso#vers%C3%A3o-2)
 
 - [Especificação Suplementar](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Especifica%C3%A7%C3%A3o-Suplementar#vers%C3%A3o-1)
 
 - [Product Backlog](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog)
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog#vers%C3%A3o-1)

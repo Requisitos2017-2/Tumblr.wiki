@@ -1,7 +1,7 @@
 # Histórico de Versionamento
 |Data|Versão|
 |----|------|
-|  ??-??  |  [Versão 1](#versão-1)  |
+|  31-10  |  [Versão 1](#versão-1)  |
 
 
 # Índice
@@ -64,23 +64,47 @@ Fonte: [https://en.wikipedia.org/wiki/I*](https://en.wikipedia.org/wiki/I*)
 
 ![adicionarvideo](https://user-images.githubusercontent.com/18364727/32182897-f03752ce-bd7e-11e7-9487-543592dbc33f.png)
 
+##### Data : 31/10   
+##### Autor: Guilherme Augusto
+
 ## 3.2 Adicionar Texto
 ![adicionartexto](https://user-images.githubusercontent.com/18364727/32182938-0cc0b3ea-bd7f-11e7-91ee-4a25af252620.png)
+
+##### Data : 31/10   
+##### Autor: Guilherme Lacerda
 
 ## 3.3 Adicionar Link
 ![adicionarlink](https://user-images.githubusercontent.com/18364727/32182974-29822a04-bd7f-11e7-9890-293509a100b8.png)
 
+##### Data : 31/10   
+##### Autor: Arthur Diniz
+
 ## 3.4 Adicionar Imagem
 ![adicionarimagem](https://user-images.githubusercontent.com/18364727/32182982-2f5008fc-bd7f-11e7-8f5c-fbb1d78831d1.png)
+
+##### Data : 31/10   
+##### Autor: Bruna Pinos
 
 ## 3.5 Adicionar Gif
 ![adicionargif](https://user-images.githubusercontent.com/18364727/32183019-466a58da-bd7f-11e7-87ac-723337f9231e.png)
 
+##### Data : 31/10   
+##### Autor: Ícaro Oliveira
+
 ## 3.6 Adicionar Dialogo
 ![adicionardialogo](https://user-images.githubusercontent.com/18364727/32183022-47b44bd8-bd7f-11e7-8392-f7fd767cf4f3.png)
+
+##### Data : 31/10   
+##### Autor: Guilherme Lacerda, Ícaro Oliveira
 
 ## 3.7 Adicionar Citação
 ![adicionarcitacao](https://user-images.githubusercontent.com/18364727/32183028-4ad001ae-bd7f-11e7-8165-5b8d401cd3bd.png)
 
+##### Data : 31/10   
+##### Autor: Guilherme Augusto
+
 ## 3.8 Adicionar Áudio
 ![adicionaraudio](https://user-images.githubusercontent.com/18364727/32183023-493a3d6e-bd7f-11e7-91e9-c120d1b7b22f.png)
+
+##### Data : 31/10   
+##### Autor: Bruna Pinos, Arthur Diniz

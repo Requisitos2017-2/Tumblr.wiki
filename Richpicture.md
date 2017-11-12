@@ -9,7 +9,7 @@
 
 [1. Introdução](#1-introdução)
 
-[2. Versão 1](#versão-1)
+[Versão 1](#versão-1)
 
 >[2.1 Grupo](#21-grupo)
 
@@ -27,7 +27,7 @@
 
 ---
 
-[2. Versão 2](#versão-2)
+[Versão 2](#versão-2)
 
 >[3.1 Grupo](#21-grupo)
 
@@ -43,22 +43,15 @@
 
 ---
 
-[3. Versão 3](#versão-3)
+[Versão 3](#versão-3)
 
->[2.1 Grupo](#21-grupo)
+>[4.1 Grupo(#41-grupo)
 
->[2.2 Bruna Pinos](#22-bruna-pinos)
+>[4.2 Grupo(#42-grupo)
 
->[2.3 Fernando](#23-fernando)
+>[4.3 Grupo(#43-grupo)
 
->[2.4 Guilherme Lacerda](#24-guilherme-lacerda)
-
->[3.5 Guilherme Augusto](#35-guilherme-augusto)
-
->[3.6 Arthur Diniz](#36-arthur-diniz)
-
->[3.7 Ícaro Oliveira](#37-ícaro-oliveira)
-
+>[4.4 Grupo(#44-grupo)
 
 
 # 1. Introdução 
@@ -74,7 +67,7 @@
 ![exemplo](https://user-images.githubusercontent.com/18387694/32692537-a32ae5fa-c700-11e7-9622-76032d2191e8.png)
 
 
-# 2. Versão 1
+# Versão 1
 
 ## 2.1 Grupo
 ![v1](https://user-images.githubusercontent.com/18387694/29593876-6a14475a-8783-11e7-972b-bb458e32d1c5.jpg)
@@ -113,7 +106,7 @@ jpg)
 ##### Data : 23/08
 -----------------------
 
-# 3. Versão 2
+# Versão 2
 ## 3.1 Grupo
 
 
@@ -144,23 +137,34 @@ jpg)
 ##### Data : 04/09
 #### Autor: Arthur Diniz
 -----------------------
-## 3.3 Ícaro Oliveira
+
+## 3.6 Ícaro Oliveira
 
 
 
-# 4. Versão 3
+# Versão 3
 
-##### Data : 04/09
+## 4.1 Grupo 
+
+![photo_2017-11-11_23-56-11](https://user-images.githubusercontent.com/26297247/32695237-aa2fa37c-c73c-11e7-9834-166a58e9daef.jpg)
+
+##### Data : 10/11
 #### Autor: TODOS
 -----------------------
+## 4.2 Grupo
+![photo_2017-11-11_23-56-13](https://user-images.githubusercontent.com/26297247/32695238-ac243f44-c73c-11e7-8bbe-23d040785b7d.jpg)
 
-
-##### Data : 04/09
+##### Data : 10/11
 #### Autor: TODOS
 -----------------------
+## 4.3 Grupo
+![photo_2017-11-11_23-56-13 2](https://user-images.githubusercontent.com/26297247/32695239-ae76d7fc-c73c-11e7-9eed-494f87ea55eb.jpg)
 
-
-##### Data : 04/09
+##### Data : 10/11
 #### Autor: TODOS
 -----------------------
+## 4.4 Grupo
+![photo_2017-11-11_23-56-14](https://user-images.githubusercontent.com/26297247/32695240-b0e5987a-c73c-11e7-9e48-444dfc9c8f54.jpg)
 
+##### Data : 10/11
+#### Autor: TODOS

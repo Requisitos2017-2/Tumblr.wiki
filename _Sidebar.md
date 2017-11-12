@@ -33,6 +33,7 @@
 ## Técnicas de Priorização utilizadas
 
 - [MoSCoW](https://github.com/Requisitos2017-2/Tumblr/wiki/MoSCoW)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/MoSCoW#vers%C3%A3o-1)
 
 # Modelagem
 

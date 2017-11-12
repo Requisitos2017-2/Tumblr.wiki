@@ -23,6 +23,7 @@
 ## Técnicas de Elicitação utilizadas
 
 - [Entrevista](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Entrevista#vers%C3%A3o-1)
 - [Questionário](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio)
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio#vers%C3%A3o-1)
    * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Question%C3%A1rio#vers%C3%A3o-2)

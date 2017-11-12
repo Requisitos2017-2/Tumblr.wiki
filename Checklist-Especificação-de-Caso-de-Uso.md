@@ -17,7 +17,10 @@
 ## Nas regras de negócio existentes em cada especificação, é especificado de que fluxo provém?
 - Resposta: Sim
 - Modificações: 
->Nnada a fazer.
+> Nada a fazer.
+
+##### Data : 29/10   
+##### Autor: Guilherme Lacerda 
 
 ## Os atores estão padronizados em cada especificação?
 - Resposta: Não
@@ -68,4 +71,4 @@
 > Nada a fazer
 
 ##### Data : 29/10   
-##### Autor: Arthur Diniz 
+##### Autor: Guilherme Lacerda

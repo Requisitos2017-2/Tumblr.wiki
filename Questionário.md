@@ -2,7 +2,7 @@
 |Data|Versão| Autores |
 |----|------|---------|
 |30-08| [Versão 1](#versão-1) | Todos |
-|11-11| [Versão 2](#versão-2) | Todos |
+|11-09| [Versão 2](#versão-2) | Todos |
 # Índice
 
 ## Introdução

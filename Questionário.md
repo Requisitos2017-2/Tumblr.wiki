@@ -4,11 +4,14 @@
 |30-08| [Versão 1](#versão-1) | Todos |
 |11-11| [Versão 2](#versão-2) | Todos |
 # Índice
+
+## Introdução
+[1. Introdução](#1-introdução)  
+
 ## Versão 1
 
-[1. Introdução](#1-introdução)  
 [2. Questões abordadas](#2-questões-abordadas)
- > [2.1 Questões para não-usuários](#21-questões-para-não---usuários)  
+ > [2.1 Questões para não-usuários](#21-questões-para-não--usuários)  
  > [2.2 Questões para usuários](#22-questões-para-usuários)  
 
 [3. Resultados](#3-resultados)
@@ -17,16 +20,15 @@
 
 ## Versão 2
 
-[4. Introdução](#4-introdução)  
-[5. Questões abordadas](#5-questões-abordadas)
- > [5.1 Questões para não-usuários](#51-questões-para-não---usuários)  
- > [5.2 Questões para usuários](#52-questões-para-usuários)  
+[4. Questões abordadas](#4-questões-abordadas)
+ > [4.1 Questões para não-usuários](#41-questões-para-não---usuários)  
+ > [4.2 Questões para usuários](#42-questões-para-usuários)  
 
-[6. Resultados](#6-resultados)
- > [6.1 Resultados para não-usuários](#61-resultados-para-não---usuários)  
- > [6.2 Resultados para usuários](#62-resultados-para-usuários)  
+[5. Resultados](#5-resultados)
+ > [5.1 Resultados para não-usuários](#51-resultados-para-não---usuários)  
+ > [5.2 Resultados para usuários](#52-resultados-para-usuários)  
 
-[7. Conclusão]
+[6. Conclusão](#6-conclusão)
 
 ## 1 Introdução
 
@@ -305,3 +307,5 @@
 <p align="Justify"> &emsp;&emsp; Os resultados obtidos confirmaram requisitos já elicitados na entrevista, fase anterior ao questionário e será feita uma observação participativa para entender como é feito e quais são os dados requeridos para o cadastro, além de como é feita mudança de temas de uma forma fácil e dinâmica, para o configurador de temas. </p>
 
 <p align="Justify"> &emsp;&emsp; Os resultados obtidos no questionário serão identificados e organizados por importância no MoSCoW. </p>
+
+[Voltar ao Histórico de Versionamento](#hist%C3%B3rico-de-versionamento)

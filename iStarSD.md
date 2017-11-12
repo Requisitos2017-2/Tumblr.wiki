@@ -1,7 +1,7 @@
 # Histórico de Versionamento
 |Data|Versão|
 |----|------|
-|  ??-??  |  [Versão 1](#versão-1)  |
+|  31/10  |  [Versão 1](#versão-1)  |
 
 
 # Índice
@@ -38,3 +38,6 @@ Fonte: [https://en.wikipedia.org/wiki/I*](https://en.wikipedia.org/wiki/I*)
 #### iStarSD Geral
 
 ![istarsd](https://user-images.githubusercontent.com/18364727/32180477-38e4591e-bd79-11e7-9a3b-61d5ebc3658b.png)
+
+##### Data : 31/10   
+##### Autor: TODOS

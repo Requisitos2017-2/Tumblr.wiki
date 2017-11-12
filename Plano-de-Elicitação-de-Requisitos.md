@@ -2,7 +2,7 @@
 |Data|Versão| Autores |
 |----|------|---------|
 |28-08| [Versão 1](#versão-1) | Todos |
-|10-11| [Versão 2](#versão-2) | Ícaro Oliveira |
+|10-11| [Versão 2](#versão-2) | Todos |
 
 ## Índice V1
 

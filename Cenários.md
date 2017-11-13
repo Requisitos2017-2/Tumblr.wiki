@@ -58,7 +58,7 @@
 
 >[3.22 Excluir Conta](#322-excluir-conta)
 
-# Introcução
+# Introdução
 <p align="Justify"> &emsp;&emsp; Trata-se de uma estratégia reconhecida para compreender as interações entre ambientes e sistemas, assim como elicitar a parte comportamental do software, sua dinâmica e/ou seu fluxo.</p>
 
 #### Faz uso de algumas abstrações específicas

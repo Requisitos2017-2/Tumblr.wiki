@@ -64,6 +64,25 @@
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog#vers%C3%A3o-1)
    * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Product-Backlog#vers%C3%A3o-2)
 
+# Sprints
+- [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-1)
+   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-2)
+- [Backlog Sprint-2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-2-Backlog) 
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-1)
+   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-2)
+
+# Modelagem Estrela
+
+- [iStarSD](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD#vers%C3%A3o-1)
+- [iStarSR](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR)
+   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR#vers%C3%A3o-1)
+
+# NFR Framework
+- [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/NFR-Framework#vers%C3%A3o-1)
+- [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/NFR-Framework#vers%C3%A3o-2)
+
 # Análise de Requisitos
 - [Verificação](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o) 
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Verifica%C3%A7%C3%A3o#vers%C3%A3o-1)
@@ -88,25 +107,6 @@
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-iStar#vers%C3%A3o-1)
 - [Diagrama NFR](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-NFR)
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Checklist-Diagrama-NFR#vers%C3%A3o-1)
-
-# Sprints
-- [Backlog Sprint-1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog) 
-   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-1)
-   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-2)
-- [Backlog Sprint-2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-2-Backlog) 
-   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-1)
-   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Sprint-1-Backlog#vers%C3%A3o-2)
-
-# Modelagem Estrela
-
-- [iStarSD](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD)
-   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSD#vers%C3%A3o-1)
-- [iStarSR](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR)
-   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR#vers%C3%A3o-1)
-
-# NFR Framework
-- [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/NFR-Framework#vers%C3%A3o-1)
-- [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/NFR-Framework#vers%C3%A3o-2)
 
 # Pós-Rastreabilidade
 ### Matriz de Rastreabilidade

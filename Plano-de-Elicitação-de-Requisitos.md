@@ -69,7 +69,7 @@
 <p align="Justify"> &emsp;&emsp; Os dados coletados formarão os requisitos que serão adotados, organizados e priorizados no MoSCoW. </p>
 
 
-<p align="Justify"> &emsp;&emsp; Caso seja necessário, utilizaremos também outras técnicas de elicitação como Participação Observativa. </p>
+<p align="Justify"> &emsp;&emsp; Caso seja necessário, utilizaremos também outras técnicas de elicitação como Observação Participativa. </p>
 
 ### 3.1 Brainstorm
 <p align="Justify"> &emsp;&emsp; A ideia de fazer um brainstorm é em relação ao levantamento de requisitos mais técnicos. Tal técnica será aplicada juntamente com a equipe, que está desenvolvendo o projeto da disciplina. É uma técnica das reuniões em grupo mais conhecida para levantamento de requisitos. Ela é utilizada bem inicialmente, quando pouco do processo, produto e projeto é conhecido e contribui significativamente na fase de concepção de um sistema. </p>

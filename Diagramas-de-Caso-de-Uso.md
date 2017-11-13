@@ -102,13 +102,13 @@
 ### 2.9 UC09 - Reblogar Conteúdo
 
 ![reblogar conteudo](https://user-images.githubusercontent.com/26308278/30649218-3dbc4cb4-9e0f-11e7-913b-392159dff429.png)  
-##### Data : ??/??   
+##### Data : 04/09   
 ##### Autor: Arthur Diniz
 
 ### 2.10 UC10 - Explorar Conteúdo
 
 ![explorar conteudo](https://user-images.githubusercontent.com/26308278/30649190-34484890-9e0f-11e7-9df1-abf42159255d.png)
-##### Data : ??/??   
+##### Data : 04/?09   
 ##### Autor: Bruna Pinos
 
 ### 2.11. UC11 - Seguir um Usuário ou Blog
@@ -144,7 +144,7 @@
 ### 2.3 UC03 - Conversar Através de Mensagens
 
 ![conversar atraves de mensagens](https://user-images.githubusercontent.com/18364727/32172540-1f3e51ec-bd63-11e7-9965-0bcf46daa96f.png)
-##### Data : ??/??   
+##### Data : 04/09   
 ##### Autor: Arthur Diniz   
 
 ### 2.4 UC04 - Realizar Buscas de Conteúdos e Blogs

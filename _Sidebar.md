@@ -104,6 +104,10 @@
 - [iStarSR](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR)
    * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/iStarSR#vers%C3%A3o-1)
 
+# NFR Framework
+- [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/NFR-Framework#vers%C3%A3o-1)
+- [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/NFR-Framework#vers%C3%A3o-2)
+
 # Pós-Rastreabilidade
 ### Matriz de Rastreabilidade
 - [Introdução](https://github.com/Requisitos2017-2/Tumblr/wiki/P%C3%B3s-Rastreabilidade/#introdução)

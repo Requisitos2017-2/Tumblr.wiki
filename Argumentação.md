@@ -73,6 +73,14 @@ dois ou mais vértices do grafo. [(Cavalcante, A. C. A., 2014)](https://github.c
 ![argumentacao-guilherme-augusto](https://user-images.githubusercontent.com/18387694/32179210-fa0c02da-bd75-11e7-880b-f3ca5c06fe81.jpg)
 ##### Data : 04/09
 
+### Ícaro Oliveira
+![argumentacao-guilherme-augusto](https://user-images.githubusercontent.com/18387694/32179210-fa0c02da-bd75-11e7-880b-f3ca5c06fe81.jpg)
+##### Data : 04/09
+
+### Ícaro Oliveira
+![icaro-oliveira](https://i.imgur.com/OdbbWc5.png)
+##### Data : 04/09
+
 # Versão 3
 
 ## Argumentação 1

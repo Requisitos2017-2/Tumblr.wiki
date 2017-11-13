@@ -2,11 +2,10 @@
 |Data|Versão|
 |----|------|
 |  27-09  |  [Versão 1](#versão-1)  |
+|  13-10  |  [Versão 2](#versão-2)  |
 
-
-# Versão 1
-
-## Índice
+# Índice
+## Versão 1 
 [1. Introdução](#1-introdução)  
 
  > [1.1 Finalidade](#11-finalidade)    
@@ -57,6 +56,42 @@
 [12. Observações Legais, de Direitos Autorais etc](#12-observações-legais-de-direitos-autorais-etc)  
 
 [13. Padrões Aplicáveis](#13-padrões-aplicáveis)  
+
+## Versão 2
+
+[Introdução](#introdução)
+> [Finalidade](#finalidade)
+> [Escopo](#escopo)
+> [Definiçoes, Acrônimos e Abreviações](#defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
+> [Referências](#referências)
+> [Visão Geral](#visão-geral)
+
+[Usabilidade](#usabilidade)
+> [Facilidade de uso](#facilidade-de-uso)
+> [Mensagens de erro](#mensagens-de-erro)
+
+[Confiabilidade](#confiabilidade)
+> [Garantia de Persistência de Dados](#garantia-de-persistência-de-dados)
+> [Garantia de Confiabilidade de Dados](#garantia-de-confiabilidade-de-dados)
+> [Garantia de Disponibilidade](#garantia-de-disponibilidade)
+
+[Desempenho](#desempenho)
+
+[Suportabilidade](#suportabilidade)
+
+[Restrições de Design](#restrições-de-design)
+
+[Interfaces](#interfaces)
+> [Usuário](#usuário)
+> [Hardware](#hardware)
+> [Software](#software)
+> [Comunicação](#comunicação)
+
+[Requisitos de Sistema](#requisitos-de-sistema)
+
+[Informações Legais](#informações-legais)
+
+# Versão 1
 
 ## 1 Introdução
 ### 1.1 Finalidade
@@ -120,3 +155,77 @@ O Tumblr está sob a licença DMCA (Digital Millennium Copyright Act).
 
 ##### Data : 27/09   
 ##### Autor: TODOS
+
+# Versão 2
+
+## Introdução
+
+### Finalidade
+A finalidade deste documento é especificar os requisitos que não constam nos casos de uso e que são essenciais para garantir a qualidade do *software* em termos de funcionalidade, usabilidade, confiabiliade, desempenho e suportabilidade.
+
+### Escopo
+O objetivo do Tumblr é ser uma rede social pra compartilhamento de mídia entre seus usuários, garantindo o anonimato e qualidade de agregadores de conteúdo.
+
+### Definições, Acrônimos e Abreviações
+**MySQL** - é um sistema de gerenciamento de banco de dados (SGBD), que utiliza a linguagem SQL (Linguagem de Consulta Estruturada, do inglês Structured Query Language).  
+**HTML5** - Linguagem de Marcação de HiperTexto, do inglês HyperText Markup Language.  
+**Javascript** - Linguagem de programação interpretada.  
+**RUP** - Rational Unified Process.  
+**PHP5** - Linguagem de programação web orientada a objetos.  
+Para mais definições,  ver [Léxicos](https://github.com/Requisitos2017-2/Tumblr/wiki/L%C3%A9xicos).  
+**DCMA** - Digital Millennium Copyright Act.
+
+### Referências
+Documentos anteriores e [Tumblr](https://tumblr.com).  
+
+###  Visão Geral
+Este documento está dividido em requisitos de funcionalidade, usabilidade, confiabilidade, desempenho e suportabilidade. Tratando, assim, uma visão geral de todos os requisitos não listados na Especificação de Caso de Uso.   
+
+##  Usabilidade
+
+### Facilidade de uso
+A aplicação deve ser intuitiva e, embora possua muitas funcionalidades, elas devem ser de fácil entendimento e localização ao utilizar o software.
+
+### Mensagens de Erro 
+Mensagens de erro devem ser exibidas caso o usuário tente realizar uma ação inválida (como não inserir dados obrigatórios no cadastro ou login, por exemplo).
+
+##  Confiabilidade
+
+### Garantia de Persistência de Dados
+O software deve manter os dados pessoais do usuário, posts feitos, blogs que segue, temas escolhidos etc.
+
+### Garantia de Confiabilidade de Dados
+O sistema deve garantir o controle de dados e garantir que, caso sejam privados, não sejam disponibilizados ao público. 
+
+### Garantia de Disponibilidade 
+O sistema deve ser estável e não prejudicar o usuário.  
+
+##  Desempenho
+A aplicação deve ser fluida e não deve gerar atraso ou desconforto no uso.
+
+##  Suportabilidade
+A aplicação deve funcionar em qualquer desktop e/ou *smartphone* que possua um navegador e acesso à Internet.
+
+##  Restrições de Design
+O design do produto deve ser simples, leve e intuitivo.
+
+##  Interfaces
+
+### Usuário
+Será por meio de um *website* que funcionará em qualquer navegador.
+
+### Hardware
+O servidor deverá ser estável e garantir a conexão entre o usuário e o sistema.
+
+### Software
+A aplicação será construida em PHP5, HTML, CSS, Javascript e mySQL.
+
+### Comunicação
+A comunicação se dará dentro do aplicativo via chat e mensagens.
+
+##  Requisitos de Licenciamento
+Software proprietário da empresa Tumblr sob a licença DCMA.
+
+## Informações Legais
+Ver [Tumblr Law Enforcement Guidelines](https://www.tumblr.com/docs/en/law_enforcement).
+

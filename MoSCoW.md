@@ -4,7 +4,7 @@
 |04-09| [Versão 1](#versão-1) |
 
 # Introdução 
-Levantados os dados do questionário, utilizamos a técnica de priorização MOSCOW para elicitar os requisitos.
+Levantados os dados das técnicas de elicitação, utilizamos a técnica de priorização MoSCoW para elicitar os requisitos.
 
 # Versão 1
 

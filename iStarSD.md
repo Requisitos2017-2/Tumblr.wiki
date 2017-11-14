@@ -2,6 +2,7 @@
 |Data|Versão|
 |----|------|
 |  31/10  |  [Versão 1](#versão-1)  |
+|  12/11  |  [Versão 2](#versão-2)  |
 
 
 # Índice
@@ -41,3 +42,13 @@ Fonte: [https://en.wikipedia.org/wiki/I*](https://en.wikipedia.org/wiki/I*)
 
 ##### Data : 31/10   
 ##### Autor: TODOS
+
+
+# Versão 2
+
+#### iStarSD Geral
+
+![istarsd v2](https://user-images.githubusercontent.com/18364727/32756045-3a1c6848-c8bf-11e7-942d-4ca3f940eb2e.jpg)
+
+##### Data : 12/11  
+##### Autor: Guilherme Augusto

@@ -3,6 +3,8 @@
 |  Data   |           Versão        |
 |---------|-------------------------|
 |  10-11  |  [Versão 1](#versão-1)  |
+|  12-11  |  [Versão 2](#versão-2)  |
+
 
 
 # Pós Rastreabilidade
@@ -38,4 +40,7 @@
 
 [Link google drive](https://docs.google.com/spreadsheets/d/1cNHLDgzBhBLqRKMFOwg3ClaJ2JlUHp3_WnAItuuAKxg/edit?usp=sharing)
 
+# Versão 2
+
+A versão 2 da matriz Forward From se encontra em PDF no link: [Matriz de Rastreabilidade - Forward-from.pdf](https://github.com/Requisitos2017-2/Tumblr/files/1469131/Matriz.de.Rastreabilidade.-.Forward-from.pdf)
 

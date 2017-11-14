@@ -1,14 +1,15 @@
 ![logo](https://user-images.githubusercontent.com/18387694/32693134-8befbbfc-c70c-11e7-9ae6-572f880f2134.png)
 
+### [Apresentação Final e Drive](https://github.com/Requisitos2017-2/Tumblr/wiki/Apresenta%C3%A7%C3%A3o-Final-e-Drive)
 
 # Pré-Rastreabilidade
 
-### [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture) 🖼
+### [Richpicture](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture)
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#vers%C3%A3o-1)
   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#vers%C3%A3o-2)
   * [Versão 3](https://github.com/Requisitos2017-2/Tumblr/wiki/Richpicture#vers%C3%A3o-3)
  
-### [Argumentações](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o) 📃
+### [Argumentações](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o)
   * [Versão 1](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o#versão-1)
   * [Versão 2](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o#versão-2)
   * [Versão 3](https://github.com/Requisitos2017-2/Tumblr/wiki/Argumenta%C3%A7%C3%A3o#versão-3)

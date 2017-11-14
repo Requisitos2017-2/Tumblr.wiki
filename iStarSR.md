@@ -2,6 +2,7 @@
 |Data|Versão|
 |----|------|
 |  31-10  |  [Versão 1](#versão-1)  |
+|  12-11  |  [Versão 2](#versão-2)  |
 
 
 # Índice
@@ -108,3 +109,49 @@ Fonte: [https://en.wikipedia.org/wiki/I*](https://en.wikipedia.org/wiki/I*)
 
 ##### Data : 31/10   
 ##### Autor: Bruna Pinos, Arthur Diniz
+
+# Versão 2
+
+## Visitante não Cadastrado
+![visitante nao-cadastrado - istar sr](https://user-images.githubusercontent.com/18364727/32756044-38a180c0-c8bf-11e7-9b40-68e9aec5cdc1.jpg)
+
+## Usuário
+![usuario - istarsr](https://user-images.githubusercontent.com/18364727/32756043-38791c34-c8bf-11e7-956e-dc6bb633ffb4.jpg)
+
+## Tumblr
+![tumblr - istarsr](https://user-images.githubusercontent.com/18364727/32756041-37bc8f56-c8bf-11e7-9277-6a29fe53e021.jpg)
+
+## Gerente
+![gerente - istar sr](https://user-images.githubusercontent.com/18364727/32756040-37949ef6-c8bf-11e7-9855-d42220cbeff8.jpg)
+
+## Dono do Blog
+![dono do blog - istarsr](https://user-images.githubusercontent.com/18364727/32756038-376bd732-c8bf-11e7-9d42-a8e67b59aa5d.jpg)
+
+## Criador do Conteúdo
+![criador de conteudo - istar sr](https://user-images.githubusercontent.com/18364727/32756037-37420cf4-c8bf-11e7-9dac-1bf9dbe6a8ca.jpg)
+
+## Adicionar Vídeo
+![adicionarvideo](https://user-images.githubusercontent.com/18364727/32756035-37116162-c8bf-11e7-9ae5-ebe31a4ab9f0.jpg)
+
+## Adicionar Texto
+![adicionartexto](https://user-images.githubusercontent.com/18364727/32756034-36e9ad8e-c8bf-11e7-86d6-c8230de4548d.jpg)
+
+## Adicionar Link
+![adicionarlink](https://user-images.githubusercontent.com/18364727/32756033-36c05ca4-c8bf-11e7-83a6-2f6f05dd6756.jpg)
+
+## Adicionar Imagem
+![adicionarimagem](https://user-images.githubusercontent.com/18364727/32756032-36978fcc-c8bf-11e7-8ed4-1f5fd3a60b1b.jpg)
+
+## Adicionar GIF
+![adicionargif](https://user-images.githubusercontent.com/18364727/32756031-363b39f2-c8bf-11e7-906f-070a93a873a3.jpg)
+
+## Adicionar Diálogo
+![adicionardialogo](https://user-images.githubusercontent.com/18364727/32756030-3606b59c-c8bf-11e7-9c95-aefb03a95969.jpg)
+
+## Adicionar Citação
+![adicionarcitacao](https://user-images.githubusercontent.com/18364727/32756029-3541d088-c8bf-11e7-892c-069caa3f01b3.jpg)
+
+## Adicionar Áudio
+![adicionaraudio](https://user-images.githubusercontent.com/18364727/32756028-34b31aa0-c8bf-11e7-8a48-355ab9ce4bbb.jpg)
+
+#### Autor da Versão 2: Guilherme Augusto
